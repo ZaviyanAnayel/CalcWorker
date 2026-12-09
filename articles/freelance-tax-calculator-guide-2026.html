@@ -352,7 +352,7 @@
         <span>✍️ CalcWorker Research Team</span>
         <span>📅 Updated October 12, 2026</span>
         <span class="badge-verified">✓ 2026 IRS Figures</span>
-        <span>⏱️ 8 min read</span>
+        <span>⏱️ 11 min read</span>
         <span style="color:#60a5fa;">💰 Freelance &amp; 1099 Taxes</span>
       </div>
     </header>
@@ -366,144 +366,127 @@
     <nav class="toc-box">
       <h3>Contents in this Guide</h3>
       <ul>
-        <li><a href="#overview">1. Strategic Overview &amp; Why It Matters</a></li>
-        <li><a href="#formula">2. The Complete 2026 Freelance Tax Formula</a></li>
-        <li><a href="#example">3. Step-by-Step Worked Example</a></li>
-        <li><a href="#nuances">4. Critical Nuances &amp; Pro Tips</a></li>
-        <li><a href="#benchmarks">5. Real-World Income Benchmarks</a></li>
-        <li><a href="#faqs">6. Frequently Asked Questions (FAQs)</a></li>
+        <li><a href="#section-1">Step one: net profit on Schedule C</a></li>
+        <li><a href="#section-2">Step two: self-employment tax on net earnings</a></li>
+        <li><a href="#section-3">Step three: subtract the deductible half</a></li>
+        <li><a href="#section-4">Step four: federal income tax</a></li>
+        <li><a href="#section-5">Worked example: a $120,000 freelance year</a></li>
+        <li><a href="#section-6">The second example: hitting the wage base</a></li>
+        <li><a href="#section-7">Deductions that move the number</a></li>
+        <li><a href="#section-8">Setting money aside and the state layer</a></li>
+        <li><a href="#faqs">Frequently Asked Questions</a></li>
       </ul>
     </nav>
 
-    <section id="overview" class="article-section">
-      <h2>1. Strategic Overview &amp; Why It Matters</h2>
-      <p>Freelancers in 2026 don't pay a single "1099 tax." Instead, they stack two separate federal obligations: <strong>self-employment tax</strong> (the Social Security and Medicare contributions an employer would otherwise split with them) and <strong>ordinary federal income tax</strong>. The combination is why so many new independent contractors are shocked to discover that 25% or more of their profit belongs to the IRS.</p>
-      <p>The mechanics differ sharply from a W-2 job. A traditional employer withholds income tax, Social Security, and Medicare from every paycheck and quietly pays half of your FICA burden. A 1099 worker receives the full amount with <em>nothing</em> withheld, must pay both halves of FICA through the 15.3% self-employment tax, and is expected to remit it all through quarterly estimated payments. Getting this math right early in the year is the difference between a smooth filing season and a four-figure surprise bill plus penalties.</p>
-      <p>This guide lays out the complete formula — self-employment tax, the half-SE-tax deduction, the 20% QBI deduction, and the standard deduction — followed by a worked example and benchmarks at several income levels.</p>
-    </section>
+        <section id="section-1" class="article-section">
+          <h2>Step one: net profit on Schedule C</h2>
+          <p># Freelancer Self-Employment Tax Guide 2026</p>
+          <p>A freelancer's tax bill has two parts that arrive on the same form. The first is self-employment tax: 15.3 percent of 92.35 percent of your net profit, and nobody withholds it for you. The second is ordinary income tax on what remains after you subtract half of that self-employment tax and your standard deduction. Calculate them in the wrong order and the difference runs into thousands of dollars.</p>
+          <p>This guide walks the calculation in the order the IRS does it: gross receipts on Schedule C, business expenses down to net profit, self-employment tax on Schedule SE, the deductible half, then the bracket math from <a href="https://www.irs.gov/pub/irs-drop/rp-25-32.pdf">IRS Rev. Proc. 2025-32</a>. It also covers the deductions that change your net profit, the wage base ceiling that caps part of the self-employment tax, and the state layer on top.</p>
+          <p>Schedule C (Form 1040) is where a self-employed business reports money. It starts with gross receipts: every dollar a client paid you, including cash, checks, and payments routed through a marketplace or payment processor. Marketplace fees and refunds reduce your gross receipts, not your expenses, which changes your margin of error at filing.</p>
+          <p>Then come expenses, in two groups. Business expenses are deducted against revenue: software, equipment, insurance, professional dues, and a share of your home and vehicle. Some costs sit on a separate line of your return instead, most importantly self-employed health insurance, which is an adjustment to income. That distinction matters because a Schedule C deduction lowers your net profit and therefore your self-employment tax, while an adjustment to income lowers taxable income but not self-employment tax.</p>
+          <p>That bottom line, net profit, drives everything after it.</p>
+        </section>
 
-    <section id="formula" class="article-section">
-      <h2>2. The Complete 2026 Freelance Tax Formula</h2>
-      <p>A freelancer's total federal bill is the sum of two components, computed in sequence because each one feeds the next:</p>
-      <div class="formula-box">
-        SE Tax = (Net Profit × 0.9235 × 0.124) + (Net Profit × 0.9235 × 0.029)<br/>
-        AGI = Net Profit − (0.5 × SE Tax)<br/>
-        QBI Deduction = lesser of (20% × QBI) or (20% × taxable income before QBI)<br/>
-        Taxable Income = AGI − QBI Deduction − Standard Deduction<br/>
-        Income Tax = 2026 bracket schedule applied to Taxable Income
-      </div>
-      <h3>Parameter Breakdown</h3>
-      <ul>
-        <li><strong>Net Profit:</strong> Gross 1099 income minus Schedule C business expenses. Deducting legitimate expenses lowers <em>both</em> your SE tax and income tax simultaneously, making expense tracking the highest-leverage tax move a freelancer has.</li>
-        <li><strong>Half-SE-Tax Deduction:</strong> An above-the-line adjustment equal to 50% of your self-employment tax, reducing AGI.</li>
-        <li><strong>QBI Deduction (Section 199A):</strong> Up to 20% of qualified business income, generally capped at 20% of taxable income before the deduction. It phases out for specified service trades or businesses above income limits.</li>
-        <li><strong>Standard Deduction (2026):</strong> $16,100 for single filers, $32,200 for married filing jointly, and $24,150 for heads of household.</li>
-        <li><strong>Income Tax Brackets (2026, single):</strong> 10% to $12,400; 12% to $50,400; 22% to $105,700; 24% to $201,775; then 32%, 35%, and 37% at higher thresholds.</li>
-      </ul>
-    </section>
+        <section id="section-2" class="article-section">
+          <h2>Step two: self-employment tax on net earnings</h2>
+          <p>The IRS does not apply 15.3 percent to your profit directly. It applies it to 92.35 percent of your net profit, because the 7.65 percent employee-side portion of Social Security and Medicare is already deducted before you compute the employer-side equivalent. The 92.35 percent figure comes from the <a href="https://www.irs.gov/instructions/i1040">Form 1040 instructions</a>, and it is not a rounding convention you can ignore: on $100,000 of profit it moves $7,650 of tax.</p>
+          <p>The rate splits into two pieces that behave differently.</p>
+          <table class="data-table"><thead><tr><th>Component</th><th>Rate</th><th>Base</th><th>Cap</th></tr></thead><tbody><tr><td>Social Security</td><td>6.2%</td><td>Net earnings from self-employment</td><td>$184,500 wage base</td></tr><tr><td>Medicare</td><td>1.45%</td><td>Net earnings from self-employment</td><td>None</td></tr><tr><td>Employer-equivalent portion</td><td>7.65%</td><td>Net earnings from self-employment</td><td>None</td></tr></tbody></table>
+          <p>The Social Security piece stops at the 2026 wage base of <strong>$184,500</strong>, published in the <a href="https://www.ssa.gov/oact/cola/cbb.html">SSA COLA and wage base table</a>. Once your self-employment earnings reach that ceiling, every additional dollar of profit is taxed at 14.13 percent for Social Security and Medicare instead of 15.3 percent, and the 0.9 percent additional Medicare tax on high wages does not apply to self-employment earnings at all.</p>
+        </section>
 
-    <section id="example" class="article-section">
-      <h2>3. Step-by-Step Worked Example</h2>
-      <p>A freelance web developer, filing single, earns <strong>$80,000 in net profit</strong> for 2026 with no other income. Here is the full calculation:</p>
-      <ol>
-        <li><strong>Step 1 — Self-employment tax:</strong> $80,000 × 0.9235 = $73,880 in net earnings. Social Security: 12.4% × $73,880 = $9,161.12. Medicare: 2.9% × $73,880 = $2,142.52. SE tax total = <strong>$11,303.64</strong>.</li>
-        <li><strong>Step 2 — Half-SE-tax deduction:</strong> 50% × $11,303.64 = $5,651.82. Adjusted gross income = $80,000 − $5,651.82 = <strong>$74,348.18</strong>.</li>
-        <li><strong>Step 3 — QBI deduction:</strong> 20% × QBI ($74,348.18) = $14,869.64, but capped at 20% × ($74,348.18 − $16,100) = $11,649.64. Take the lesser: <strong>$11,649.64</strong>.</li>
-        <li><strong>Step 4 — Taxable income:</strong> $74,348.18 − $11,649.64 − $16,100 = <strong>$46,598.54</strong>.</li>
-        <li><strong>Step 5 — Income tax:</strong> 10% × $12,400 = $1,240; 12% × ($46,598.54 − $12,400) = $4,103.82. Income tax = <strong>$5,343.82</strong>.</li>
-        <li><strong>Step 6 — Total federal tax:</strong> $11,303.64 + $5,343.82 = <strong>$16,647.46</strong>, an effective rate of about <strong>20.8%</strong> of net profit.</li>
-      </ol>
-      <p>Note how the self-employment tax ($11,304) is more than double the income tax ($5,344) at this income level — a reminder that FICA, not income tax, is the dominant burden for most freelancers. The <a href="https://www.calcworker.com/tools/freelance-tax-calculator">freelance tax calculator</a> runs this entire chain automatically and lets you toggle deductions to see how each one moves the final number.</p>
-    </section>
+        <section id="section-3" class="article-section">
+          <h2>Step three: subtract the deductible half</h2>
+          <p>One-half of your total self-employment tax is an adjustment to income. It is not a business expense on Schedule C; it comes off after you add up your net profit to reach adjusted gross income. The two halves are equal, which is why the 92.35 percent adjustment and the 50 percent deduction are two halves of the same design: you never pay the employer-side tax on money that was never taxed to you.</p>
+        </section>
 
-    <section id="nuances" class="article-section">
-      <h2>4. Critical Nuances &amp; Pro Tips</h2>
-      <div class="tip-card">
-        <strong>💡 Strategic Pro Tip:</strong><br/>
-        Track every legitimate business expense — home office, software, mileage, equipment, insurance, and internet. Because expenses reduce net profit, each deductible dollar cuts both the 15.3% SE tax and your marginal income tax, effectively saving 25–37 cents per dollar depending on your bracket.
-      </div>
-      <p>Three nuances change the picture materially. First, the <strong>QBI deduction's "lesser of" rule</strong> means lower earners often don't get the full 20% — the deduction is constrained by taxable income, as the example above showed ($11,650 rather than $14,870). Second, the <strong>Additional Medicare Tax</strong> of 0.9% kicks in on combined wage and self-employment income above $200,000 (single) or $250,000 (married filing jointly). Third, <strong>no withholding means estimated payments</strong>: freelancers who expect to owe $1,000 or more generally must pay quarterly, so budget using the <a href="https://www.calcworker.com/tools/quarterly-tax-calculator">quarterly tax calculator</a> rather than hoping a refund will cover the gap.</p>
-      <p>Finally, if you also hold a W-2 job, the Social Security wage base is shared across income types. The 6.2% already withheld on wages consumes part of the $184,500 ceiling, reducing how much of your freelance income is hit by the 12.4% component — but Medicare (2.9%) still applies to every freelance dollar. Compare your effective rates with the <a href="https://www.calcworker.com/tools/self-employment-tax-calculator">self-employment tax calculator</a> and, for the employed who moonlight, the <a href="https://www.calcworker.com/tools/w-4-withholding-calculator">W-4 withholding calculator</a>.</p>
-    </section>
+        <section id="section-4" class="article-section">
+          <h2>Step four: federal income tax</h2>
+          <p>Adjusted gross income minus the standard deduction gives taxable income, and taxable income runs through the brackets.</p>
+          <table class="data-table"><thead><tr><th>Filing status</th><th>2026 standard deduction</th><th>10% bracket</th><th>12% bracket</th><th>22% bracket</th></tr></thead><tbody><tr><td>Single</td><td>$16,100</td><td>up to $12,400</td><td>to $50,400</td><td>to $105,700</td></tr><tr><td>Married filing jointly</td><td>$32,200</td><td>up to $24,800</td><td>to $100,800</td><td>to $211,400</td></tr><tr><td>Head of household</td><td>$24,150</td><td>up to $17,700</td><td>to $67,450</td><td>to $105,700</td></tr></tbody></table>
+          <p>Above those points the rates step to 24 percent, then 32 percent, 35 percent, and 37 percent. A freelance dollar of profit is often the highest rate you have all year, because no payroll withholding has already collected any of it.</p>
+        </section>
 
-    <section id="benchmarks" class="article-section">
-      <h2>5. Real-World Income Benchmarks</h2>
-      <p>Approximate 2026 federal totals (SE tax + income tax) for a single freelancer taking the standard deduction and the QBI deduction:</p>
-      <table class="data-table">
-        <thead>
-          <tr>
-            <th>Net Profit (2026)</th>
-            <th>SE Tax</th>
-            <th>Income Tax</th>
-            <th>Total Federal Tax</th>
-            <th>Effective Rate</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr><td><strong>$20,000</strong></td><td>≈ $2,826</td><td>≈ $199</td><td style='color:#38bdf8; font-weight:700;'>≈ $3,025</td><td>≈ 15.1%</td></tr>
-          <tr><td><strong>$50,000</strong></td><td>≈ $7,065</td><td>≈ $2,667</td><td style='color:#38bdf8; font-weight:700;'>≈ $9,732</td><td>≈ 19.5%</td></tr>
-          <tr><td><strong>$80,000</strong></td><td>≈ $11,304</td><td>≈ $5,344</td><td style='color:#38bdf8; font-weight:700;'>≈ $16,647</td><td>≈ 20.8%</td></tr>
-          <tr><td><strong>$150,000</strong></td><td>≈ $21,194</td><td>≈ $16,413</td><td style='color:#38bdf8; font-weight:700;'>≈ $37,608</td><td>≈ 25.1%</td></tr>
-        </tbody>
-      </table>
-      <p>Figures are estimates for a single filer with standard deduction and no dependents; they exclude state tax, Additional Medicare Tax, and any retirement contributions. For a personalized, itemized result, run your exact numbers through the <a href="https://www.calcworker.com/tools/freelance-tax-calculator">freelance tax calculator</a>.</p>
-    </section>
+        <section id="section-5" class="article-section">
+          <h2>Worked example: a $120,000 freelance year</h2>
+          <p>You are a single freelance designer. You billed $120,000 in 2026 and have the following expenses.</p>
+          <table class="data-table"><thead><tr><th>Expense</th><th>Detail</th><th>Amount</th></tr></thead><tbody><tr><td>Home office</td><td>300 sq ft of regular, exclusive use at $5 per sq ft</td><td>$1,500</td></tr><tr><td>Mileage, Jan–Jun</td><td>4,000 miles at 72.5 cents</td><td>$2,900</td></tr><tr><td>Mileage, Jul–Dec</td><td>4,000 miles at 76 cents</td><td>$3,040</td></tr><tr><td>Software, equipment, supplies</td><td></td><td>$4,560</td></tr><tr><td>Business and liability insurance</td><td></td><td>$1,200</td></tr><tr><td><strong>Total expenses</strong></td><td></td><td><strong>$13,200</strong></td></tr></tbody></table>
+          <p>The mileage rates are the 2026 rates from the <a href="https://www.irs.gov/tax-professionals/standard-mileage-rates">IRS standard mileage rates page</a>: 72.5 cents for January 1 through June 30 and 76 cents for July 1 through December 31. Because the rate changed mid-year, split your mileage log into two totals instead of averaging the rate across the year.</p>
+          <ul><li>Gross receipts: $120,000.00</li><li>Total expenses: $13,200.00</li><li>Net profit on Schedule C: $120,000.00 − $13,200.00 = <strong>$106,800.00</strong></li><li>Net earnings from self-employment: $106,800.00 × 0.9235 = $98,629.80</li><li>Social Security portion: $98,629.80 × 6.2% = $6,115.05</li><li>Medicare portion: $98,629.80 × 1.45% = $1,430.13</li><li>Employer-equivalent portion: $6,115.05 + $1,430.13 = $7,545.18</li><li>Total self-employment tax: $6,115.05 + $1,430.13 + $7,545.18 = <strong>$15,090.36</strong></li><li>Half of SE tax deducted: $15,090.36 ÷ 2 = $7,545.18</li><li>Adjusted gross income: $106,800.00 − $7,545.18 = $99,254.82</li><li>Standard deduction, single: $16,100.00</li><li>Taxable income: $99,254.82 − $16,100.00 = $83,154.82</li></ul>
+          <p>Federal income tax on $83,154.82:</p>
+          <ul><li>10% on the first $12,400 = $1,240.00</li><li>12% on $12,400 to $50,400 ($38,000.00) = $4,560.00</li><li>22% on $50,400 to $83,154.82 ($32,754.82) = $7,206.06</li></ul>
+          <p>Income tax totals $1,240.00 + $4,560.00 + $7,206.06 = <strong>$13,006.06</strong>.</p>
+          <p>Your total 2026 federal tax is $13,006.06 + $15,090.36 = <strong>$28,096.42</strong>. Against $120,000 of gross receipts that is an effective rate of 23.41 percent. Against the $106,800 you actually earned, it is 26.31 percent.</p>
+        </section>
+
+        <section id="section-6" class="article-section">
+          <h2>The second example: hitting the wage base</h2>
+          <p>Raise that same freelancer to $250,000 of net profit and the Social Security cap becomes visible.</p>
+          <ul><li>Net earnings from self-employment: $250,000.00 × 0.9235 = $230,875.00</li><li>Social Security portion: $184,500.00 × 6.2% = $11,439.00</li><li>Medicare portion: $230,875.00 × 1.45% = $3,347.69</li><li>Employer-equivalent portion: $11,439.00 + $3,347.69 = $14,786.69</li><li>Total self-employment tax: $11,439.00 + $3,347.69 + $14,786.69 = <strong>$29,573.38</strong></li></ul>
+          <p>Compare that with the $15,090.36 from the first example on a smaller base. The extra $143,200 of profit ($250,000 − $106,800) added only $14,483.02 of self-employment tax, a rate of 10.11 percent on that increment, because the Social Security portion was capped partway through. Note also that a freelancer with a day job burns the wage base faster: the $184,500 limit covers wages from your employer plus your self-employment earnings combined.</p>
+        </section>
+
+        <section id="section-7" class="article-section">
+          <h2>Deductions that move the number</h2>
+          <p><strong>Home office.</strong> If you use part of your home regularly and exclusively for business, the simplified method lets you claim $5 per square foot of usable space instead of tracking actual costs. In the example above that is 300 × $5 = $1,500. It is a deduction on Schedule C, so it reduces net profit and your self-employment tax.</p>
+          <p><strong>Mileage.</strong> The 2026 standard business rate is 72.5 cents for the first half of the year and 76 cents for the second, per the IRS mileage release. Keep a log with dates, destinations, and miles; the rate change mid-year is easy to get wrong on a single annual total.</p>
+          <p><strong>SEP-IRA.</strong> A SEP-IRA lets you contribute a set percentage of net earnings to a retirement account, and the contribution is a Schedule C deduction, so it lowers both your income tax and your self-employment tax. The contribution must be made by the due date of your return. For comparison, the 2026 IRA contribution limit for individuals is $7,500 across all IRA types, per the <a href="https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-contributions">IRS retirement limits page</a>; a SEP-IRA is not subject to that individual limit.</p>
+          <p><strong>Self-employed health insurance.</strong> Premiums you pay for your own coverage can reduce your tax, but they are an adjustment to income rather than a Schedule C expense. They lower taxable income without lowering your self-employment tax, so they are worth less than an equivalent business expense.</p>
+          <p><strong>QBI deduction.</strong> If your business is a sole proprietorship, you may be able to claim the qualified business income deduction on Form 8995, which has a $400 minimum and requires $1,000 of qualified business income. It applies to the income tax line, not the self-employment tax line.</p>
+        </section>
+
+        <section id="section-8" class="article-section">
+          <h2>Setting money aside and the state layer</h2>
+          <p>Federal tax is not the only money leaving the account. Most states begin from federal adjusted gross income and let you deduct or claim credit for the employer-equivalent portion of self-employment tax, which is 7.65 percent of net earnings. Some states use a percentage credit, others a full deduction of the amount, and a few are flat or starting at zero. Your resident state rules are the ones that apply, and a second state where you have no residency generally does not tax the income at all.</p>
+          <p>Because nothing is withheld, the practical move is to transfer the amount you compute here into a separate account after every payment, then pay it to the IRS in the four installments described in the <a href="https://www.irs.gov/businesses/small-businesses-self-employed/pay-your-estimated-taxes">IRS estimated tax guidance</a>. Some of what you set aside belongs to the state rather than the federal government, and some is pure timing; the total in this example is $28,096.42 federal before state tax.</p>
+        </section>
 
     <section id="faqs" class="article-section">
-      <h2>6. Frequently Asked Questions (FAQs)</h2>
+      <h2>Frequently Asked Questions</h2>
       <div class="faq-list">
-        
         <div class="faq-item">
           <button class="faq-question" onclick="toggleArticleFaq(this)">
-            <span>How much tax does a freelancer pay on 1099 income in 2026?</span>
+            <span>Do I pay self-employment tax on gross revenue or on profit?</span>
             <span class="faq-icon">+</span>
           </button>
           <div class="faq-answer">
-            <p>A freelancer pays two separate federal taxes: self-employment tax of 15.3% on 92.35% of net profit (Social Security 12.4% up to the $184,500 base plus Medicare 2.9% uncapped), and ordinary income tax after the half-SE-tax deduction, the 20% QBI deduction, and the standard deduction ($16,100 single, $32,200 joint in 2026). Effective combined rates commonly land between 15% and 30%.</p>
+            <p>On profit, and specifically on 92.35 percent of it. In the worked example the tax base is $98,629.80, not the $120,000 you invoiced, because $13,200 of expenses came off first.</p>
           </div>
         </div>
-        
         <div class="faq-item">
           <button class="faq-question" onclick="toggleArticleFaq(this)">
-            <span>What is the difference between 1099 and W-2 tax treatment?</span>
+            <span>Is the 15.3 percent rate applied to all of my income if I earn more than $184,500?</span>
             <span class="faq-icon">+</span>
           </button>
           <div class="faq-answer">
-            <p>A W-2 employer withholds income tax, Social Security, and Medicare from every paycheck and pays half of the FICA taxes for you. A 1099 worker receives the full gross amount with nothing withheld and must pay both halves of Social Security and Medicare (the 15.3% self-employment tax) themselves, usually through quarterly estimated payments.</p>
+            <p>No. The Social Security piece stops at the $184,500 wage base, so income above it is taxed at 14.13 percent for the self-employment tax, a lower marginal rate than your first dollars.</p>
           </div>
         </div>
-        
         <div class="faq-item">
           <button class="faq-question" onclick="toggleArticleFaq(this)">
-            <span>What is the QBI deduction and who qualifies?</span>
+            <span>Can I write off my health insurance premium as a business expense?</span>
             <span class="faq-icon">+</span>
           </button>
           <div class="faq-answer">
-            <p>The qualified business income (QBI) deduction lets most self-employed taxpayers deduct up to 20% of qualified business income from taxable income. It is generally the lesser of 20% of QBI or 20% of taxable income before the deduction, and it phases out for certain specified service trades or businesses above income thresholds.</p>
+            <p>Not on Schedule C. Self-employed health insurance is an adjustment to income, so it reduces taxable income but leaves your self-employment tax unchanged.</p>
           </div>
         </div>
-        
         <div class="faq-item">
           <button class="faq-question" onclick="toggleArticleFaq(this)">
-            <span>Do freelancers need to pay estimated taxes?</span>
+            <span>Do I need to pay quarterly if my clients paid me all year and nobody withheld anything?</span>
             <span class="faq-icon">+</span>
           </button>
           <div class="faq-answer">
-            <p>Usually yes. Because no employer withholds from 1099 income, freelancers who expect to owe $1,000 or more for the year generally must make quarterly estimated payments on April 15, June 15, September 15, and January 15 to avoid an underpayment penalty.</p>
+            <p>Yes, and that is exactly why. With no withholding to count, the safe harbor is the test that decides whether you owe a penalty, and the full payment schedule is on the <a href="https://www.irs.gov/businesses/small-businesses-self-employed/pay-your-estimated-taxes">IRS estimated taxes page</a>.</p>
           </div>
         </div>
-        
-        <div class="faq-item">
-          <button class="faq-question" onclick="toggleArticleFaq(this)">
-            <span>What expenses can a freelancer deduct to lower 1099 taxes?</span>
-            <span class="faq-icon">+</span>
-          </button>
-          <div class="faq-answer">
-            <p>Freelancers deduct ordinary and necessary business expenses on Schedule C — home office, equipment, software, mileage, internet, phone, insurance, and professional services — which reduce net profit and therefore reduce both self-employment tax and income tax at the same time.</p>
-          </div>
-        </div>
-        
       </div>
+    </section>
+
+    <section class="article-section">
+      <h2>Sources</h2>
+      <ul><li>IRS: Rev. Proc. 2025-32, 2026 inflation adjustments: <a href="https://www.irs.gov/pub/irs-drop/rp-25-32.pdf">https://www.irs.gov/pub/irs-drop/rp-25-32.pdf</a></li><li>IRS: Instructions for Form 1040: <a href="https://www.irs.gov/instructions/i1040">https://www.irs.gov/instructions/i1040</a></li><li>IRS: Standard mileage rates: <a href="https://www.irs.gov/tax-professionals/standard-mileage-rates">https://www.irs.gov/tax-professionals/standard-mileage-rates</a></li><li>IRS: Pay your estimated taxes, Form 1040-ES: <a href="https://www.irs.gov/businesses/small-businesses-self-employed/pay-your-estimated-taxes">https://www.irs.gov/businesses/small-businesses-self-employed/pay-your-estimated-taxes</a></li><li>IRS: Retirement topics, contribution limits: <a href="https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-contributions">https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-contributions</a></li><li>Social Security Administration: 2026 COLA and taxable wage base: <a href="https://www.ssa.gov/oact/cola/cbb.html">https://www.ssa.gov/oact/cola/cbb.html</a></li></ul>
     </section>
 
     <div class="tool-embed-banner" style="margin-top: 48px;">

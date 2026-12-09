@@ -420,6 +420,19 @@
 <div id="shareText" style="display:none;"></div>
 </div>
 </div>
+<!-- calcworker-content-library -->
+<section class="seo-card" style="margin-bottom: 32px;">
+  <h2><span>💡</span> About This Calculator</h2>
+  <p class="cw-deep-text">Pick a model, enter the input and output token volumes your application sends, and it converts those into a monthly bill using the per-million-token rates you supply. It also divides the total by request volume so you get a cost per call, which is the figure that matters when you are deciding whether a feature is viable at scale. Use it while scoping a product, when you review a vendor quote, or when you need to defend an API line item on a budget review.</p>
+  <div class="cw-step-box">
+    <h3><span>📝</span> Worked Example</h3>
+    <p class="cw-step-intro"><strong>Your support assistant sends 50,000,000 input tokens and 10,000,000 output tokens a month at $0.15 per million input tokens and $0.60 per million output tokens. What is the monthly cost and the cost per request if you serve 200,000 requests?</strong></p>
+    <ul class="cw-vars-list"><li><span class="cw-var-symbol">Monthly input tokens:</span> <span>50,000,000</span></li><li><span class="cw-var-symbol">Monthly output tokens:</span> <span>10,000,000</span></li><li><span class="cw-var-symbol">Input price per million tokens:</span> <span>$0.15</span></li><li><span class="cw-var-symbol">Output price per million tokens:</span> <span>$0.60</span></li><li><span class="cw-var-symbol">Monthly requests:</span> <span>200,000</span></li><li><span class="cw-var-symbol">Tokens per request, input:</span> <span>250</span></li></ul>
+    <p class="cw-deep-text">Input cost = 50,000,000 / 1,000,000 x $0.15 = $7.50. Output cost = 10,000,000 / 1,000,000 x $0.60 = $6.00. Total monthly spend = $7.50 + $6.00 = $13.50. Cost per request = $13.50 / 200,000 = $0.0000675, roughly $0.00007 per call. Average input per request = 50,000,000 / 200,000 = 250 tokens, and average output = 10,000,000 / 200,000 = 50 tokens.</p>
+    <p class="cw-deep-text"><strong>Result:</strong> $13.50 a month, or about $0.00007 per request, with input tokens accounting for 55.6% of the spend and output the remaining 44.4%.</p>
+  </div>
+</section>
+
 <section class="tool-guide-section" style="margin-top:48px;padding:28px;background:var(--bg-surface,#ffffff);border:1px solid var(--border-subtle,#e5e7eb);border-radius:12px;line-height:1.7;color:var(--text-main,#1f2937);">
 <h2 style="color:var(--brand-primary,#2563eb);font-size:1.5rem;margin-bottom:12px;">How OpenAI API Pricing Works</h2>
 
@@ -435,6 +448,14 @@
 <h3 style="margin-top:28px;color:var(--brand-primary,#2563eb);font-size:1.3rem;">Frequently Asked Questions (FAQs)</h3>
 <div class="faq-item" style="margin-top:12px;">
 <details><summary>How much does the GPT-4o API cost?</summary><p>About $2.50 per million input tokens and $10 per million output tokens. A typical short chat request (500 in / 200 out) costs roughly $0.003.</p></details><details><summary>What is the cheapest OpenAI model?</summary><p>The mini models (GPT-4o mini, GPT-4.1 mini) at ~$0.15–$0.40 input per 1M tokens — roughly 15× cheaper than flagships, and sufficient for classification, extraction, and simple chat.</p></details><details><summary>Do cached tokens cost less?</summary><p>Yes — OpenAI's prompt caching discounts repeated prompt prefixes by 50%+ automatically once cached. Design prompts with stable prefixes to maximize cache hits.</p></details><details><summary>Input vs output tokens — which costs more?</summary><p>Output tokens, typically 2–4× the input price. Long generations (reports, code) dominate bills — constrain max_tokens where quality allows.</p></details><details><summary>How do I reduce my OpenAI API bill?</summary><p>Use mini models where quality suffices, enable prompt caching, use the Batch API for offline work (50% off), trim system prompts, and set max_tokens caps.</p></details>
+<details style="background: var(--bg-subtle); padding: 16px 20px; border-radius: var(--radius-lg); border: 1px solid var(--border); cursor: pointer; margin-bottom: 12px;">
+  <summary style="font-weight: 700; color: var(--text-main); outline: none;">Does a larger context window always cost more per request?</summary>
+  <p style="margin-top: 10px; margin-bottom: 0; color: var(--text-muted); font-size: 0.9rem; line-height: 1.6;">It costs more per token used, and billed tokens count everything you send including the system prompt, the retrieved documents and the conversation history. In the example, 250 input tokens per request produced $7.50 of the $13.50 monthly bill even though output was only 50 tokens per request. If you are re-sending a long history on every turn, trimming or summarizing that history is usually the fastest way to cut the input line, and at scale it dwarfs the per-request engineering savings.</p>
+</details>
+<details style="background: var(--bg-subtle); padding: 16px 20px; border-radius: var(--radius-lg); border: 1px solid var(--border); cursor: pointer; margin-bottom: 12px;">
+  <summary style="font-weight: 700; color: var(--text-main); outline: none;">How do I estimate tokens before I have integration logs?</summary>
+  <p style="margin-top: 10px; margin-bottom: 0; color: var(--text-muted); font-size: 0.9rem; line-height: 1.6;">A practical approximation is one token per roughly four characters of English text, so 1,000 words lands near 1,300 tokens. Multiply that estimate by the number of prompts you expect per user session and by your monthly active user count to get a first pass at volume. In this example, 200,000 requests at 250 input tokens each gives 50,000,000 tokens, and you can check that guess against actual usage once the integration has a week of logs.</p>
+</details>
 </div>
 <p style="margin-top:20px;font-size:0.78rem;color:var(--text-muted);">Last updated: November 26, 2026</p>
 </section>

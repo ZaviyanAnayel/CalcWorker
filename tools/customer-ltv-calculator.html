@@ -420,6 +420,19 @@
 <div id="shareText" style="display:none;"></div>
 </div>
 </div>
+<!-- calcworker-content-library -->
+<section class="seo-card" style="margin-bottom: 32px;">
+  <h2><span>💡</span> About This Calculator</h2>
+  <p class="cw-deep-text">It takes your average revenue per user, your gross margin, and your monthly churn rate, then divides out a lifetime value figure and compares it to what you spend to acquire a customer. The ratio between the two is the number investors and founders actually argue about, and a healthy business usually needs a ratio above three. Run it before you approve a new paid acquisition channel or raise prices, since it sets the ceiling on what a signup is allowed to cost you.</p>
+  <div class="cw-step-box">
+    <h3><span>📝</span> Worked Example</h3>
+    <p class="cw-step-intro"><strong>Your SaaS product sells for $50 a month at an 80% gross margin, churns 4% of customers each month, and paid acquisition costs $250 per customer. What is the lifetime value, the ratio, and how many months to recoup acquisition spend?</strong></p>
+    <ul class="cw-vars-list"><li><span class="cw-var-symbol">Average revenue per user:</span> <span>$50 per month</span></li><li><span class="cw-var-symbol">Gross margin:</span> <span>80%</span></li><li><span class="cw-var-symbol">Monthly customer churn:</span> <span>4%</span></li><li><span class="cw-var-symbol">Customer acquisition cost:</span> <span>$250</span></li><li><span class="cw-var-symbol">Implied average lifetime:</span> <span>25 months</span></li></ul>
+    <p class="cw-deep-text">Gross profit per customer per month = $50 x 0.80 = $40. Average lifetime = 1 / 0.04 = 25 months. Lifetime value = $40 x 25 = $1,000. LTV to CAC ratio = $1,000 / $250 = 4.0. Payback period = $250 / $40 = 6.25 months. If churn drops to 3%, lifetime becomes 33.3 months and LTV rises to $1,333, pushing the ratio to 5.33.</p>
+    <p class="cw-deep-text"><strong>Result:</strong> A $1,000 lifetime value against a $250 acquisition cost, a 4.0 LTV to CAC ratio, with payback inside seven months.</p>
+  </div>
+</section>
+
 <section class="tool-guide-section" style="margin-top:48px;padding:28px;background:var(--bg-surface,#ffffff);border:1px solid var(--border-subtle,#e5e7eb);border-radius:12px;line-height:1.7;color:var(--text-main,#1f2937);">
 <h2 style="color:var(--brand-primary,#2563eb);font-size:1.5rem;margin-bottom:12px;">How Customer Lifetime Value Works</h2>
 
@@ -435,6 +448,14 @@
 <h3 style="margin-top:28px;color:var(--brand-primary,#2563eb);font-size:1.3rem;">Frequently Asked Questions (FAQs)</h3>
 <div class="faq-item" style="margin-top:12px;">
 <details><summary>What is a good LTV to CAC ratio?</summary><p>3:1 or higher is the standard benchmark. Below 3:1 suggests unprofitable growth; above 5:1 suggests you could profitably spend more on acquisition.</p></details><details><summary>How do I calculate customer lifespan?</summary><p>1 ÷ churn rate (as a decimal). 5% monthly churn → 20-month lifespan. Use cohort-measured churn, not aspirational targets.</p></details><details><summary>Should LTV use revenue or gross profit?</summary><p>Gross profit — always subtract cost of goods/servicing. Revenue-based LTV overstates value, especially for low-margin businesses.</p></details><details><summary>How can I increase LTV?</summary><p>Reduce churn (biggest lever), raise prices or upsell (expansion revenue), and improve gross margin. Retention work compounds across every future cohort.</p></details><details><summary>LTV for e-commerce vs SaaS?</summary><p>E-commerce: average order value × purchase frequency × lifespan. SaaS: ARPU × margin ÷ churn. Same concept, different inputs.</p></details>
+<details style="background: var(--bg-subtle); padding: 16px 20px; border-radius: var(--radius-lg); border: 1px solid var(--border); cursor: pointer; margin-bottom: 12px;">
+  <summary style="font-weight: 700; color: var(--text-main); outline: none;">Why do most venture-backed teams want an LTV to CAC ratio above three?</summary>
+  <p style="margin-top: 10px; margin-bottom: 0; color: var(--text-muted); font-size: 0.9rem; line-height: 1.6;">A ratio above three means the gross profit a customer generates over their lifetime is three times what you paid to acquire them, leaving room for overhead, sales salaries and the churn you have not yet seen. At a ratio of 2.0, a customer who churns early can make the acquisition channel a net loss even when the spreadsheet shows a payback. The practical threshold for paid acquisition is often a ratio of 3.0 with payback under 12 months, because fast payback funds the next round of spend.</p>
+</details>
+<details style="background: var(--bg-subtle); padding: 16px 20px; border-radius: var(--radius-lg); border: 1px solid var(--border); cursor: pointer; margin-bottom: 12px;">
+  <summary style="font-weight: 700; color: var(--text-main); outline: none;">Should I use churn or retention to calculate lifetime value?</summary>
+  <p style="margin-top: 10px; margin-bottom: 0; color: var(--text-muted); font-size: 0.9rem; line-height: 1.6;">Both work as long as you are consistent, and they produce nearly identical answers when churn is low. At 4% monthly churn, the average customer stays 25 months; at 3% it is 33.3 months, so a one-point churn improvement lifts LTV from $1,000 to $1,333 on the same pricing. Some teams prefer a conservative capped lifetime, such as 24 months, because churn tends to rise as you scale paid acquisition and bring in lower-intent customers.</p>
+</details>
 </div>
 <p style="margin-top:20px;font-size:0.78rem;color:var(--text-muted);">Last updated: November 26, 2026</p>
 </section>

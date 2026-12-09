@@ -352,7 +352,7 @@
         <span>✍️ CalcWorker Research Team</span>
         <span>📅 Updated October 12, 2026</span>
         <span class="badge-verified">✓ Trinity Study Based</span>
-        <span>⏱️ 8 min read</span>
+        <span>⏱️ 12 min read</span>
         <span style="color:#60a5fa;">📈 Investments &amp; Retirement</span>
       </div>
     </header>
@@ -366,129 +366,108 @@
     <nav class="toc-box">
       <h3>Contents in this Guide</h3>
       <ul>
-        <li><a href="#overview">1. What FIRE Actually Means</a></li>
-        <li><a href="#formula">2. The FIRE Number &amp; the 4% Rule</a></li>
-        <li><a href="#example">3. Worked Example: A 35-Year-Old Saver</a></li>
-        <li><a href="#variants">4. Lean, Fat, Coast &amp; Barista FIRE</a></li>
-        <li><a href="#risks">5. Sequence Risk, Taxes &amp; Fees</a></li>
-        <li><a href="#faqs">6. Frequently Asked Questions (FAQs)</a></li>
+        <li><a href="#section-1">The 4% rule and the research behind it</a></li>
+        <li><a href="#section-2">Choosing your withdrawal rate: 3.5%, 4.0%, 4.5%</a></li>
+        <li><a href="#section-3">Accounts, taxes, and the real-world adjustments</a></li>
+        <li><a href="#section-4">FIRE, Coast FI, and full FI</a></li>
+        <li><a href="#section-5">Years to FIRE: a savings-rate model and a worked example</a></li>
+        <li><a href="#faqs">Frequently Asked Questions</a></li>
       </ul>
     </nav>
 
-    <section id="overview" class="article-section">
-      <h2>1. What FIRE Actually Means</h2>
-      <p>FIRE — <strong>Financial Independence, Retire Early</strong> — is built on a single, almost mechanical idea: when your invested assets generate enough to cover your living expenses forever, work becomes optional. There's no magic threshold and no lottery ticket involved; it's a function of your spending, your savings rate, and time.</p>
-      <p>What surprises most people is that the math has nothing to do with income and everything to do with the <em>gap</em> between income and spending. A $200,000 earner who spends $195,000 is further from independence than a $70,000 earner who spends $45,000. Your savings rate — the percentage of income you keep — is the single most powerful variable, because it determines both how fast your portfolio grows and how much you ultimately need.</p>
-    </section>
+        <section id="section-1" class="article-section">
+          <h2>The 4% rule and the research behind it</h2>
+          <p># FIRE Calculator Guide 2026: Your Number, Four Percent, and the Plan</p>
+          <p>FIRE is not a number someone else calculated for you. It is a spending target, a withdrawal rate, and a savings plan, and all three are inputs you control. The popular version says spend 4% of your portfolio per year and you can retire early. The accurate version says a 4% starting withdrawal rate, adjusted for the portfolio you actually hold, the taxes you actually pay, and the healthcare you actually buy, is a reasonable planning baseline.</p>
+          <p>The 4% rule comes from the Trinity Study by Philip Ferguson, Jean Brady and the late Robert D. Shiller, published on the University of Washington faculty page, <a href="https://faculty.washington.edu/jrube/Trinity.pdf">Trinity.pdf</a>. The study looked at rolling 30-year windows of U.S. market history and asked a single question: if you withdrew a fixed percentage of a diversified portfolio in the first year, then adjusted that withdrawal for inflation every year after, would the money last? A 4% initial withdrawal rate survived every 30-year period in the data.</p>
+          <p>Two things matter about that result. First, it is about the first-year withdrawal rate, not the average over 30 years, so it is the stress test that the first year of your retirement actually looks like. Second, it depends on a diversified U.S. stock and bond mix. The market portion produces the return; the bond portion is what makes the first year survivable when stocks fall.</p>
+        </section>
 
-    <section id="formula" class="article-section">
-      <h2>2. The FIRE Number &amp; the 4% Rule</h2>
-      <p>Your <strong>FIRE number</strong> is the portfolio size that makes you financially independent. The standard way to derive it is the <strong>4% rule</strong>, popularized by the 1998 Trinity Study, which found that withdrawing 4% of a balanced portfolio in year one — then adjusting that dollar amount for inflation each year — survived 30-year retirements across almost every historical market scenario.</p>
-      <div class="formula-box">
-        FIRE Number = Annual Expenses ÷ Safe Withdrawal Rate<br/><br/>
-        Example: $60,000 ÷ 0.04 = $1,500,000   (i.e., 25 × your annual spending)
-      </div>
-      <p>Then you project whether your savings will reach that number, using the future value of a growing annuity:</p>
-      <div class="formula-box">
-        FV = P(1+r)^t + C × [ ((1+r)^t − 1) ÷ r ]<br/><br/>
-        P = current savings | C = annual contribution | r = annual return | t = years
-      </div>
-      <p>The 4% rule is a heuristic, not a law of physics. For a 30-year retirement it has held up historically; for a 50-year early retirement it deserves a safety margin. The rule also assumes a stock-heavy, low-fee portfolio. Our calculator lets you dial the withdrawal rate down to 3% or lower to reflect that longer horizon.</p>
-    </section>
+        <section id="section-2" class="article-section">
+          <h2>Choosing your withdrawal rate: 3.5%, 4.0%, 4.5%</h2>
+          <p>The honest choice depends on your plan length and your tolerance for cutting back in a bad market year.</p>
+          <table class="data-table"><thead><tr><th>Withdrawal rate</th><th>Portfolio multiple</th><th>Fits which plan</th></tr></thead><tbody><tr><td>3.5%</td><td>28.6x annual spending</td><td>35 to 40+ years, or high healthcare cost</td></tr><tr><td>4.0%</td><td>25.0x annual spending</td><td>30-year horizon, balanced plan</td></tr><tr><td>4.5%</td><td>22.2x annual spending</td><td>25 years or less, higher risk tolerance</td></tr></tbody></table>
+          <p>These are planning choices, not research findings, and the gap between them is larger than it looks. On a $3.6 million portfolio, 3.5% is $126,000 a year and 4.5% is $162,000. That $36,000 is roughly $3,000 a month, and it is also the cushion that decides whether a 2008-style opening year is annoying or fatal.</p>
+          <p>The multiples collapse into two rules of thumb. The 25x rule says multiply your annual spending by 25 for a provisional number. The 30x rule is the conservative version, used for a 40-year horizon or a plan with high medical costs. On $12,000 a month of spending, 25x gives $3,600,000 and 30x gives $4,320,000. The 30x number is not wrong; it is a different plan with a different risk profile and a different date on the calendar.</p>
+          <p>A number is only as good as the spending underneath it. $12,000 a month that includes a $900 gym membership and two international flights is a number you can lower quickly if the market cooperates, and that flexibility is worth something the multiple cannot show.</p>
+        </section>
 
-    <section id="example" class="article-section">
-      <h2>3. Worked Example: A 35-Year-Old Saver</h2>
-      <p>Meet a 35-year-old with <strong>$100,000</strong> invested, adding <strong>$20,000/year</strong>, earning <strong>7%</strong>, and planning to spend <strong>$60,000/year</strong> in retirement:</p>
-      <ol>
-        <li><strong>FIRE number:</strong> $60,000 ÷ 0.04 = <strong>$1,500,000</strong>.</li>
-        <li><strong>Growth over 25 years (to age 60):</strong> FV = 100,000 × (1.07)^25 + 20,000 × [((1.07)^25 − 1) ÷ 0.07] ≈ <strong>$1,807,700</strong>.</li>
-        <li><strong>Result:</strong> roughly <strong>$307,700 past</strong> the FIRE number by age 60.</li>
-        <li><strong>Solve for the actual crossing point:</strong> the portfolio hits $1.5M at about <strong>age 57.6</strong> — over two years earlier than planned.</li>
-      </ol>
-      <p>Now stress-test the assumptions. Drop the return to 6% and the FI age slips to roughly 59. Lower the withdrawal rate to 3.5% (raising the target to $1.71M) and it moves past 61. Raise contributions to $30,000/year and FI arrives around 54. These sensitivities are why running the numbers — not guessing — matters. Try the <a href="https://www.calcworker.com/tools/fire-calculator">FIRE calculator</a> yourself; small changes compound dramatically over 20+ years.</p>
-      <div class="tip-card">
-        <strong>💡 Strategic Pro Tip:</strong><br/>
-        Cutting expenses is the highest-leverage move in all of FIRE. Trimming $5,000/year of spending lowers your FIRE number by $125,000 (at 4%) <em>and</em> raises your savings rate by the same $5,000. It attacks the problem from both ends at once.
-      </div>
-    </section>
+        <section id="section-3" class="article-section">
+          <h2>Accounts, taxes, and the real-world adjustments</h2>
+          <p>Each account type has a different tax character at withdrawal, so the order you fill them in matters.</p>
+          <p><strong>Taxable brokerage and savings.</strong> No annual limit, no required minimum distributions, but dividends and capital gains are taxed every year at your ordinary rates. Early withdrawals hit the 2026 single-filer brackets, which run 10% to $12,400, 12% to $50,400, 22% to $105,700 and 24% to $201,775 per <a href="https://www.irs.gov/pub/irs-drop/rp-25-32.pdf">IRS Rev. Proc. 2025-32</a>. Gains held more than a year get long-term capital gains rates.</p>
+          <p><strong>Traditional 401(k) and traditional IRA.</strong> Contributions reduce taxable income now and withdrawals are taxed as ordinary income later. For someone in a high bracket now and a lower bracket in retirement, this is usually the right place for the first dollars. The 2026 limits are an employee elective deferral of $24,500, an IRA contribution of $7,500 across all IRA types combined, a 401(k) catch-up of $8,000 at age 50 and $11,250 for ages 60 to 63, and an IRA catch-up of $1,100 at age 50 for a total IRA limit of $8,600, per <a href="https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-contributions">IRS retirement limits</a>.</p>
+          <p><strong>Roth 401(k) and Roth IRA.</strong> Contributions are made after tax, qualified withdrawals are tax-free, and there is no required minimum distribution. This is the right home for money you expect to draw down in your 60s and 70s. Direct Roth IRA contributions phase out for 2026 from $81,000 to $91,000 of modified adjusted gross income for a single filer covered by a work plan, and from $133,000 to $143,000 married filing jointly.</p>
+          <p><strong>Required minimum distributions.</strong> At 73 you must begin taking RMDs from traditional accounts, with the Uniform Lifetime Table divisor at 26.5 for age 73 and 24.6 at age 75, per <a href="https://www.irs.gov/publications/p590b">IRS Pub 590-B</a>. Missing one costs a 25% excise tax, reduced to 10% if you correct it within two calendar years.</p>
+          <p><strong>Healthcare.</strong> This is the largest gap between a spreadsheet number and a real budget. Before 65 you need insurance you buy yourself, through an employer plan or the <a href="https://www.cms.gov/marketplace">CMS Marketplace</a>. After 65, Medicare Parts B and D plus a Medigap or Medicare Advantage plan. Health FSA limits for a small employer in 2026 are $6,450 single and $13,100 family, per <a href="https://www.irs.gov/pub/irs-drop/rp-25-32.pdf">IRS Rev. Proc. 2025-32</a>, and those cover the working years, not retirement healthcare.</p>
+          <p><strong>Longevity.</strong> Planning to 95 rather than 85 is cheap insurance against the most common failure mode. Each extra decade at a $12,000 monthly spending level costs $1,440,000 of additional portfolio at 4%.</p>
+          <p><strong>Taxes on withdrawals.</strong> A portfolio that pays 22% federal income tax on part of its withdrawals needs more than 25x if that withdrawal happens in a high bracket. If more than half the portfolio sits in taxable accounts, raise the multiple from 25 to 26 or 27.</p>
+          <p><strong>Sequence-of-returns risk.</strong> A $3.6 million portfolio that falls 30% in its first retiree year loses about $1.08 million before a single withdrawal. A 3.5% rate on the reduced balance is $88,200, roughly $7,350 a month, which is not enough. This argues for a higher multiple and a cash or Treasury bridge for the first years.</p>
+          <p><strong>Withdrawal sequencing.</strong> Once you retire, the order you draw from each account changes what you pay. A common sequence: taxable accounts first, then traditional accounts as your bracket fills, then Roth, which you leave untouched as the largest and most tax-efficient balance. Plan the first three years explicitly, because that is where sequence risk bites and where you have no salary to fall back on.</p>
+        </section>
 
-    <section id="variants" class="article-section">
-      <h2>4. Lean, Fat, Coast &amp; Barista FIRE</h2>
-      <p>FIRE is a spectrum, not a single target. Knowing which flavor fits you changes the number you chase:</p>
-      <ul>
-        <li><strong>Lean FIRE:</strong> retiring on minimal spending, often under $40,000/year — FIRE number around $1,000,000. Low cost of living, but less cushion for healthcare or surprises.</li>
-        <li><strong>Fat FIRE:</strong> a $100,000+/year lifestyle — FIRE number $2,500,000+. Comfortable, but demands a much higher savings rate or income for longer.</li>
-        <li><strong>Coast FIRE:</strong> save enough <em>early</em> that compounding alone reaches your number by traditional retirement age, then work only to cover current expenses. The classic "front-load and relax" path.</li>
-        <li><strong>Barista FIRE:</strong> semi-retire early with part-time work that provides benefits (notably health insurance), letting a smaller portfolio stretch further.</li>
-      </ul>
-      <p>Model any of these with our <a href="https://www.calcworker.com/tools/compound-interest">compound interest calculator</a> to see how an early lump sum grows, and pair it with the <a href="https://www.calcworker.com/tools/inflation-retirement-calculator">inflation &amp; retirement (4% rule) calculator</a> to stress-test withdrawals against rising prices.</p>
-    </section>
+        <section id="section-4" class="article-section">
+          <h2>FIRE, Coast FI, and full FI</h2>
+          <p><strong>FI</strong> is financial independence: portfolio at the target multiple, withdrawals funded by the portfolio.</p>
+          <p><strong>Coast FI</strong> is the state where your current savings, left alone, would grow to your FI number by your intended retirement age with no further contributions. It makes FIRE a matter of waiting rather than earning, and it survives a job loss and a bad market.</p>
+          <p><strong>FIRE</strong> adds a job you never have to leave. Coasting is reachable by many more people than full FIRE, and the years in between are where lifestyle creep is most dangerous, because income is high and the goal feels close.</p>
+        </section>
 
-    <section id="risks" class="article-section">
-      <h2>5. Sequence Risk, Taxes &amp; Fees</h2>
-      <h3>Sequence-of-Returns Risk</h3>
-      <p>The 4% rule's biggest weakness is <strong>sequence risk</strong>: a bear market in the first few years of retirement depletes a portfolio far faster than the same decline later, because you're selling assets at the bottom. Mitigations include a larger bond allocation ("bond tent") in the years around retirement, flexible withdrawals (trimming spending 10–20% in down years), and part-time income that reduces drawdowns.</p>
-      <h3>Healthcare Before Medicare</h3>
-      <p>Early retirees must budget health insurance explicitly. Pre-Medicare coverage — ACA marketplace or otherwise — can run $500–$1,500 per month per person depending on age and location. That single line item can raise your FIRE number by six figures.</p>
-      <h3>Fees and Taxes Are Silent Killers</h3>
-      <p>A 1% advisory fee over 40 years can consume nearly a third of your potential wealth. Prefer low-cost index funds, and fill tax-advantaged accounts first. Use our <a href="https://www.calcworker.com/tools/roth-ira-calculator">Roth IRA calculator</a> to see how tax-free growth compounds, and track overall progress with the <a href="https://www.calcworker.com/tools/net-worth-calculator">net worth calculator</a>.</p>
-    </section>
+        <section id="section-5" class="article-section">
+          <h2>Years to FIRE: a savings-rate model and a worked example</h2>
+          <p>Years to independence is driven mostly by your savings rate and only secondarily by your return. The table models a $144,000 annual spending target, a $3,600,000 target, a $300,000 starting portfolio, and a constant annual real return applied to the balance.</p>
+          <table class="data-table"><thead><tr><th>Savings rate</th><th>Implied gross income</th><th>Annual savings</th><th>Years at 4% real</th><th>Years at 5% real</th></tr></thead><tbody><tr><td>10%</td><td>$160,000</td><td>$16,000</td><td>44</td><td>38</td></tr><tr><td>20%</td><td>$180,000</td><td>$36,000</td><td>34</td><td>30</td></tr><tr><td>30%</td><td>$205,714</td><td>$61,714</td><td>26</td><td>23</td></tr><tr><td>40%</td><td>$240,000</td><td>$96,000</td><td>20</td><td>19</td></tr><tr><td>50%</td><td>$288,000</td><td>$144,000</td><td>16</td><td>15</td></tr><tr><td>60%</td><td>$360,000</td><td>$216,000</td><td>12</td><td>11</td></tr></tbody></table>
+          <p>Moving from a 20% savings rate to a 40% rate removes about 14 years at a 4% real return. Moving the assumed return from 4% to 6% real removes about 4 years at the same savings rate. Saving more beats investing better, and it is fully under your control.</p>
+          <p>Your spending target is $12,000 a month, or $144,000 a year. At 4%, your number is $144,000 divided by 0.04, which is <strong>$3,600,000</strong>. At 3.5% it is $4,114,286. At 4.5% it is $3,200,000. Your current portfolio is $300,000, so you need $3,300,000 more at the 4% number, $3,814,286 at 3.5%, and $2,900,000 at 4.5%.</p>
+          <p>Your income is $180,000, so you spend $144,000 and save $36,000, a 20% savings rate. At a 5% real return with $36,000 added each year, the portfolio reaches $3.6 million in <strong>30 years</strong>. At 4% real it takes 34 years, and at 6% real, 26.</p>
+          <p>Raise your income by $30,000, keep spending at $12,000 a month, and you save $66,000 a year, a 40% savings rate. The same 5% real return reaches $3.6 million in <strong>19 years</strong>. Eleven years earlier for a $30,000 pay increase, with spending unchanged.</p>
+        </section>
 
     <section id="faqs" class="article-section">
-      <h2>6. Frequently Asked Questions (FAQs)</h2>
+      <h2>Frequently Asked Questions</h2>
       <div class="faq-list">
-
         <div class="faq-item">
           <button class="faq-question" onclick="toggleArticleFaq(this)">
-            <span>What is the 4% rule?</span>
+            <span>Does the 4% rule still work if I retire at 45?</span>
             <span class="faq-icon">+</span>
           </button>
           <div class="faq-answer">
-            <p>The 4% rule, from the 1998 Trinity Study, says a retiree can withdraw 4% of their portfolio in year one of retirement and adjust that dollar amount for inflation each year, and historically survive a 30-year retirement in most market scenarios. It implies you need 25 times your annual expenses invested.</p>
+            <p>Not with the same number. The rule is built on 30-year windows, and 45 to 95 is 50 years, which needs a lower rate or a bigger portfolio. At $12,000 a month of spending, a 40-year horizon at 3.5% points to about $4.11 million rather than $3.6 million.</p>
           </div>
         </div>
-
         <div class="faq-item">
           <button class="faq-question" onclick="toggleArticleFaq(this)">
-            <span>What is a good FIRE number?</span>
+            <span>Should I count my house as part of my portfolio?</span>
             <span class="faq-icon">+</span>
           </button>
           <div class="faq-answer">
-            <p>It depends entirely on spending. At $40,000/year of expenses your FIRE number is $1,000,000; at $80,000/year it is $2,000,000. Cutting expenses is the highest-leverage move because it shrinks the target and simultaneously speeds up your savings rate.</p>
+            <p>Partly. A paid-off home provides housing without creating cash flow. If you would otherwise pay $1,000 a month in rent, count that $12,000 as covered by the house and require the portfolio to cover the remaining $132,000.</p>
           </div>
         </div>
-
         <div class="faq-item">
           <button class="faq-question" onclick="toggleArticleFaq(this)">
-            <span>Is the 4% rule still safe in 2026?</span>
+            <span>How do I account for Social Security in the plan?</span>
             <span class="faq-icon">+</span>
           </button>
           <div class="faq-answer">
-            <p>Many planners now suggest 3.5–4% as a starting point, with flexibility to cut spending in down years. Early retirees facing 40+ year horizons often target 3–3.5% for extra margin, since a longer retirement leaves more time for sequence-of-returns risk to bite.</p>
+            <p>Treat it as a partial offset, not a plan. The 2026 taxable wage base of $184,500, per the <a href="https://www.ssa.gov/oact/cola/cbb.html">SSA COLA table</a>, caps how much of your lifetime earnings enters the benefit formula, and the benefit itself is indexed and uncertain. Model it as a discount you might receive, not a number you can count on.</p>
           </div>
         </div>
-
         <div class="faq-item">
           <button class="faq-question" onclick="toggleArticleFaq(this)">
-            <span>What investment return should I assume?</span>
+            <span>What if my income is unstable, like a freelancer?</span>
             <span class="faq-icon">+</span>
           </button>
           <div class="faq-answer">
-            <p>US stocks have returned about 10% nominal (roughly 7% after inflation) long-term. A 7% nominal assumption is common for stock-heavy portfolios; use 5–6% to be conservative or if you hold a meaningful bond allocation.</p>
+            <p>Use a conservative savings rate and smooth your withdrawals. A bad market year can coincide with a bad work year, which is the same problem twice. Set the withdrawal rate from the number you want to spend, not from what you happened to earn in the good years.</p>
           </div>
         </div>
-
-        <div class="faq-item">
-          <button class="faq-question" onclick="toggleArticleFaq(this)">
-            <span>What are Lean FIRE, Fat FIRE, and Coast FIRE?</span>
-            <span class="faq-icon">+</span>
-          </button>
-          <div class="faq-answer">
-            <p>Lean FIRE is retiring on minimal spending (often under $40k/year); Fat FIRE targets a higher-spending lifestyle ($100k+/year) and a larger portfolio. Coast FIRE is the middle path: save enough early that compounding alone reaches your number by traditional retirement age, then work only to cover expenses.</p>
-          </div>
-        </div>
-
       </div>
+    </section>
+
+    <section class="article-section">
+      <h2>Sources</h2>
+      <ul><li>University of Washington: Trinity Study working paper, the 4% rule: <a href="https://faculty.washington.edu/jrube/Trinity.pdf">https://faculty.washington.edu/jrube/Trinity.pdf</a></li><li>IRS: Revenue Procedure 2025-32, 2026 brackets and standard deduction: <a href="https://www.irs.gov/pub/irs-drop/rp-25-32.pdf">https://www.irs.gov/pub/irs-drop/rp-25-32.pdf</a></li><li>IRS: Retirement topics, 2026 contribution limits: <a href="https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-contributions">https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-contributions</a></li><li>IRS: Publication 590-B, required minimum distributions: <a href="https://www.irs.gov/publications/p590b">https://www.irs.gov/publications/p590b</a></li><li>Social Security Administration: 2026 COLA and taxable wage base: <a href="https://www.ssa.gov/oact/cola/cbb.html">https://www.ssa.gov/oact/cola/cbb.html</a></li><li>CMS: Health insurance Marketplace: <a href="https://www.cms.gov/marketplace">https://www.cms.gov/marketplace</a></li></ul>
     </section>
 
     <div class="tool-embed-banner" style="margin-top: 48px;">

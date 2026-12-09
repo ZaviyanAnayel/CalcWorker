@@ -420,6 +420,19 @@
 <div id="shareText" style="display:none;"></div>
 </div>
 </div>
+<!-- calcworker-content-library -->
+<section class="seo-card" style="margin-bottom: 32px;">
+  <h2><span>💡</span> About This Calculator</h2>
+  <p class="cw-deep-text">It applies the standard card rate of 2.9% plus $0.30 to any transaction amount and shows you the fee, the amount that lands in your account, and the effective rate as a percentage of the charge. The flat $0.30 is what makes small transactions expensive, and the effective rate figure is the number to watch when your average order value drops. Use it to set prices, to model a marketplace payout split, or to check whether a per-order fee is worth it.</p>
+  <div class="cw-step-box">
+    <h3><span>📝</span> Worked Example</h3>
+    <p class="cw-step-intro"><strong>You process a $1,200 card charge through Stripe. What is the fee, what do you net, and what is the effective rate compared with a $25 order?</strong></p>
+    <ul class="cw-vars-list"><li><span class="cw-var-symbol">Transaction amount:</span> <span>$1,200</span></li><li><span class="cw-var-symbol">Percentage fee:</span> <span>2.9%</span></li><li><span class="cw-var-symbol">Fixed fee per transaction:</span> <span>$0.30</span></li><li><span class="cw-var-symbol">Comparison transaction:</span> <span>$25</span></li><li><span class="cw-var-symbol">Monthly processing volume:</span> <span>$40,000</span></li><li><span class="cw-var-symbol">Average order value:</span> <span>$120</span></li></ul>
+    <p class="cw-deep-text">Fee on $1,200 = $1,200 x 0.029 + $0.30 = $34.80 + $0.30 = $35.10. Net = $1,200 - $35.10 = $1,164.90. Effective rate = $35.10 / $1,200 = 2.93%. On a $25 order the fee is $25 x 0.029 + $0.30 = $0.73 + $0.30 = $1.03, an effective rate of 4.10%. On $40,000 of monthly volume across roughly 333 orders of $120, the fee bill is 333 x ($3.48 + $0.30) = $1,259.</p>
+    <p class="cw-deep-text"><strong>Result:</strong> $35.10 in fees and $1,164.90 net on $1,200, an effective rate of 2.93%, against 4.11% on a $25 order.</p>
+  </div>
+</section>
+
 <section class="tool-guide-section" style="margin-top:48px;padding:28px;background:var(--bg-surface,#ffffff);border:1px solid var(--border-subtle,#e5e7eb);border-radius:12px;line-height:1.7;color:var(--text-main,#1f2937);">
 <h2 style="color:var(--brand-primary,#2563eb);font-size:1.5rem;margin-bottom:12px;">How Stripe Fees Work</h2>
 
@@ -435,6 +448,14 @@
 <h3 style="margin-top:28px;color:var(--brand-primary,#2563eb);font-size:1.3rem;">Frequently Asked Questions (FAQs)</h3>
 <div class="faq-item" style="margin-top:12px;">
 <details><summary>How much does Stripe charge per transaction?</summary><p>2.9% + 30¢ for US domestic cards. International cards add 1.5%; ACH bank debits are 0.8% (capped at $5).</p></details><details><summary>What is Stripe's fee for international payments?</summary><p>An extra 1.5% on top of the domestic rate (so 4.4% + 30¢ for US businesses), plus 1% if currency conversion is needed.</p></details><details><summary>Does Stripe charge on refunds?</summary><p>The original processing fee is not returned on refunds (since 2020) — you eat the fee. Disputed payments add a $15 dispute fee.</p></details><details><summary>How can I reduce Stripe fees?</summary><p>Negotiate volume pricing above ~$80k/month, route small transactions to micropayment pricing or ACH, and use local payment methods where cheaper.</p></details><details><summary>Stripe vs PayPal fees?</summary><p>Nearly identical headline rates (2.9% + 30¢). Differences show up in international fees, dispute handling, and payout speed — compare on your actual transaction mix.</p></details>
+<details style="background: var(--bg-subtle); padding: 16px 20px; border-radius: var(--radius-lg); border: 1px solid var(--border); cursor: pointer; margin-bottom: 12px;">
+  <summary style="font-weight: 700; color: var(--text-main); outline: none;">How much does Stripe cost on a typical monthly SaaS volume?</summary>
+  <p style="margin-top: 10px; margin-bottom: 0; color: var(--text-muted); font-size: 0.9rem; line-height: 1.6;">On $40,000 of monthly card volume at a $120 average order value, roughly 333 transactions each carry $3.48 in percentage fees plus $0.30, for about $1,259 in fees, or 3.15% of revenue. On a $10,000 monthly plan in annual prepayment the same rate applies but the transaction count is smaller, which is why annual billing improves your effective take rate. If you are on a platform that also charges a monthly subscription, Shopify Basic at $39 a month and Shopify Advanced at $399 a month are the tiers to compare against a standalone processor.</p>
+</details>
+<details style="background: var(--bg-subtle); padding: 16px 20px; border-radius: var(--radius-lg); border: 1px solid var(--border); cursor: pointer; margin-bottom: 12px;">
+  <summary style="font-weight: 700; color: var(--text-main); outline: none;">What are the alternatives to card payments for lowering fees?</summary>
+  <p style="margin-top: 10px; margin-bottom: 0; color: var(--text-muted); font-size: 0.9rem; line-height: 1.6;">ACH bank debits typically cost around 0.8% with a $5 cap, which beats 2.9% plus $0.30 on any charge above about $50. Apple Pay and Google Pay still run through the standard card rails, so they do not cut the fee, they only raise the authorization rate. Splitting a large B2B invoice into ACH plus a card for the remainder is a common way to bring an effective rate down from 2.93% toward 1.5% without giving up card checkout.</p>
+</details>
 </div>
 <p style="margin-top:20px;font-size:0.78rem;color:var(--text-muted);">Last updated: November 26, 2026</p>
 </section>

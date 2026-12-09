@@ -425,6 +425,19 @@
 <div id="shareText" style="display:none;"></div>
 </div>
 </div>
+<!-- calcworker-content-library -->
+<section class="seo-card" style="margin-bottom: 32px;">
+  <h2><span>💡</span> About This Calculator</h2>
+  <p class="cw-deep-text">A property can meet its mortgage and still lose money once vacancy, management, repairs, and taxes are counted, which is why the monthly cheque matters more than the rent on the listing. This tool builds the true monthly picture from rent through to the money that actually reaches your account, including principal and interest on the loan. Use it before you buy and after you renovate, and to test whether a rent increase would change the outcome.</p>
+  <div class="cw-step-box">
+    <h3><span>📝</span> Worked Example</h3>
+    <p class="cw-step-intro"><strong>An investor buys a property with a $180,000 mortgage at 6.5% for 30 years and collects $2,400 a month in rent. Property tax is $3,200 a year, insurance $1,500, utilities $1,800, vacancy and credit loss 5% of rent, repairs $1,200, and management 8% of rent. What is the annual cash flow?</strong></p>
+    <ul class="cw-vars-list"><li><span class="cw-var-symbol">Loan amount:</span> <span>$180,000.00</span></li><li><span class="cw-var-symbol">Interest rate and term:</span> <span>6.50% for 30 years</span></li><li><span class="cw-var-symbol">Monthly rent:</span> <span>$2,400.00</span></li><li><span class="cw-var-symbol">Property tax:</span> <span>$3,200.00 per year</span></li><li><span class="cw-var-symbol">Insurance:</span> <span>$1,500.00 per year</span></li><li><span class="cw-var-symbol">Utilities:</span> <span>$1,800.00 per year</span></li><li><span class="cw-var-symbol">Vacancy and credit loss:</span> <span>5% of rent</span></li><li><span class="cw-var-symbol">Repairs and maintenance:</span> <span>$1,200.00 per year</span></li><li><span class="cw-var-symbol">Property management:</span> <span>8% of rent</span></li><li><span class="cw-var-symbol">Down payment for cash-on-cash:</span> <span>20% ($36,000.00)</span></li></ul>
+    <p class="cw-deep-text">Monthly payment = 180,000 x (0.065/12) / (1 - (1 + 0.065/12)^-360) = $1,137.72, or $13,652.64 a year. Annual rent = 2,400 x 12 = $28,800.00. Vacancy = 28,800 x 0.05 = $1,440.00. Management = 28,800 x 0.08 = $2,304.00. Total outgoings = 13,652.64 + 3,200 + 1,500 + 1,800 + 1,440 + 1,200 + 2,304 = $25,096.64. Annual cash flow = 28,800 - 25,096.64 = $3,703.36, or $308.61 a month. Cash-on-cash return = 3,703.36 / 36,000 = 10.29%.</p>
+    <p class="cw-deep-text"><strong>Result:</strong> The property generates $3,703.36 a year in cash flow, roughly $308.61 a month, for a 10.29% cash-on-cash return on a $36,000 down payment.</p>
+  </div>
+</section>
+
 <section class="tool-guide-section" style="margin-top:48px;padding:28px;background:var(--bg-surface,#ffffff);border:1px solid var(--border-subtle,#e5e7eb);border-radius:12px;line-height:1.7;color:var(--text-main,#1f2937);">
 <h2 style="color:var(--brand-primary,#2563eb);font-size:1.5rem;margin-bottom:12px;">How Rental Cash Flow Works</h2>
 
@@ -440,6 +453,14 @@
 <h3 style="margin-top:28px;color:var(--brand-primary,#2563eb);font-size:1.3rem;">Frequently Asked Questions (FAQs)</h3>
 <div class="faq-item" style="margin-top:12px;">
 <details><summary>What is good cash flow for a rental?</summary><p>Many investors want $200–$300+ per month per unit after all reserves, or a cash-on-cash return above 8–12%. In expensive markets investors sometimes accept thinner cash flow for appreciation — know which game you are playing.</p></details><details><summary>Should I include principal paydown as profit?</summary><p>For cash flow, no — only actual cash in minus cash out. But remember part of your P&I builds equity (amortization benefit), which is a real return on top of cash flow.</p></details><details><summary>What vacancy rate should I assume?</summary><p>5% (about 18 days/year) is standard for stable markets; use 8–10% for rougher areas or single-family homes where one vacancy means 100% vacancy.</p></details><details><summary>Does cash flow include appreciation?</summary><p>No. Cash flow is operational only. Total return = cash flow + principal paydown + appreciation + tax benefits. Appreciation is the least certain of the four.</p></details><details><summary>How do HOA fees affect the analysis?</summary><p>They are a straight reduction of cash flow and they rise over time — $300/month HOA on a $2,000 rent wipes out most profit. Always include them in "other" costs.</p></details>
+<details style="background: var(--bg-subtle); padding: 16px 20px; border-radius: var(--radius-lg); border: 1px solid var(--border); cursor: pointer; margin-bottom: 12px;">
+  <summary style="font-weight: 700; color: var(--text-main); outline: none;">Does this cash flow figure include my principal payments?</summary>
+  <p style="margin-top: 10px; margin-bottom: 0; color: var(--text-muted); font-size: 0.9rem; line-height: 1.6;">No, because the loan payment shown includes principal and interest together and the whole amount leaves your account each month. Equity builds because part of that payment reduces the loan balance, and the principal portion is effectively savings rather than spending. Analysts often strip principal out and report cash flow before financing alongside debt service separately, which gives a clearer picture of the property's own performance.</p>
+</details>
+<details style="background: var(--bg-subtle); padding: 16px 20px; border-radius: var(--radius-lg); border: 1px solid var(--border); cursor: pointer; margin-bottom: 12px;">
+  <summary style="font-weight: 700; color: var(--text-main); outline: none;">How much rent increase would make this property cash flow positive?</summary>
+  <p style="margin-top: 10px; margin-bottom: 0; color: var(--text-muted); font-size: 0.9rem; line-height: 1.6;">Run the numbers with a higher rent and watch the vacancy, management, and tax lines move with it, since rent increases also raise the percentage-based costs. In this example the property already produces positive cash flow at $2,400 a month, but a unit with a larger mortgage or heavier expenses would need a meaningful increase to cross into positive territory. Local rent rules, tenant turnover, and the risk of losing a tenant at a higher price all argue for a conservative assumption.</p>
+</details>
 </div>
 <p style="margin-top:20px;font-size:0.78rem;color:var(--text-muted);">Last updated: November 26, 2026</p>
 </section>

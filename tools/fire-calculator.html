@@ -423,6 +423,19 @@
 <div id="shareText" style="display:none;"></div>
 </div>
 </div>
+<!-- calcworker-content-library -->
+<section class="seo-card" style="margin-bottom: 32px;">
+  <h2><span>💡</span> About This Calculator</h2>
+  <p class="cw-deep-text">It starts from your annual spending, applies the 4% rule from the Trinity Study to get a target nest egg, and then compounds your current savings plus annual contributions until you hit that number. The output is a date and an age, so you can see whether financial independence in nine years or thirty-five is a realistic plan on your current savings rate. Use it when you are choosing between a leaner lifestyle and an earlier retirement date, or when a raise changes what is actually required.</p>
+  <div class="cw-step-box">
+    <h3><span>📝</span> Worked Example</h3>
+    <p class="cw-step-intro"><strong>You spend $48,000 a year, have $300,000 saved, add $40,000 a year, and earn 7% on your portfolio. What is your FIRE number, and when do you reach it from age 32?</strong></p>
+    <ul class="cw-vars-list"><li><span class="cw-var-symbol">Annual spending:</span> <span>$48,000</span></li><li><span class="cw-var-symbol">Current savings:</span> <span>$300,000</span></li><li><span class="cw-var-symbol">Annual contribution:</span> <span>$40,000</span></li><li><span class="cw-var-symbol">Annual return:</span> <span>7%</span></li><li><span class="cw-var-symbol">Current age:</span> <span>32</span></li></ul>
+    <p class="cw-deep-text">FIRE number = $48,000 / 0.04 = $1,200,000. Portfolio after 10 years = $300,000 x 1.07^10 + $40,000 x (1.07^10 - 1) / 0.07 = $300,000 x 1.96715 + $40,000 x 13.81643 = $590,145 + $552,658 = $1,142,803. After 10.5 years the balance is about $1,201,800, so the target is crossed at roughly 10 years and 6 months. Adding that to age 32 puts you at about 42 and 6 months.</p>
+    <p class="cw-deep-text"><strong>Result:</strong> A $1,200,000 target reached at roughly age 42, meaning you need to save $40,000 a year at a 7% return from where you are now.</p>
+  </div>
+</section>
+
 <section class="tool-guide-section" style="margin-top:48px;padding:28px;background:var(--bg-surface,#ffffff);border:1px solid var(--border-subtle,#e5e7eb);border-radius:12px;line-height:1.7;color:var(--text-main,#1f2937);">
 <h2 style="color:var(--brand-primary,#2563eb);font-size:1.5rem;margin-bottom:12px;">How the FIRE Number and the 4% Rule Work</h2>
 
@@ -439,6 +452,14 @@
 <h3 style="margin-top:28px;color:var(--brand-primary,#2563eb);font-size:1.3rem;">Frequently Asked Questions (FAQs)</h3>
 <div class="faq-item" style="margin-top:12px;">
 <details><summary>What is the 4% rule?</summary><p>The 4% rule comes from the Trinity Study (1998): withdrawing 4% of your portfolio in year one of retirement, then adjusting for inflation each year, historically survived 30-year retirements in most market scenarios. It implies you need 25× your annual expenses invested.</p></details><details><summary>What is a good FIRE number?</summary><p>It depends entirely on spending. At $40,000/year expenses, your FIRE number is $1,000,000; at $80,000/year it is $2,000,000. Cutting expenses is the highest-leverage move because it shrinks the target AND speeds up savings.</p></details><details><summary>Is the 4% rule still safe in 2026?</summary><p>Many planners now suggest 3.5–4% as a starting point, with flexibility to cut spending in down years. Early retirees (40+ year horizons) often target 3–3.5% for extra margin. This calculator lets you adjust the withdrawal rate.</p></details><details><summary>What return should I assume?</summary><p>US stocks have returned ~10% nominal (~7% after inflation) long-term. A 7% nominal assumption is common for stock-heavy portfolios; use 5–6% to be conservative or if you hold bonds.</p></details><details><summary>What are Lean FIRE and Fat FIRE?</summary><p>Lean FIRE means retiring on minimal spending (often under $40k/year); Fat FIRE targets a higher-spending lifestyle ($100k+/year) and a larger portfolio. Coast FIRE is the middle path: save enough early that compounding alone reaches your number by traditional retirement age.</p></details>
+<details style="background: var(--bg-subtle); padding: 16px 20px; border-radius: var(--radius-lg); border: 1px solid var(--border); cursor: pointer; margin-bottom: 12px;">
+  <summary style="font-weight: 700; color: var(--text-main); outline: none;">Does the 4% rule still hold up when a large share of the portfolio is in stocks?</summary>
+  <p style="margin-top: 10px; margin-bottom: 0; color: var(--text-muted); font-size: 0.9rem; line-height: 1.6;">The rule was built on historical US data where roughly three quarters of the portfolio was equities, and it survives withdrawals in the first three decades at a 95% success rate in the original Trinity Study. The math works because you are not selling a fixed dollar amount, you are adjusting spending slightly for inflation in the bad years. If you plan to retire before age 40, a stricter 3.5% withdrawal rate is safer, which raises the $48,000 example target from $1,200,000 to $1,371,429.</p>
+</details>
+<details style="background: var(--bg-subtle); padding: 16px 20px; border-radius: var(--radius-lg); border: 1px solid var(--border); cursor: pointer; margin-bottom: 12px;">
+  <summary style="font-weight: 700; color: var(--text-main); outline: none;">How does a 3% real return change the FIRE number versus 7% nominal?</summary>
+  <p style="margin-top: 10px; margin-bottom: 0; color: var(--text-muted); font-size: 0.9rem; line-height: 1.6;">At a 3% real return with no separate inflation adjustment, the target stays at $1,200,000 but takes closer to 15 years to reach. After 10 years the balance is $300,000 x 1.34392 + $40,000 x 11.46392 = $403,175 + $458,555 = $861,730, so you need closer to 15 years to cross the number. The gap between 7% and 3% is where sequence-of-returns risk lives, which is why many people build a year or two of cash into the plan before touching the stock portfolio.</p>
+</details>
 </div>
 <p style="margin-top:20px;font-size:0.78rem;color:var(--text-muted);">Last updated: November 26, 2026</p>
 </section>

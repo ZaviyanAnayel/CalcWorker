@@ -422,6 +422,19 @@
 <div id="shareText" style="display:none;"></div>
 </div>
 </div>
+<!-- calcworker-content-library -->
+<section class="seo-card" style="margin-bottom: 32px;">
+  <h2><span>💡</span> About This Calculator</h2>
+  <p class="cw-deep-text">Give it the purchase price, your down payment, the rent you collect, and the monthly bills you pay, and it returns the annual cash-on-cash return on the dollars you actually put in. Unlike a cap rate, which ignores financing, this measure nets out mortgage payments, so it tells you whether a leveraged rental is actually generating cash in the year you buy it. Reach for it when you are comparing two rentals, deciding whether to refinance, or arguing with yourself about whether that duplex on the market is worth the money.</p>
+  <div class="cw-step-box">
+    <h3><span>📝</span> Worked Example</h3>
+    <p class="cw-step-intro"><strong>You buy a $250,000 rental for $50,000 down and finance the rest at 7.21% over 30 years. Rents bring in $2,200 a month and the owner pays $500 a month in property taxes, insurance and maintenance. What is the cash-on-cash return, and how does it compare with the cap rate?</strong></p>
+    <ul class="cw-vars-list"><li><span class="cw-var-symbol">Purchase price:</span> <span>$250,000</span></li><li><span class="cw-var-symbol">Down payment:</span> <span>$50,000</span></li><li><span class="cw-var-symbol">Loan amount at 7.21% for 30 years:</span> <span>$200,000</span></li><li><span class="cw-var-symbol">Monthly rent:</span> <span>$2,200</span></li><li><span class="cw-var-symbol">Monthly operating expenses:</span> <span>$500</span></li><li><span class="cw-var-symbol">Cash invested:</span> <span>$50,000</span></li></ul>
+    <p class="cw-deep-text">Monthly payment on the $200,000 loan at 7.21% for 360 payments = $1,359, so annual debt service = $1,359 x 12 = $16,308. Gross rent = $2,200 x 12 = $26,400. Operating expenses = $500 x 12 = $6,000, so NOI = $26,400 - $6,000 = $20,400. Annual cash flow before tax = $20,400 - $16,308 = $4,092. Cash-on-cash return = $4,092 / $50,000 = 8.18%. Cap rate for comparison = $20,400 / $250,000 = 8.16%. The two land close together only because the loan rate of 7.21% sits just below the property's 8.16% yield, and only $2,100 of principal was paid down in year one.</p>
+    <p class="cw-deep-text"><strong>Result:</strong> 8.18% cash-on-cash return, generating $4,092 of pre-tax cash flow on $50,000 invested, against an 8.16% cap rate on the same property.</p>
+  </div>
+</section>
+
 <section class="tool-guide-section" style="margin-top:48px;padding:28px;background:var(--bg-surface,#ffffff);border:1px solid var(--border-subtle,#e5e7eb);border-radius:12px;line-height:1.7;color:var(--text-main,#1f2937);">
 <h2 style="color:var(--brand-primary,#2563eb);font-size:1.5rem;margin-bottom:12px;">How Cash-on-Cash Return Works</h2>
 
@@ -437,6 +450,14 @@
 <h3 style="margin-top:28px;color:var(--brand-primary,#2563eb);font-size:1.3rem;">Frequently Asked Questions (FAQs)</h3>
 <div class="faq-item" style="margin-top:12px;">
 <details><summary>What is a good cash-on-cash return?</summary><p>8–12% is the common target for buy-and-hold rentals in the US. Below 6% you should ask whether the risk premium over bonds is worth it; above 15% usually signals high risk, heavy leverage, or an exceptional deal.</p></details><details><summary>Cash-on-cash vs. cap rate — which matters?</summary><p>Both. Cap rate measures the property; cash-on-cash measures your investment including financing. Use cap rate to compare properties, cash-on-cash to compare against other uses of your cash.</p></details><details><summary>Does cash-on-cash include principal paydown?</summary><p>No — only actual cash flow. But your total return is higher: add equity built through amortization (often 2–4% more per year) plus appreciation and tax benefits.</p></details><details><summary>Can cash-on-cash be infinite?</summary><p>Yes — if a refinance returns all your invested cash (the BRRRR ideal), you earn cash flow on $0 invested. It is real, but remember the debt and risk remain.</p></details><details><summary>Is cash-on-cash before or after tax?</summary><p>Conventionally before tax (pre-tax cash flow). After-tax CoC is more precise but requires your full tax picture including depreciation.</p></details>
+<details style="background: var(--bg-subtle); padding: 16px 20px; border-radius: var(--radius-lg); border: 1px solid var(--border); cursor: pointer; margin-bottom: 12px;">
+  <summary style="font-weight: 700; color: var(--text-main); outline: none;">Why does my cash-on-cash return look so different from the cap rate on the same listing?</summary>
+  <p style="margin-top: 10px; margin-bottom: 0; color: var(--text-muted); font-size: 0.9rem; line-height: 1.6;">The cap rate divides net operating income by the property price and never touches your loan, while cash-on-cash divides cash flow after debt service by the cash you put down. On the example above, a $250,000 property with $20,400 NOI has an 8.16% cap rate, while $4,092 of cash flow on a $50,000 down payment is an 8.18% cash-on-cash return, so the two numbers nearly coincide. That is what happens when the property yields 8.16% and the loan costs 7.21%: the spread is thin, so leverage adds almost nothing. Push the property's yield to 10% and the same $200,000 loan at 7.21% lifts cash-on-cash well above the cap rate, because the wider spread now accrues to you instead of the lender.</p>
+</details>
+<details style="background: var(--bg-subtle); padding: 16px 20px; border-radius: var(--radius-lg); border: 1px solid var(--border); cursor: pointer; margin-bottom: 12px;">
+  <summary style="font-weight: 700; color: var(--text-main); outline: none;">Does cash-on-cash return account for principal paydown on the loan?</summary>
+  <p style="margin-top: 10px; margin-bottom: 0; color: var(--text-muted); font-size: 0.9rem; line-height: 1.6;">No. This calculation treats the full mortgage payment, principal and interest, as cash out the door, so it is a pure cash flow measure rather than an equity build measure. On a $200,000 loan at 7.21%, about $14,356 of the first year's $16,308 payment is interest and only $1,951 reduces principal, since the balance is still close to $198,050 after twelve payments. If you want to see equity accrual as well, run the same numbers through a cap rate and then add principal paydown separately, because an amortizing loan makes the cash-on-cash figure look worse in year one than the property's long-run earning power.</p>
+</details>
 </div>
 <p style="margin-top:20px;font-size:0.78rem;color:var(--text-muted);">Last updated: November 26, 2026</p>
 </section>

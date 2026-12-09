@@ -576,6 +576,19 @@ Calculate exact future or past dates (e.g. 30, 60, 90 days from now), compute to
 </div>
 </div>
 <!-- FAQ Accordion -->
+<!-- calcworker-content-library -->
+<section class="seo-card" style="margin-bottom: 32px;">
+  <h2><span>💡</span> About This Calculator</h2>
+  <p class="cw-deep-text">Months are not a fixed number of days and weekends disappear from every work timeline, so counting between two dates is where most planning mistakes begin. This tool measures the exact elapsed days, converts them into whole weeks and leftover days, counts calendar months, and strips out Saturdays and Sundays to give a true working-day count. It is the fastest way to check a contract deadline, count down to a due date, or size up a project window.</p>
+  <div class="cw-step-box">
+    <h3><span>📝</span> Worked Example</h3>
+    <p class="cw-step-intro"><strong>How many days, weeks, calendar months, and business days separate January 1, 2026 and June 30, 2026?</strong></p>
+    <ul class="cw-vars-list"><li><span class="cw-var-symbol">Start date:</span> <span>January 1, 2026</span></li><li><span class="cw-var-symbol">End date:</span> <span>June 30, 2026</span></li><li><span class="cw-var-symbol">Count weekends:</span> <span>No</span></li><li><span class="cw-var-symbol">Exclude public holidays:</span> <span>No holidays applied</span></li></ul>
+    <p class="cw-deep-text">Calendar days = 31 (Jan) + 28 (Feb, 2026 is not a leap year) + 31 (Mar) + 30 (Apr) + 31 (May) + 30 (Jun) = 181 days. In whole weeks that is 181 / 7 = 25 weeks and 6 remaining days. January 1, 2026 falls on a Thursday, so the 25 full weeks contain 25 x 5 = 125 weekdays, and the six trailing days (Thu, Fri, Sat, Sun, Mon, Tue) add 4 more, giving 129 business days. Calendar months = 6.</p>
+    <p class="cw-deep-text"><strong>Result:</strong> The two dates are 181 days apart, equal to 25 weeks and 6 days or 6 calendar months, with 129 business days once weekends are removed.</p>
+  </div>
+</section>
+
 <section class="seo-card" style="margin-top: 40px;">
 <h2>Frequently Asked Questions About Date Calculations</h2>
 <div style="display: flex; flex-direction: column; gap: 12px; margin-top: 16px;">
@@ -586,6 +599,14 @@ Calculate exact future or past dates (e.g. 30, 60, 90 days from now), compute to
 <details style="background: var(--bg-subtle); padding: 14px 18px; border-radius: 10px; border: 1px solid var(--border); cursor: pointer;">
 <summary style="font-weight: 700; color: var(--text-main);">How many business days are in a specific date range?</summary>
 <p style="margin-top: 8px; color: var(--text-muted); font-size: 0.88rem; line-height: 1.6;">Under 'Days Between Dates', the calculator automatically filters out Saturdays and Sundays to output your exact working business days for project planning and payroll.</p>
+</details>
+<details style="background: var(--bg-subtle); padding: 16px 20px; border-radius: var(--radius-lg); border: 1px solid var(--border); cursor: pointer; margin-bottom: 12px;">
+  <summary style="font-weight: 700; color: var(--text-main); outline: none;">How does the business day count change once holidays are added?</summary>
+  <p style="margin-top: 10px; margin-bottom: 0; color: var(--text-muted); font-size: 0.9rem; line-height: 1.6;">Every excluded holiday removes one weekday from the total, so a stretch containing three federal holidays drops by three days. The count here assumes only weekends are removed, which is why it reads 129 rather than a lower figure. If you are tracking a delivery promise or a payroll cycle, add the specific holidays that fall inside the window and the working-day count will shift accordingly.</p>
+</details>
+<details style="background: var(--bg-subtle); padding: 16px 20px; border-radius: var(--radius-lg); border: 1px solid var(--border); cursor: pointer; margin-bottom: 12px;">
+  <summary style="font-weight: 700; color: var(--text-main); outline: none;">Why does the calendar month count sometimes disagree with the day count?</summary>
+  <p style="margin-top: 10px; margin-bottom: 0; color: var(--text-muted); font-size: 0.9rem; line-height: 1.6;">Calendar months track how many month boundaries you cross, while days track the actual length of each one, and the two only agree when the shorter months line up. From January 15 to March 15 is two calendar months but 59 days, and February in a leap year stretches that by one more. Mid-month start dates are the usual source of confusion, so read both figures rather than assuming a month equals a fixed block of time.</p>
 </details>
 </div>
 </section>

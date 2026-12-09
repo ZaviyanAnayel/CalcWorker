@@ -610,6 +610,19 @@
 <!-- Contextual Internal Linking Section (ABOVE FAQ & FOOTER) -->
 <div class="cw-sources-box" style="margin: 28px 0; padding: 16px 18px; border-radius: var(--radius-md); background: var(--bg-subtle); border-left: 3px solid var(--brand-primary);"><p style="margin: 0 0 8px 0; font-weight: 700; color: var(--text-main);">Sources &amp; further reading</p><ul style="margin: 0; padding-left: 20px; font-size: 0.88rem; line-height: 1.7; color: var(--text-muted);"><li><a href="https://www.irs.gov/businesses/small-businesses-self-employed" target="_blank" rel="noopener">IRS — Small Business & Self-Employed</a> — IRS guidance for small businesses and self-employed workers.</li><li><a href="https://www.irs.gov/individuals/tax-withholding-estimator" target="_blank" rel="noopener">IRS Tax Withholding Estimator</a> — The IRS's own tool to check your paycheck withholding.</li><li><a href="https://www.irs.gov/businesses/gig-economy-tax-center" target="_blank" rel="noopener">IRS Gig Economy Tax Center</a> — IRS rules for gig, freelance, and platform income.</li></ul><p style="margin: 8px 0 0 0; font-size: 0.8rem; color: var(--text-muted);">Figures on this page are planning estimates. Check the official source above for the current rules and rates.</p></div>
 <p style="margin-top:20px;font-size:0.78rem;color:var(--text-muted);">Last updated: November 26, 2026</p>
+<!-- calcworker-content-library -->
+<section class="seo-card" style="margin-bottom: 32px;">
+  <h2><span>💡</span> About This Calculator</h2>
+  <p class="cw-deep-text">Self-employment income has no tax withholding taken out along the way, so the quarterly bill arrives in full and catches many freelancers off guard in April. This model applies the 15.3% self-employment rate to net Schedule C profit, splits the Social Security and Medicare halves apart, deducts half the total on your personal return, and divides the year into four estimated payments. It also prices what a write-off is actually worth in tax saved, which is the number most people underestimate when they decide whether a purchase is worth recording.</p>
+  <div class="cw-step-box">
+    <h3><span>📝</span> Worked Example</h3>
+    <p class="cw-step-intro"><strong>A freelancer bills $110,000 during the year and has $25,000 of deductible business expenses, including a $6,000 home office write-off. What is the self-employment tax, what is the quarterly payment, and how much does the home office save in tax?</strong></p>
+    <ul class="cw-vars-list"><li><span class="cw-var-symbol">Gross freelance revenue:</span> <span>$110,000.00</span></li><li><span class="cw-var-symbol">Total deductible business expenses:</span> <span>$25,000.00</span></li><li><span class="cw-var-symbol">Home office write-off included above:</span> <span>$6,000.00</span></li><li><span class="cw-var-symbol">Self-employment tax rate:</span> <span>15.30%</span></li><li><span class="cw-var-symbol">Net earnings factor:</span> <span>92.35%</span></li></ul>
+    <p class="cw-deep-text">Net Schedule C profit = 110,000 - 25,000 = $85,000.00. Social Security portion = 85,000 x 0.9235 x 0.124 = $9,734.13. Medicare portion = 85,000 x 0.9235 x 0.029 = $2,276.99. Total self-employment tax = 9,734.13 + 2,276.99 = $12,010.12, which is 14.13% of net profit. Half of that, $6,005.06, is deducted above the line, so taxable income on the personal return becomes 85,000 - 6,005.06 = $78,994.94. Each quarterly payment = 12,010.12 / 4 = $3,002.53. Tax saved by the home office write-off = 6,000 x 0.153 = $918.00.</p>
+    <p class="cw-deep-text"><strong>Result:</strong> Self-employment tax is $12,010.12, the quarterly estimated payment is $3,002.53, and the $6,000 home office write-off avoids $918.00 of tax.</p>
+  </div>
+</section>
+
 <section class="related-tools-section" style="margin-top: 40px; margin-bottom: 30px;">
 <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 16px; flex-wrap: wrap; gap: 8px;">
 <h3 style="font-size: 1.15rem; font-weight: 800; color: var(--text-main); display: flex; align-items: center; gap: 8px; margin: 0;">
@@ -710,6 +723,14 @@
 <details>
 <summary>What is the difference between W-2 and 1099 taxes?</summary>
 <p>W-2 employees split FICA taxes with their employer (7.65% employee, 7.65% employer). 1099 independent contractors are responsible for both portions (15.3% self-employment tax), but can write off business expenses to reduce their taxable net profit.</p>
+</details>
+<details style="background: var(--bg-subtle); padding: 16px 20px; border-radius: var(--radius-lg); border: 1px solid var(--border); cursor: pointer; margin-bottom: 12px;">
+  <summary style="font-weight: 700; color: var(--text-main); outline: none;">Do I really pay 15.3% on every dollar I earn?</summary>
+  <p style="margin-top: 10px; margin-bottom: 0; color: var(--text-muted); font-size: 0.9rem; line-height: 1.6;">No, because the tax applies to 92.35% of net profit rather than to gross revenue, and the deductible expenses you record reduce that profit before the rate is applied. On this example the effective burden works out to 14.13% of net profit, and it climbs only if you push income high enough to hit the Social Security wage cap. The Medicare half, meanwhile, continues with no upper limit.</p>
+</details>
+<details style="background: var(--bg-subtle); padding: 16px 20px; border-radius: var(--radius-lg); border: 1px solid var(--border); cursor: pointer; margin-bottom: 12px;">
+  <summary style="font-weight: 700; color: var(--text-main); outline: none;">What happens if my income stays below the withholding threshold?</summary>
+  <p style="margin-top: 10px; margin-bottom: 0; color: var(--text-muted); font-size: 0.9rem; line-height: 1.6;">You may owe nothing at all if your net earnings fall under the annual filing threshold, though you still need to file a return to claim deductions and any refund. In that situation the quarterly estimates refund with you in the spring, which is the reward for keeping income records accurate. A sudden large invoice or a second job can push you over the line mid-year, so review the estimate again whenever your workload changes.</p>
 </details>
 </div>
 </section>

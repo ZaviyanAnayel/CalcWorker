@@ -352,7 +352,7 @@
         <span>✍️ CalcWorker Research Team</span>
         <span>📅 Updated October 12, 2026</span>
         <span class="badge-verified">✓ 2026 Verified Formula</span>
-        <span>⏱️ 8 min read</span>
+        <span>⏱️ 11 min read</span>
         <span style="color:#60a5fa;">🏠 Real Estate &amp; Mortgages</span>
       </div>
     </header>
@@ -366,152 +366,120 @@
     <nav class="toc-box">
       <h3>Contents in this Guide</h3>
       <ul>
-        <li><a href="#overview">1. What a Mortgage Payment Really Is</a></li>
-        <li><a href="#formula">2. The PITI Formula, Broken Down</a></li>
-        <li><a href="#example">3. Step-by-Step Worked Example</a></li>
-        <li><a href="#nuances">4. PMI, Escrow &amp; Hidden Costs</a></li>
-        <li><a href="#benchmarks">5. 30-Year vs 15-Year: The Real Cost</a></li>
-        <li><a href="#faqs">6. Frequently Asked Questions (FAQs)</a></li>
+        <li><a href="#section-1">What each term in the formula means</a></li>
+        <li><a href="#section-2">The first twelve months of amortization</a></li>
+        <li><a href="#section-3">How the interest and principal split shifts</a></li>
+        <li><a href="#section-4">Total interest: 30-year against 15-year</a></li>
+        <li><a href="#section-5">Points and rate locks</a></li>
+        <li><a href="#section-6">Extra payments and biweekly</a></li>
+        <li><a href="#section-7">Taxes, insurance and mortgage insurance</a></li>
+        <li><a href="#faqs">Frequently Asked Questions</a></li>
       </ul>
     </nav>
 
-    <section id="overview" class="article-section">
-      <h2>1. What a Mortgage Payment Really Is</h2>
-      <p>Most homebuyers quote a monthly number from a lender's pre-approval letter without ever seeing what's inside it. A mortgage payment is not one number — it is a stack of four (sometimes five) obligations bundled together. The industry shorthand is <strong>PITI</strong>: Principal, Interest, property Taxes, and home Insurance. When your down payment is below 20%, a fifth item, <strong>PMI</strong> (private mortgage insurance), is layered on top.</p>
-      <p>Why does this matter in 2026? Because the average 30-year fixed rate has settled near <strong>6.8%</strong>, every quarter-point on the note rate moves your payment far more than buyers expect. On a $350,000 loan, a 0.25% rate difference is roughly <strong>$58 per month</strong> — over <strong>$20,000</strong> across the life of the loan. Understanding the components lets you see exactly where that money goes, and where you can claw some of it back.</p>
-      <p>This guide walks through the exact math, gives a fully worked example you can replicate by hand, and flags the costs most people forget. Use our free <a href="https://www.calcworker.com/tools/mortgage-calculator">mortgage calculator</a> to run your own numbers alongside.</p>
-    </section>
+        <section id="section-1" class="article-section">
+          <h2>What each term in the formula means</h2>
+          <p># Mortgage Payment Formula Explained: The 2026 Math Behind Every Payment</p>
+          <p>Every mortgage payment a lender sends you is the output of one formula:</p>
+          <p><strong>P = L × r(1+r)^n / ((1+r)^n − 1)</strong></p>
+          <p>Plug in four inputs and you get the principal-and-interest part of your payment. It is worth understanding, because the number the lender quotes you and the number you actually pay each month are not the same thing, and the gap between them is where taxes, insurance and mortgage insurance live.</p>
+          <p>This guide works through the formula with the 7.21% 30-year and 6.50% 15-year rates from the <a href="https://www.freddiemac.com/pmms">Freddie Mac Primary Mortgage Market Survey</a> as of 12/03/2026, and uses the 2026 loan limits from <a href="https://www.hud.gov/news/hud-no-25-145">HUD</a> and the <a href="https://www.fhfa.gov/data/conforming-loan-limit">FHFA</a>.</p>
+          <p><strong>L</strong> is the loan principal, the amount you actually borrow. If the home is $400,000 and you put 20% down, L is $320,000. This is the only term you control directly at the closing table.</p>
+          <p><strong>r</strong> is the monthly interest rate, and it is the annual rate divided by 12. At 7.21%, r = 0.0721 ÷ 12 = 0.00600833. Your lender quotes an annual rate, but interest accrues monthly, so this is the rate your balance is actually charged each month.</p>
+          <p><strong>n</strong> is the number of monthly payments. A 30-year mortgage is 360 payments, a 15-year mortgage is 180. Shorter loans mean fewer charges and a bigger payment.</p>
+          <p><strong>P</strong> is the answer: principal and interest only. It excludes property tax, homeowners insurance, HOA dues, and FHA mortgage insurance or conventional PMI.</p>
+          <p>Worked example. L = $400,000, r = 0.00600833, n = 360.</p>
+          <ul><li>(1 + r)^n = (1.00600833)^360 = 8.641083</li><li>Numerator: 400,000 × 0.00600833 × 8.641083 = $20,767.39</li><li>Denominator: 8.641083 − 1 = 7.641083</li><li>P = 20,767.39 ÷ 7.641083 = <strong>$2,717.86</strong> a month</li></ul>
+          <p>That is principal and interest. Every payment you have ever made on this loan, for 30 years, is that number: $978,430.03 in total, of which $578,430.03 is interest and $400,000.00 is principal. The lender does not make money on your principal. They make money on the interest, and most of it is collected in the first decade.</p>
+        </section>
 
-    <section id="formula" class="article-section">
-      <h2>2. The PITI Formula, Broken Down</h2>
-      <p>The heart of a mortgage is the amortized loan payment, calculated with the standard fixed-rate formula:</p>
-      <div class="formula-box">
-        M = P × [ r(1 + r)^n ] ÷ [ (1 + r)^n − 1 ]<br/><br/>
-        M = monthly principal &amp; interest | P = loan amount<br/>
-        r = monthly interest rate (annual rate ÷ 12) | n = total payments (years × 12)
-      </div>
-      <p>Then the full payment is assembled on top:</p>
-      <div class="formula-box">
-        PITI = M + (annual property tax ÷ 12) + (annual homeowners insurance ÷ 12) + PMI
-      </div>
-      <h3>Each Component, Explained</h3>
-      <ul>
-        <li><strong>Principal:</strong> the portion that pays down what you actually borrowed.</li>
-        <li><strong>Interest:</strong> the lender's charge, front-loaded. In the first years of a 30-year loan, over 70% of each payment is interest — that's why early extra payments are so powerful.</li>
-        <li><strong>Taxes:</strong> county/municipal property tax, typically 0.5%–2.0% of the home's assessed value per year depending on state, collected through escrow.</li>
-        <li><strong>Insurance:</strong> homeowners hazard insurance, typically $1,000–$2,500/year for a standard single-family home.</li>
-        <li><strong>PMI:</strong> applies when your loan-to-value (LTV) ratio exceeds 80%. It costs roughly 0.5%–1.0% of the loan amount per year and protects the <em>lender</em>, not you.</li>
-      </ul>
-      <p>The beauty of the amortization formula is that it holds a payment constant while the principal/interest split shifts every month. Payment one is almost all interest; payment 300 is almost all principal. Our calculator shows this year by year in the amortization schedule.</p>
-    </section>
+        <section id="section-2" class="article-section">
+          <h2>The first twelve months of amortization</h2>
+          <p>Amortization is the schedule that splits each payment between interest and principal. Interest is charged on the outstanding balance, so as the balance falls, the interest portion shrinks and the principal portion grows. Here are the first twelve payments on the $400,000 loan at 7.21%, with the balance carried forward each month:</p>
+          <table class="data-table"><thead><tr><th>Month</th><th>Interest</th><th>Principal</th><th>Payment</th><th>Balance</th></tr></thead><tbody><tr><td>1</td><td>$2,403.33</td><td>$314.53</td><td>$2,717.86</td><td>$399,685.47</td></tr><tr><td>2</td><td>$2,401.44</td><td>$316.42</td><td>$2,717.86</td><td>$399,369.05</td></tr><tr><td>3</td><td>$2,399.54</td><td>$318.32</td><td>$2,717.86</td><td>$399,050.74</td></tr><tr><td>4</td><td>$2,397.63</td><td>$320.23</td><td>$2,717.86</td><td>$398,730.50</td></tr><tr><td>5</td><td>$2,395.71</td><td>$322.16</td><td>$2,717.86</td><td>$398,408.35</td></tr><tr><td>6</td><td>$2,393.77</td><td>$324.09</td><td>$2,717.86</td><td>$398,084.26</td></tr><tr><td>7</td><td>$2,391.82</td><td>$326.04</td><td>$2,717.86</td><td>$397,758.22</td></tr><tr><td>8</td><td>$2,389.86</td><td>$328.00</td><td>$2,717.86</td><td>$397,430.22</td></tr><tr><td>9</td><td>$2,387.89</td><td>$329.97</td><td>$2,717.86</td><td>$397,100.25</td></tr><tr><td>10</td><td>$2,385.91</td><td>$331.95</td><td>$2,717.86</td><td>$396,768.30</td></tr><tr><td>11</td><td>$2,383.92</td><td>$333.94</td><td>$2,717.86</td><td>$396,434.36</td></tr><tr><td>12</td><td>$2,381.91</td><td>$335.95</td><td>$2,717.86</td><td>$396,098.41</td></tr></tbody></table>
+          <p>Read month one closely. You pay $2,403.33 of interest on $400,000 (that is 400,000 × 0.00600833) and only $314.53 knocks down principal. In the first year you pay $28,712.74 of interest and $3,901.59 of principal. Your balance has fallen by less than 1%.</p>
+        </section>
 
-    <section id="example" class="article-section">
-      <h2>3. Step-by-Step Worked Example</h2>
-      <p>Let's calculate a realistic 2026 purchase — a $450,000 home with 10% down, because many buyers can't reach 20%:</p>
-      <ol>
-        <li><strong>Loan amount:</strong> $450,000 − $45,000 (10% down) = <strong>$405,000</strong> borrowed.</li>
-        <li><strong>Monthly rate:</strong> 6.75% ÷ 12 = 0.005625. <strong>Payments:</strong> 30 × 12 = 360.</li>
-        <li><strong>Principal &amp; interest:</strong> M = 405,000 × [0.005625 × (1.005625)^360] ÷ [(1.005625)^360 − 1] ≈ <strong>$2,627/month</strong>.</li>
-        <li><strong>Escrow:</strong> property tax $5,400/year → $450/month; insurance $1,800/year → $150/month.</li>
-        <li><strong>PMI:</strong> LTV is 90%, so PMI at 0.65% of the loan = $405,000 × 0.0065 ÷ 12 ≈ <strong>$219/month</strong>.</li>
-        <li><strong>Total PITI:</strong> $2,627 + $450 + $150 + $219 = <strong>$3,446/month</strong>.</li>
-      </ol>
-      <p>Over 30 years this buyer pays roughly <strong>$540,700 in interest alone</strong> on top of the $405,000 principal. Two insights jump out. First, PMI costs $219/month yet builds zero equity — eliminating it early is pure savings. Second, the same home at 20% down would skip PMI entirely and cut the interest bill by roughly $67,500, because the loan is smaller to begin with.</p>
-      <div class="tip-card">
-        <strong>💡 Strategic Pro Tip:</strong><br/>
-        You can request PMI cancellation at 80% LTV under the Homeowners Protection Act — you don't have to wait for the automatic 78% trigger. If your home appreciates or you make extra payments, track your LTV and file the request in writing; it's often worth $150–$250/month.
-      </div>
-    </section>
+        <section id="section-3" class="article-section">
+          <h2>How the interest and principal split shifts</h2>
+          <p>The payment never changes, but its composition does. Interest as a share of the payment runs 88.4% in month 1, 83.5% at month 60, 76.4% at month 120, 66.2% at month 180, 51.6% at month 240, 30.6% at month 300 and 0.6% in the final payment, when the last $16.23 of interest is collected and $2,701.63 of the $2,717.86 payment retires the remaining balance. Interest and principal are equal at month 246. Cross that point and every dollar you send retires debt.</p>
+          <p>That is why an extra payment made in year three is worth more than the same payment made in year 20: early in the loan, an extra dollar is mostly interest, and it shortens the balance the interest is charged against.</p>
+        </section>
 
-    <section id="nuances" class="article-section">
-      <h2>4. PMI, Escrow &amp; Hidden Costs</h2>
-      <p>The most common miscalculation is treating the principal-and-interest figure as "the payment." Lenders quote P&amp;I because it's flattering, but escrow and PMI can add 30–40% on top. Always demand the PITI number before comparing offers.</p>
-      <h3>Escrow Cushion &amp; Annual Reanalysis</h3>
-      <p>Lenders are legally allowed to hold a cushion of up to two months of escrow payments (RESPA rules). When property taxes or insurance premiums rise — as they did broadly through the mid-2020s — your servicer sends an annual escrow analysis that can produce a surprise payment jump. Review that statement every year; billing errors on tax or insurance lines are common and reversible.</p>
-      <h3>Points, APR, and the Note Rate</h3>
-      <p>The note rate is what computes your payment; the <strong>APR</strong> folds in origination fees and points, so it's the true cost of credit. When two lenders quote "the same rate," compare APRs — a "6.5% with 1 point" offer may cost more than a "6.7% with zero points" offer depending on how long you stay. Related reading: our <a href="https://www.calcworker.com/tools/mortgage-refinance-calculator">mortgage refinance break-even calculator</a> does this math for refis, and our <a href="https://www.calcworker.com/tools/dti-calculator">DTI calculator</a> shows whether you'll qualify for either.</p>
-      <h3>Don't Forget the Upfront Bill</h3>
-      <p>Your monthly PITI is only half the picture. Closing costs run 2–5% of the purchase price — that's $9,000–$22,500 on this example home — plus moving and immediate repairs. Run our <a href="https://www.calcworker.com/tools/closing-costs-calculator">closing costs calculator</a> before you commit, and keep an emergency fund separate from your down payment.</p>
-    </section>
+        <section id="section-4" class="article-section">
+          <h2>Total interest: 30-year against 15-year</h2>
+          <p>The same $400,000 principal, priced at the two Freddie Mac benchmarks:</p>
+          <table class="data-table"><thead><tr><th>Term</th><th>Rate</th><th>Monthly payment</th><th>Total paid</th><th>Total interest</th></tr></thead><tbody><tr><td>30-year</td><td>7.21%</td><td>$2,717.86</td><td>$978,430.03</td><td>$578,430.03</td></tr><tr><td>15-year</td><td>6.50%</td><td>$3,484.43</td><td>$627,197.30</td><td>$227,197.30</td></tr></tbody></table>
+          <p>The 15-year costs $766.57 more a month and saves $351,232.73 of interest, and it starts with $1,317.76 of principal in month one against $314.53 on the 30-year. Check the 15-year inputs yourself: r = 0.065 ÷ 12 = 0.00541667, (1+r)^180 = 2.644201, so P = 400,000 × 0.00541667 × 2.644201 ÷ 1.644201 = $3,484.43.</p>
+          <p>Loans above the $832,750 conforming limit in 2026 are jumbo and price differently, but the formula is identical.</p>
+        </section>
 
-    <section id="benchmarks" class="article-section">
-      <h2>5. 30-Year vs 15-Year: The Real Cost</h2>
-      <p>Here's the same $405,000 loan across four common structures, showing why term length is the single biggest interest lever:</p>
-      <table class="data-table">
-        <thead>
-          <tr>
-            <th>Mortgage Structure</th>
-            <th>Rate (2026)</th>
-            <th>Monthly P&amp;I</th>
-            <th>Total Interest</th>
-            <th>Total Paid</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr><td><strong>30-Year Fixed</strong></td><td style="color:#38bdf8; font-weight:700;">6.75%</td><td>$2,627</td><td>$540,700</td><td>$945,700</td></tr>
-          <tr><td><strong>20-Year Fixed</strong></td><td style="color:#38bdf8; font-weight:700;">6.50%</td><td>$3,019</td><td>$319,600</td><td>$724,600</td></tr>
-          <tr><td><strong>15-Year Fixed</strong></td><td style="color:#38bdf8; font-weight:700;">6.00%</td><td>$3,418</td><td>$210,200</td><td>$615,200</td></tr>
-          <tr><td><strong>10-Year Fixed</strong></td><td style="color:#38bdf8; font-weight:700;">5.75%</td><td>$4,445</td><td>$128,400</td><td>$533,400</td></tr>
-        </tbody>
-      </table>
-      <p>The 15-year saves over <strong>$330,000 in interest</strong> versus the 30-year — but demands a $791/month higher payment. That's the real trade-off: cash flow today versus wealth tomorrow. A middle path many advisors endorse is taking the 30-year for safety and routing discretionary money to principal using our <a href="https://www.calcworker.com/tools/extra-mortgage-payment-calculator">extra mortgage payment calculator</a>, which shows the years and interest you'd shave off.</p>
-    </section>
+        <section id="section-5" class="article-section">
+          <h2>Points and rate locks</h2>
+          <p>One point is 1% of the loan amount, paid at closing. On $400,000 that is $4,000 up front. Points buy down your rate. Suppose a lender's sheet offers 6.96% instead of the 7.21% benchmark. That quarter-point drop moves the payment from $2,717.86 to $2,650.47, a saving of $67.39 a month, and cuts total interest by $24,259.70. At $67.39 a month, the $4,000 cost is recovered in about 60 months. That is the whole trade: points pay off only if you keep the loan long enough to cross that line, and the money comes out of cash you can put toward a larger down payment instead.</p>
+          <p>A rate lock is a promise from the lender to hold your rate through closing, for a fee that is a fraction of a percent of the loan and a window that typically runs 30 to 60 days. If rates fall during the lock you keep the higher rate; if they rise you keep the lower one. The lock protects you from a specific event, so it is worth more to you the closer you are to closing and the less certain you are about where rates go.</p>
+        </section>
+
+        <section id="section-6" class="article-section">
+          <h2>Extra payments and biweekly</h2>
+          <p>Extra principal is the most reliable way to cut interest, because it requires no refinancing and no negotiation. On the $400,000 30-year at 7.21%:</p>
+          <table class="data-table"><thead><tr><th>Extra principal</th><th>Months to pay off</th><th>Total interest</th><th>Interest saved</th></tr></thead><tbody><tr><td>None</td><td>360</td><td>$578,430.03</td><td>$0</td></tr><tr><td>$100 a month</td><td>320</td><td>$501,565.28</td><td>$76,864.75</td></tr><tr><td>$200 a month</td><td>290</td><td>$445,282.16</td><td>$133,147.87</td></tr><tr><td>$500 a month</td><td>230</td><td>$338,005.53</td><td>$240,424.50</td></tr></tbody></table>
+          <p>An extra $100 a month is 3.7% of the payment and removes 3 years and 4 months from the schedule. Verify with the same formula: raise P to $2,817.86 and rerun the amortization; interest per month on the shrinking balance falls faster.</p>
+          <p>Biweekly is a scheduling trick, not a rate trick. Paying half the monthly payment every two weeks means 26 payments a year, which is 13 monthly payments, one more than 12. That extra $2,717.86 of principal each year cuts the schedule to 283 months and total interest to $432,723.03, saving $145,707.00. Verify it with the same formula: raise the monthly payment to $2,944.35, which is $2,717.86 × 13 ÷ 12, and rerun the amortization on 360 payments. Check your lender's numbers: some biweekly programs instead round the payment up, which produces a different result. Biweekly helps. Extra principal directly helps more.</p>
+        </section>
+
+        <section id="section-7" class="article-section">
+          <h2>Taxes, insurance and mortgage insurance</h2>
+          <p>Your real monthly housing cost is principal and interest plus three escrowed items: property tax, homeowners insurance, and mortgage insurance. Taxes and insurance are collected by the servicer into an escrow account, one twelfth of the annual bill each month, and paid out for you when due. Mortgage insurance is billed separately.</p>
+          <p><strong>FHA example.</strong> A $400,000 home with 3.5% down: down payment $14,000, base loan $386,000. FHA charges an upfront MIP of 1.75% of the base loan, which is $6,755 and is normally added to the balance, giving a financed loan of $392,755. Principal and interest on that balance at 7.21% is $2,668.63. Annual FHA MIP on a loan with LTV over 95% is 0.55%, or $2,123 a year on the $386,000 base loan, which is $176.92 a month. Add taxes and insurance and the FHA payment on this home runs $2,845.55 before either, against $2,717.86 for the plain loan. The FHA limits themselves run from a $541,287 floor in low-cost areas to $1,249,125 in high-cost areas for one unit.</p>
+          <p><strong>Conventional PMI example.</strong> A $400,000 home with 10% down gives a $360,000 loan, principal and interest $2,446.08. Conventional PMI runs roughly 0.30% to 1.00% depending on credit score and LTV. At 0.55% that is $165 a month. Conventional PMI terminates automatically at 78% LTV, which on this loan happens at month 118, with a balance of $311,585.05 and $19,470 of PMI paid to that point. Compare that with FHA, where annual MIP runs for the life of the loan unless you put 10% or more down, in which case it drops off after 11 years.</p>
+        </section>
 
     <section id="faqs" class="article-section">
-      <h2>6. Frequently Asked Questions (FAQs)</h2>
+      <h2>Frequently Asked Questions</h2>
       <div class="faq-list">
-
         <div class="faq-item">
           <button class="faq-question" onclick="toggleArticleFaq(this)">
-            <span>What is a good mortgage rate in 2026?</span>
+            <span>Does the mortgage formula include property tax and insurance?</span>
             <span class="faq-icon">+</span>
           </button>
           <div class="faq-answer">
-            <p>In 2026 the average 30-year fixed rate sits near 6.8%. Borrowers with credit scores above 740 and a 20%+ down payment can often lock rates 0.3–0.5% below average, while sub-680 scores and low down payments push rates noticeably higher.</p>
+            <p>No. It covers principal and interest only. Property tax and homeowners insurance are escrow items your servicer collects one twelfth at a time, and FHA mortgage insurance or conventional PMI sits on top. On the $360,000 conventional loan above, principal and interest of $2,446.08 becomes roughly $2,611.08 with PMI at 0.55% before any tax or insurance line.</p>
           </div>
         </div>
-
         <div class="faq-item">
           <button class="faq-question" onclick="toggleArticleFaq(this)">
-            <span>What is PITI and why does my payment include more than principal and interest?</span>
+            <span>Should I pay points or put the cash toward the principal?</span>
             <span class="faq-icon">+</span>
           </button>
           <div class="faq-answer">
-            <p>PITI is Principal, Interest, property Taxes, and home Insurance. Lenders roll annual property tax and homeowners insurance into a monthly escrow payment so the full obligation is collected automatically. When your down payment is under 20%, PMI (private mortgage insurance) is added as a fifth component.</p>
+            <p>Points only pay off if you keep the loan past the break-even. One point on $400,000 is $4,000, and a quarter-point rate reduction saves $67.39 a month, so the money is recovered in about 60 months. If you are unsure you will stay five years, principal payments have no break-even to calculate.</p>
           </div>
         </div>
-
         <div class="faq-item">
           <button class="faq-question" onclick="toggleArticleFaq(this)">
-            <span>When does PMI go away?</span>
+            <span>How much does biweekly actually save?</span>
             <span class="faq-icon">+</span>
           </button>
           <div class="faq-answer">
-            <p>PMI is required on conventional loans with under 20% down and typically costs 0.5%–1.0% of the loan annually. It is automatically cancelled under the Homeowners Protection Act once your loan-to-value ratio reaches 78%, but you may request cancellation at 80% LTV, which usually happens within 7–10 years on a 30-year loan.</p>
+            <p>On the $400,000 30-year at 7.21%, biweekly cuts the term from 360 to 283 months and total interest from $578,430.03 to $432,723.03, a saving of $145,707.00. It works because 26 half-payments equal 13 monthly payments, so you make one extra payment of principal each year.</p>
           </div>
         </div>
-
         <div class="faq-item">
           <button class="faq-question" onclick="toggleArticleFaq(this)">
-            <span>30-year vs 15-year mortgage — which is better?</span>
+            <span>When does PMI or FHA MIP end?</span>
             <span class="faq-icon">+</span>
           </button>
           <div class="faq-answer">
-            <p>A 15-year mortgage carries a lower rate and can save $200,000+ in interest, but its monthly principal-and-interest payment runs roughly 40–50% higher. A 30-year loan maximizes cash-flow flexibility. Many advisors recommend taking the 30-year and making extra principal payments only when your budget allows.</p>
+            <p>Conventional PMI ends automatically when the balance reaches 78% LTV, month 118 on the $360,000 example, with $19,470 of PMI paid to that point. FHA annual MIP runs for the life of the loan unless you made a 10% or larger down payment, in which case it drops off after 11 years.</p>
           </div>
         </div>
-
-        <div class="faq-item">
-          <button class="faq-question" onclick="toggleArticleFaq(this)">
-            <span>How does the mortgage payment formula actually work?</span>
-            <span class="faq-icon">+</span>
-          </button>
-          <div class="faq-answer">
-            <p>The monthly principal-and-interest payment follows M = P × [ r(1+r)^n ] ÷ [ (1+r)^n − 1 ], where P is the loan amount, r is the monthly interest rate (annual rate ÷ 12), and n is the total number of payments (years × 12). Taxes, insurance, and PMI are then added on top.</p>
-          </div>
-        </div>
-
       </div>
+    </section>
+
+    <section class="article-section">
+      <h2>Sources</h2>
+      <ul><li>Freddie Mac Primary Mortgage Market Survey: <a href="https://www.freddiemac.com/pmms">https://www.freddiemac.com/pmms</a></li><li>HUD 2026 FHA loan limits: <a href="https://www.hud.gov/news/hud-no-25-145">https://www.hud.gov/news/hud-no-25-145</a></li><li>FHFA 2026 conforming loan limit: <a href="https://www.fhfa.gov/data/conforming-loan-limit">https://www.fhfa.gov/data/conforming-loan-limit</a></li><li>CFPB mortgage resources and Loan Estimate: <a href="https://www.consumerfinance.gov/mortgage/">https://www.consumerfinance.gov/mortgage/</a></li></ul>
     </section>
 
     <div class="tool-embed-banner" style="margin-top: 48px;">

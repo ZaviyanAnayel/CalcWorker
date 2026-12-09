@@ -421,6 +421,19 @@
 <div id="shareText" style="display:none;"></div>
 </div>
 </div>
+<!-- calcworker-content-library -->
+<section class="seo-card" style="margin-bottom: 32px;">
+  <h2><span>💡</span> About This Calculator</h2>
+  <p class="cw-deep-text">It estimates your total annual federal tax from business profit, applies the 15.3% self-employment tax and the 2026 brackets, then divides the result into four 1040-ES payments with the dates attached. It also checks that payment against the safe harbor, which is 90% of last year's tax or 100% of the current year for most people. Use it in January to set the schedule, or mid-year when income has run ahead of what you paid and you need to adjust.</p>
+  <div class="cw-step-box">
+    <h3><span>📝</span> Worked Example</h3>
+    <p class="cw-step-intro"><strong>You expect $120,000 of net profit from your freelance work and want to know each quarterly 1040-ES payment, plus whether the safe harbor lets you pay less. Your 2025 federal tax liability was $28,000.</strong></p>
+    <ul class="cw-vars-list"><li><span class="cw-var-symbol">Projected net profit:</span> <span>$120,000</span></li><li><span class="cw-var-symbol">Self-employment tax rate:</span> <span>15.3%</span></li><li><span class="cw-var-symbol">SE tax base factor:</span> <span>92.35%</span></li><li><span class="cw-var-symbol">Prior year federal tax:</span> <span>$28,000</span></li><li><span class="cw-var-symbol">2026 standard deduction, single:</span> <span>$16,100</span></li><li><span class="cw-var-symbol">Number of installments:</span> <span>4</span></li></ul>
+    <p class="cw-deep-text">SE tax = $120,000 x 0.9235 x 0.153 = $16,955. Half of that, $8,478, is deducted, so adjusted gross income = $111,522 and taxable income = $111,522 - $16,100 = $95,422. Federal income tax = $1,240 + $4,560 + $9,905 = $15,705. Total estimated tax = $16,955 + $15,705 = $32,660. Quarterly payment = $32,660 / 4 = $8,165. Safe harbor at 90% of the $28,000 prior-year tax = $25,200, so $6,300 per quarter would satisfy it.</p>
+    <p class="cw-deep-text"><strong>Result:</strong> $8,165 per quarter based on current-year income, or $6,300 per quarter if you stay on the prior-year safe harbor.</p>
+  </div>
+</section>
+
 <section class="tool-guide-section" style="margin-top:48px;padding:28px;background:var(--bg-surface,#ffffff);border:1px solid var(--border-subtle,#e5e7eb);border-radius:12px;line-height:1.7;color:var(--text-main,#1f2937);">
 <h2 style="color:var(--brand-primary,#2563eb);font-size:1.5rem;margin-bottom:12px;">How Quarterly Estimated Taxes Work</h2>
 
@@ -435,6 +448,14 @@
 <h3 style="margin-top:28px;color:var(--brand-primary,#2563eb);font-size:1.3rem;">Frequently Asked Questions (FAQs)</h3>
 <div class="faq-item" style="margin-top:12px;">
 <details><summary>When are quarterly taxes due?</summary><p>Typically April 15, June 15, September 15, and January 15 of the following year. If a date falls on a weekend or holiday, the deadline shifts to the next business day.</p></details><details><summary>What is the underpayment penalty?</summary><p>The IRS charges interest (the federal rate, adjusted quarterly — recently around 8%) on the shortfall for the period it was unpaid. Safe-harbor payments avoid it entirely.</p></details><details><summary>Who must pay quarterly estimated tax?</summary><p>Generally anyone expecting to owe $1,000+ at filing after withholding and credits — freelancers, landlords, investors, and retirees with untaxed income.</p></details><details><summary>What if my income is uneven?</summary><p>You can use the annualized income installment method (Schedule AI) to match payments to when income was actually earned — useful for seasonal businesses.</p></details><details><summary>Can I just increase W-2 withholding instead?</summary><p>Yes. Withholding is treated as paid evenly all year even if increased in December — a legitimate year-end catch-up strategy if you also hold a W-2 job.</p></details>
+<details style="background: var(--bg-subtle); padding: 16px 20px; border-radius: var(--radius-lg); border: 1px solid var(--border); cursor: pointer; margin-bottom: 12px;">
+  <summary style="font-weight: 700; color: var(--text-main); outline: none;">When are the 2026 1040-ES payments actually due?</summary>
+  <p style="margin-top: 10px; margin-bottom: 0; color: var(--text-muted); font-size: 0.9rem; line-height: 1.6;">The four installments fall on April 15, June 15, September 15 and January 15 of the following year, so for 2026 that means April 15, June 15, September 15, 2026 and January 15, 2027. If April 15 lands on a weekend or holiday, the payment shifts to the next business day, though January has no such shift because it is a fixed calendar date. June 15, 2026 and September 15, 2026 both fall on weekdays, so those dates are firm.</p>
+</details>
+<details style="background: var(--bg-subtle); padding: 16px 20px; border-radius: var(--radius-lg); border: 1px solid var(--border); cursor: pointer; margin-bottom: 12px;">
+  <summary style="font-weight: 700; color: var(--text-main); outline: none;">What is the penalty for underpaying quarterly estimates?</summary>
+  <p style="margin-top: 10px; margin-bottom: 0; color: var(--text-muted); font-size: 0.9rem; line-height: 1.6;">The IRS computes interest from April 15 on the shortfall between what you paid and what you owed, and it does so without regard to whether the bill was later paid in full. In this example, paying $6,300 each quarter against a $32,660 liability leaves $7,460 short and accrues interest for most of the year. If the underpayment exceeds 10% of the current-year tax, a nondeductible penalty can also apply, though paying the safe-harbor amount generally avoids it.</p>
+</details>
 </div>
 <p style="margin-top:20px;font-size:0.78rem;color:var(--text-muted);">Last updated: November 26, 2026</p>
 </section>

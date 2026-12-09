@@ -418,6 +418,19 @@
 <div id="shareText" style="display:none;"></div>
 </div>
 </div>
+<!-- calcworker-content-library -->
+<section class="seo-card" style="margin-bottom: 32px;">
+  <h2><span>💡</span> About This Calculator</h2>
+  <p class="cw-deep-text">It takes your LLC's net profit, applies the 15.3% self-employment tax to the 92.35% base, deducts the half of that tax which is allowed on Schedule C, and then applies the 2026 federal single-filer brackets to what remains. The result shows the combined self-employment and income tax bill and the effective rate, which is the number that surprises owners who assumed LLC status meant a lighter load. Use it when you set your own draw, or when you are deciding whether to elect S-corp treatment instead.</p>
+  <div class="cw-step-box">
+    <h3><span>📝</span> Worked Example</h3>
+    <p class="cw-step-intro"><strong>Your single-member LLC earns $120,000 of net profit this year. What self-employment tax applies, and what is your total federal tax bill after the half-SE-tax deduction?</strong></p>
+    <ul class="cw-vars-list"><li><span class="cw-var-symbol">LLC net profit:</span> <span>$120,000</span></li><li><span class="cw-var-symbol">Self-employment tax rate:</span> <span>15.3%</span></li><li><span class="cw-var-symbol">SE tax base factor:</span> <span>92.35%</span></li><li><span class="cw-var-symbol">2026 standard deduction, single:</span> <span>$16,100</span></li><li><span class="cw-var-symbol">Marginal bracket applied:</span> <span>22%</span></li></ul>
+    <p class="cw-deep-text">SE tax base = $120,000 x 0.9235 = $110,820. Self-employment tax = $110,820 x 0.153 = $16,955. Deduction = $8,478, so adjusted gross income = $120,000 - $8,478 = $111,522. Taxable income = $111,522 - $16,100 = $95,422. Federal income tax = $1,240 (10% on the first $12,400) + $4,560 (12% on the next $38,000) + $9,905 (22% on $45,022) = $15,705. Total tax = $16,955 + $15,705 = $32,660, an effective rate of 27.2%.</p>
+    <p class="cw-deep-text"><strong>Result:</strong> $32,660 of combined federal tax on $120,000 of profit, a 27.2% effective rate once the half-SE-tax deduction is applied.</p>
+  </div>
+</section>
+
 <section class="tool-guide-section" style="margin-top:48px;padding:28px;background:var(--bg-surface,#ffffff);border:1px solid var(--border-subtle,#e5e7eb);border-radius:12px;line-height:1.7;color:var(--text-main,#1f2937);">
 <h2 style="color:var(--brand-primary,#2563eb);font-size:1.5rem;margin-bottom:12px;">How LLC Taxation Works</h2>
 
@@ -432,6 +445,14 @@
 <h3 style="margin-top:28px;color:var(--brand-primary,#2563eb);font-size:1.3rem;">Frequently Asked Questions (FAQs)</h3>
 <div class="faq-item" style="margin-top:12px;">
 <details><summary>Do LLCs pay corporate tax?</summary><p>No, by default. A single-member LLC is taxed as a sole proprietorship and a multi-member LLC as a partnership — profits pass through to owners' personal returns. An LLC can elect S-corp or C-corp taxation with Form 2553 or 8832.</p></details><details><summary>What is the self-employment tax rate in 2026?</summary><p>15.3% total: 12.4% Social Security on earnings up to the $176,100 wage base plus 2.9% Medicare on all earnings. It applies to 92.35% of net profit, and half is deductible against income tax.</p></details><details><summary>Can an LLC reduce self-employment tax?</summary><p>Electing S-corp taxation lets you take part of the profit as distributions not subject to SE tax — you only pay payroll tax on a reasonable W-2 salary. It typically pays off around $60k–$80k+ in profit.</p></details><details><summary>Do I owe quarterly estimated taxes as an LLC owner?</summary><p>Yes, if you expect to owe $1,000+ — the IRS wants pay-as-you-go via Form 1040-ES, due April, June, September, and January. Safe harbor: pay 100% of last year's tax (110% at higher incomes).</p></details><details><summary>What is the QBI deduction?</summary><p>Section 199A lets eligible pass-through owners deduct up to 20% of qualified business income. Service businesses phase out above certain income thresholds. It can significantly cut the income-tax layer.</p></details>
+<details style="background: var(--bg-subtle); padding: 16px 20px; border-radius: var(--radius-lg); border: 1px solid var(--border); cursor: pointer; margin-bottom: 12px;">
+  <summary style="font-weight: 700; color: var(--text-main); outline: none;">What happens to the self-employment tax if my LLC has a real loss?</summary>
+  <p style="margin-top: 10px; margin-bottom: 0; color: var(--text-muted); font-size: 0.9rem; line-height: 1.6;">A loss reduces the 92.35% base, so the SE tax goes to zero once net earnings fall below zero. For a rental-only LLC the passive loss generally cannot offset your W-2 salary, and a loss in one year does not create a self-employment tax credit in another. If the loss instead comes from an active trade or business you materially participate in, it can offset other income, which is one reason landlords and consultants keep activities in separate entities.</p>
+</details>
+<details style="background: var(--bg-subtle); padding: 16px 20px; border-radius: var(--radius-lg); border: 1px solid var(--border); cursor: pointer; margin-bottom: 12px;">
+  <summary style="font-weight: 700; color: var(--text-main); outline: none;">Is a single-member LLC taxed the same as a sole proprietorship?</summary>
+  <p style="margin-top: 10px; margin-bottom: 0; color: var(--text-muted); font-size: 0.9rem; line-height: 1.6;">Yes, for federal purposes. A default single-member LLC is disregarded as an entity, so the profit flows onto Schedule C on your personal return and the SE tax calculation is identical. The LLC only becomes a separate taxpayer when you file Form 8832 and elect S-corp status, which is the step that splits profit into payroll wages and tax-free distributions and can remove the SE tax on the distribution portion.</p>
+</details>
 </div>
 <p style="margin-top:20px;font-size:0.78rem;color:var(--text-muted);">Last updated: November 26, 2026</p>
 </section>

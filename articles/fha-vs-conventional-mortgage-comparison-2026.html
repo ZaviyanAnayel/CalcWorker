@@ -344,170 +344,125 @@
     <div class="toc-box">
       <h3>Table of Contents</h3>
       <ul>
-        <li><a href="#section-1">Foundations: Credit Scores, Down Payments & Mortgage Insurance</a></li>
-<li><a href="#section-2">Side‑by‑Side Comparison Table</a></li>
-<li><a href="#section-3">2026 Sample Calculation: $350,000 Purchase</a></li>
-<li><a href="#section-4">Optimization Strategies to Lower Costs</a></li>
-      <li><a href="#section-4">Second example: what 10% down changes</a></li>
-        <li><a href="#section-5">Common mistakes that cost homebuyers real money</a></li>
-        <li><a href="#author-note">A note from the author</a></li>
-</ul>
+        <li><a href="#section-1">The five inputs a calculator needs</a></li>
+        <li><a href="#section-2">The arithmetic, line by line</a></li>
+        <li><a href="#section-3">The 2026 input table</a></li>
+        <li><a href="#section-4">The down payment decision, done as math</a></li>
+        <li><a href="#section-5">Worked example: a $400,000 purchase, 10% down</a></li>
+        <li><a href="#section-6">Second worked example: what the calculator gets wrong</a></li>
+        <li><a href="#section-7">The crossover: when refinancing out of FHA pays</a></li>
+        <li><a href="#faqs">Frequently Asked Questions</a></li>
+      </ul>
     </div>
 
-    
         <section id="section-1" class="article-section">
-          <h2>Foundations: Credit Scores, Down Payments & Mortgage Insurance</h2>
-          <p>When you start shopping for a mortgage, three numbers dominate the conversation: the minimum credit score required, the down‑payment percentage, and the cost of mortgage insurance. Understanding the math behind each component lets you forecast total out‑of‑pocket costs before you sign a loan estimate.</p>
-<div class='formula-box'>
-  <strong>Monthly Mortgage Insurance (PMI/MIP) = Loan Amount × Annual Rate ÷ 12</strong>
-</div>
-<p>For FHA loans the annual MIP is <strong>0.55%</strong> of the loan amount for most 30-year loans (0.50% if the loan-to-value is 95% or less), on top of a one-time upfront MIP of 1.75% that is usually financed into the loan. The annual MIP ends after 11 years only if you put 10% or more down at purchase; otherwise it stays for the life of the loan (<a href="https://www.hud.gov/news/hud-no-25-145" target="_blank" rel="noopener">HUD Mortgagee Letter 2025-23</a>). Conventional loans use a cancellable PMI that typically starts at 0.30%–0.55% and drops off once the loan-to-value (LTV) falls below 80%.</p>
-<p>Credit score thresholds also differ. In 2026 most lenders require:</p>
-<ul>
-  <li><strong>FHA:</strong> Minimum 580 for the 3.5% down‑payment option; 500–579 can still qualify with a 10% down payment.</li>
-  <li><strong>Conventional:</strong> Minimum 620 for a 3% down payment, though the most competitive rates appear at 700+.</li>
-</ul>
-<p>These baselines feed directly into the interest rate you’ll receive, which in turn changes the monthly principal‑and‑interest (P&I) payment.</p>
-<p>One more number matters before you compare anything: the rate itself. The Freddie Mac benchmark for a 30-year fixed mortgage was 7.21% on December 3, 2026 (15-year: 6.50%), up from 6.19% a year earlier, and the 2026 range ran from 5.98% to 7.40%. A half-point difference in rate is worth about $115 a month on a $340,000 loan — more than the entire MIP-versus-PMI gap in the example below — so the rate you actually qualify for matters at least as much as the loan program you choose.</p>
+          <h2>The five inputs a calculator needs</h2>
+          <p># FHA vs Conventional Mortgage Comparison 2026</p>
+          <p>Every FHA-versus-conventional calculator reduces to five moving parts: the base loan, the financed upfront premium, the principal-and-interest payment, the insurance layer, and the loan limits that decide program availability at your price point. If you can compute those five by hand, you no longer need the tool. If you cannot, the tool will give you a confident number that is wrong in the direction that costs you thousands.</p>
+          <p>This guide takes the calculator apart: the inputs, the formula behind each one, a full side-by-side worked example at the 7.21% benchmark from the <a href="https://www.freddiemac.com/pmms">Freddie Mac Primary Mortgage Market Survey</a>, and the crossover math for refinancing out of FHA once you have equity.</p>
+          <p>Every one of these calculators asks for the same things. If yours does not, it is guessing.</p>
+          <ol><li><strong>Purchase price.</strong> The contract price, not the appraised value. The lender finances against the lower of the two for conventional loans, and the appraised value for FHA.</li><li><strong>Down payment in dollars or percent.</strong> This sets LTV, which sets your insurance tier and, for FHA, whether the annual MIP ever falls off.</li><li><strong>Credit score band.</strong> Not for pricing the loan directly, but for deciding which program you can use at all. FHA at 3.5% down needs 580. Scores of 500–579 need 10% down. Conventional needs 620 minimum. Below 620 with 20% down, your only path is FHA.</li><li><strong>Interest rate and term.</strong> Use 7.21% for the 30-year fixed and 6.50% for the 15-year fixed, the December 3, 2026 PMMS benchmarks, as your baseline.</li><li><strong>Property tax rate, homeowners insurance and any HOA dues.</strong> These are identical under both programs, so calculators that omit them still rank the two programs correctly.</li><li><strong>Expected holding period.</strong> Ten years, fifteen years, thirty. The FHA MIP termination at year 11 makes this a required input, not a nicety.</li></ol>
+          <p>The two numbers that differentiate the programs are the insurance inputs, hardcoded by law, not by lender: FHA upfront MIP at 1.75% of the base loan, FHA annual MIP at 0.55% above 95% LTV and 0.50% at 90% LTV or below, and conventional PMI somewhere in the 0.30%–1.00% range depending on credit tier and LTV. The <a href="https://www.hud.gov/news/hud-no-25-145">HUD 2026 loan limits release</a> and the <a href="https://www.fhfa.gov/data/conforming-loan-limit">FHFA conforming limit page</a> supply the price ceilings.</p>
+          <p>One more input matters more than it looks: how long you expect to keep the loan. Every FHA-versus-conventional calculator is implicitly answering a question about total cost over a horizon, and the answer changes at 11 years, when an FHA loan funded with 10% or more down sheds its annual MIP.</p>
         </section>
-        
 
         <section id="section-2" class="article-section">
-          <h2>Side‑by‑Side Comparison Table</h2>
-          <table class='data-table'>
-  <thead><tr><th>Feature</th><th>FHA Loan (2026)</th><th>Conventional Loan (2026)</th></tr></thead>
-  <tbody>
-    <tr><td>Minimum Down Payment</td><td>3.5% (580+ credit score); 10% (500–579)</td><td>3% for first-time buyers; 5% otherwise</td></tr>
-    <tr><td>Minimum Credit Score</td><td>580 for 3.5% down; 500–579 with 10% down</td><td>620 minimum; best rates at 740+</td></tr>
-    <tr><td>2026 Loan Limit (1-unit, standard area)</td><td>$541,287</td><td>$832,750 (conforming limit)</td></tr>
-    <tr><td>2026 Loan Limit (1-unit, high-cost area)</td><td>$1,249,125</td><td>$1,249,125 in the same high-cost areas</td></tr>
-    <tr><td>Upfront Mortgage Insurance</td><td>1.75% of loan (usually financed)</td><td>None</td></tr>
-    <tr><td>Annual / Monthly Insurance</td><td>MIP 0.55% of loan (0.50% if LTV ≤95%)</td><td>PMI typically 0.30%–1.00%, varies by credit and LTV</td></tr>
-    <tr><td>Insurance Cancellable?</td><td>After 11 years only with 10%+ down; otherwise life of loan</td><td>Yes — request at 80% LTV, auto-cancels at 78%</td></tr>
-    <tr><td>Typical 30-yr Rate (Dec 2026)</td><td>Near the <a href="https://www.freddiemac.com/" target="_blank" rel="noopener">Freddie Mac</a> 30-yr benchmark of 7.21%</td><td>7.21% benchmark; your rate depends on credit score</td></tr>
-  </tbody>
-</table>
-<p>Loan limits are from <a href="https://www.hud.gov/sites/dfiles/hudclips/documents/2025-23hsgml.pdf" target="_blank" rel="noopener">HUD Mortgagee Letter 2025-23 (December 11, 2025)</a>. The FHA and conforming ceilings meet at $1,249,125 in the highest-cost areas, but the standard floors differ: $541,287 for FHA versus $832,750 conforming. The 30-year fixed benchmark is Freddie Mac's Primary Mortgage Market Survey, 7.21% on December 3, 2026 (15-year: 6.50%).</p>
-<p>Use the <a href='/tools/fha-vs-conventional-calculator'>FHA vs Conventional Loan Calculator</a> to plug your own numbers and see the real‑time impact of each variable.</p>
+          <h2>The arithmetic, line by line</h2>
+          <p><strong>Step 1: base loan.</strong> Base loan = purchase price minus down payment.</p>
+          <p><strong>Step 2: the FHA upfront MIP, financed.</strong> Upfront MIP = base loan × 1.75%. Because it is normally financed rather than paid at closing, it becomes part of the loan balance. The calculator does not show you this as a fee; it silently increases principal and interest for 30 years, the most common way people misread an FHA quote.</p>
+          <p><strong>Step 3: principal and interest.</strong> The monthly factor for a 30-year loan at an annual rate r is:</p>
+          <pre><code>monthly payment = balance × (i × (1 + i)^360) / ((1 + i)^360 − 1)
+          where i = r / 12</code></pre>
+          <p>At 7.21%, i = 0.00600833 and the payment is 0.00679465 × the balance. You can verify any number in this guide with that one line.</p>
+          <p><strong>Step 4: the insurance layer.</strong> FHA annual MIP is charged on the outstanding principal balance of the <em>base</em> loan, not the inflated balance including the financed upfront premium. Conventional PMI is charged on the full loan balance. That is why the two programs are not directly comparable dollar for dollar.</p>
+          <p><strong>Step 5: limits.</strong> For a one-unit property in 2026, FHA runs from a $541,287 floor in low-cost counties to a $1,249,125 ceiling in high-cost counties. Conforming runs from a $832,750 standard limit to the same $1,249,125 ceiling in high-cost areas. The <a href="https://www.hud.gov/news/hud-no-25-145">2026 HUD loan limits release</a> and <a href="https://www.hud.gov/sites/dfiles/hudclips/documents/2025-23hsgml.pdf">HUD Mortgagee Letter 2025-23</a> set the FHA figures, and the <a href="https://www.fhfa.gov/data/conforming-loan-limit">FHFA conforming limit page</a> sets the conventional one.</p>
         </section>
-        
 
         <section id="section-3" class="article-section">
-          <h2>Worked Example: $350,000 Home, December 2026 Rates</h2>
-          <p>Take a $350,000 purchase at the Freddie Mac benchmark 30-year fixed rate of <strong>7.21%</strong> (December 3, 2026). Every figure below is computed on that rate, with the FHA upfront MIP financed into the loan — the way it actually works, not the way the simplified tables show it.</p>
-          <h3>FHA, 3.5% down</h3>
-          <p>Down payment: $12,250. Base loan: $337,750. Upfront MIP at 1.75% is $5,910.63, financed into the loan, so the total loan is <strong>$343,661</strong>.</p>
-<div class='formula-box'>P&amp;I = $2,335.05/month<br/>Annual MIP (0.55%) = $154.80/month<br/>Total monthly payment = $2,489.86</div>
-          <h3>Conventional, 3% down</h3>
-          <p>Down payment: $10,500. Loan: $339,500. No upfront insurance.</p>
-<div class='formula-box'>P&amp;I = $2,306.78/month<br/>PMI (0.40% assumption) = $113.17/month<br/>Total monthly payment = $2,419.95</div>
-          <p>The conventional loan is <strong>$69.91 a month cheaper</strong> here, despite the slightly larger loan — because its PMI is cheaper than FHA's MIP and there is no 1.75% upfront charge. Over ten years the gap grows: FHA costs about $298,783 in total payments and insurance, conventional about $290,394. The advantage is not automatic, though: it depends on your credit score (PMI pricing varies sharply by score) and on how long you stay. FHA's lower rate can win for borrowers with scores in the 620s, where conventional PMI is priced punitively.</p>
+          <h2>The 2026 input table</h2>
+          <table class="data-table"><thead><tr><th>Input</th><th>FHA</th><th>Conventional</th></tr></thead><tbody><tr><td>Minimum down payment</td><td>3.5% at 580 score; 10% at 500–579</td><td>3% first-time buyer; 5% otherwise</td></tr><tr><td>Minimum credit score</td><td>580 (500 with 10% down)</td><td>620</td></tr><tr><td>2026 one-unit loan limit</td><td>$541,287 floor / $1,249,125 ceiling</td><td>$832,750 standard / $1,249,125 high-cost</td></tr><tr><td>Upfront insurance</td><td>1.75% of base loan, normally financed</td><td>None</td></tr><tr><td>Annual insurance</td><td>0.55% above 95% LTV; 0.50% at 90% LTV or below</td><td>PMI roughly 0.30%–1.00%</td></tr><tr><td>Cancellation</td><td>Drops after 11 years only if you put 10%+ down at purchase</td><td>On request at 80% LTV; automatic at 78%</td></tr><tr><td>Benchmark 30-year rate</td><td>7.21% (PMMS, 12/03/2026)</td><td>7.21% (PMMS, 12/03/2026)</td></tr><tr><td>Max DTI</td><td>50% with strong credit and compensating factors</td><td>50% (Fannie Mae); VA 60%</td></tr></tbody></table>
         </section>
-        
 
         <section id="section-4" class="article-section">
-          <h2>Optimization Strategies to Lower Costs</h2>
-          <p>Whether you choose FHA or conventional, you can shave thousands off your total out‑of‑pocket expense by targeting the variables that matter most.</p>
-<ol>
-  <li><strong>Boost Your Credit Score.</strong> Every 20‑point increase can shave 0.10%‑0.15% off the interest rate, translating to $30‑$45 lower monthly P&amp;I on a $350k loan.</li>
-  <li><strong>Put More Money Down.</strong> Raising the down payment from 3% to 5% reduces the loan balance and LTV, which lowers your PMI rate — but PMI only disappears at 20% equity, so plan for it either way.</li>
-  <li><strong>Shop for the Lowest MIP/PMI Rate.</strong> The upfront MIP is a fixed 1.75% set by HUD — no lender can discount it. For conventional, compare lenders’ PMI tables; a 0.30% rate can be 40% cheaper than 0.55%.</li>
-  <li><strong>Consider a 15‑Year Fixed.</strong> Shorter terms carry lower rates and no PMI for many conventional products, though the monthly payment will be higher; calculate the break‑even point.</li>
-  <li><strong>Refinance When Eligible.</strong> Once your conventional loan reaches 80% LTV, request PMI cancellation — it cancels automatically at 78% — or refinance out of an FHA loan to escape MIP once you have 20% equity.</li>
-</ol>
-<p>Run each scenario through the <a href='/tools/fha-vs-conventional-calculator'>FHA vs Conventional Loan Calculator</a> to see the exact dollar impact before you decide.</p>
+          <h2>The down payment decision, done as math</h2>
+          <p>Two thresholds govern whether a calculator will show you PMI or MIP at all, and both are worth hardcoding into your own spreadsheet.</p>
+          <p><strong>The 20% threshold (conventional).</strong> At 20% down, LTV is 80%, no PMI is charged, and there is no insurance line in the output at all. Drop to 19% and the calculator adds PMI at whatever rate your credit tier carries, which on a $324,000 loan at 0.40% is $108.00 a month. That is the argument for the 20% benchmark.</p>
+          <p><strong>The 10% threshold (FHA).</strong> At 10% down, LTV is exactly 90%, the annual MIP rate drops to 0.50% from 0.55%, and the mortgage insurance premium falls off entirely after 11 years. At 9.75% down, LTV is 90.25%, you are above 90%, the annual rate stays at 0.55%, and the 11-year termination does not apply. On the $400,000 home in the example above, the difference between the two is $15.46 a month in MIP on a base loan that is $1,000 larger, and it also forfeits the permanent end to annual MIP eleven years out.</p>
+          <p><strong>DTI.</strong> The calculator may accept a debt-to-income figure, but the limits it enforces are program limits: Fannie Mae allows 50% for most borrowers, FHA permits up to 50% with strong credit and compensating factors, and VA goes to 60%. A calculator that lets you enter a DTI above 50% for an FHA loan is not modeling the rule correctly.</p>
         </section>
-        
 
-    
-    <section id="section-4" class="article-section">
-      <h2>Second example: what 10% down changes</h2>
-      <p>The same $350,000 home, FHA, with 10% down ($35,000) instead of 3.5%:</p>
-      <ul>
-        <li>Base loan: $315,000. Upfront MIP (1.75%): $5,512.50, financed — total loan $320,512.50.</li>
-        <li>Principal and interest at 7.21%: $2,177.77 a month.</li>
-        <li>Annual MIP at 0.50% (the lower rate for LTV ≤95%): $131.25 a month.</li>
-        <li><strong>Total: $2,309.02 a month — $180.84 less than the 3.5%-down FHA loan.</strong></li>
-      </ul>
-      <p>That is cheaper than the conventional 3%-down option above, and it comes with a second benefit: because the original LTV was 90%, the annual MIP <strong>drops off entirely after 11 years</strong>. At that point the payment falls by $131.25 a month with no refinancing and no appraisal. The 10%-down FHA loan is the version of the product most buyers should be comparing — the 3.5%-down version is the expensive one, and the one most guides quote.</p>
-      <p>The ten-year view sharpens the comparison. The 3.5%-down FHA loan costs about $298,783 in payments and insurance over ten years; the conventional 3%-down loan about $290,394 — a gap of roughly $8,389. The 10%-down FHA loan closes most of that gap, and then keeps improving once its MIP drops after year 11. The lesson is not that one loan always wins — it is that the cheapest loan on day one is rarely the cheapest loan in year ten, and the only way to know is to run your own numbers out to the year you actually plan to sell or refinance.</p>
-    </section>
-
-    <section id="section-5" class="article-section">
-      <h2>Common mistakes that cost homebuyers real money</h2>
-      <ul>
-        <li><strong>Assuming a lower FHA rate means a cheaper loan.</strong> FHA rates are often slightly lower, but the 1.75% upfront MIP and the 0.55% annual MIP usually erase the advantage. Compare the total monthly payment, not the rate.</li>
-        <li><strong>Forgetting the upfront MIP is financed.</strong> It is added to your loan balance, so you pay interest on it for 30 years. The $5,911 upfront charge on a $337,750 loan costs far more than $5,911 by the time the loan is paid off.</li>
-        <li><strong>Assuming MIP cancels like PMI.</strong> It does not. With less than 10% down, FHA MIP is for the life of the loan; the only way out is refinancing into a conventional loan once you have 20% equity — which means paying closing costs a second time.</li>
-        <li><strong>Not checking your county's limit.</strong> The FHA floor is $541,287, but the ceiling reaches $1,249,125 in high-cost counties. A home above your county's FHA limit cannot use an FHA loan at all, however good your credit is.</li>
-        <li><strong>Not shopping PMI.</strong> Conventional PMI rates vary by lender and by credit score, from roughly 0.30% to over 1.00% a year. A borrower with a 740 score can pay half the PMI of a borrower at 660 — and a second lender quote is free.</li>
-        <li><strong>Comparing the wrong down payments.</strong> FHA at 3.5% versus conventional at 20% is not a comparison. Compare equal down payments, or compare FHA at 10% down, where the MIP drops after 11 years.</li>
-        <li><strong>Forgetting the loan limit when you shop.</strong> The FHA floor is $541,287 for a one-unit home in most counties — if the home you want costs more and your county is not a high-cost area, FHA is not an option at all, and no amount of credit repair changes that. Check your county's limit on HUD's website before you fall in love with a house.</li>
-      </ul>
-    </section>
-<section class="article-section">
-          <h2>A note from the author</h2>
-          <p>Figures in this guide were checked on December 6, 2026 against the official sources linked in the text — IRS revenue procedures and forms, HUD mortgagee letters, Federal Reserve releases, and the providers' own published price pages. Rates, limits, and thresholds change every year, so verify the current number on the official source before you act on it. CalcWorker's calculators run entirely in your browser: the numbers you type never leave your device, and nothing on this page is financial advice. — Muhammad Waseem, founder of Zaviyan LLC and creator of CalcWorker.</p>
+        <section id="section-5" class="article-section">
+          <h2>Worked example: a $400,000 purchase, 10% down</h2>
+          <p>Inputs: $400,000 price, $40,000 down, 30-year fixed at 7.21%. Assume PMI at 0.40% for the conventional case, a mid-range figure for a credit score in the high 600s to low 700s. Property tax and insurance are excluded because they are identical under both programs.</p>
+          <p><strong>FHA, 10% down</strong></p>
+          <ul><li>Base loan: $400,000 − $40,000 = $360,000</li><li>Upfront MIP at 1.75%: $6,300, financed → total loan $366,300</li><li>Principal and interest: 366,300 × 0.00679465 = <strong>$2,488.88</strong></li><li>Annual MIP at 0.50% on the $360,000 base: 360,000 × 0.005 ÷ 12 = <strong>$150.00</strong></li><li><strong>Total monthly payment: $2,638.88</strong></li></ul>
+          <p><strong>Conventional, 10% down</strong></p>
+          <ul><li>Loan: $360,000, no upfront insurance</li><li>Principal and interest: 360,000 × 0.00679465 = <strong>$2,446.08</strong></li><li>PMI at 0.40%: 360,000 × 0.004 ÷ 12 = <strong>$120.00</strong></li><li><strong>Total monthly payment: $2,566.08</strong></li></ul>
+          <p><strong>Conventional, 20% down</strong></p>
+          <ul><li>Loan: $320,000</li><li>Principal and interest: 320,000 × 0.00679465 = <strong>$2,174.29</strong></li><li>No PMI at 20% down</li><li><strong>Total monthly payment: $2,174.29</strong></li></ul>
+          <p>The conventional 20%-down loan is $464.59 a month cheaper than the FHA 10%-down loan, or about $5,575 a year. That gap is the cost of financing the upfront premium plus paying lifetime MIP.</p>
         </section>
-<section class="article-section">
+
+        <section id="section-6" class="article-section">
+          <h2>Second worked example: what the calculator gets wrong</h2>
+          <p>Now change one input only: the down payment, from 20% to 3.5%, and switch to FHA.</p>
+          <ul><li>Down payment: 3.5% × $400,000 = $14,000</li><li>Base loan: $386,000; upfront MIP at 1.75%: $6,755, financed → $392,755</li><li>Principal and interest: 392,755 × 0.00679465 = <strong>$2,668.63</strong></li><li>Annual MIP at 0.55%: 386,000 × 0.0055 ÷ 12 = <strong>$176.92</strong></li><li><strong>Total monthly payment: $2,845.55</strong></li></ul>
+          <p>Notice the LTV crossed 95%, so the annual MIP jumped from 0.50% to 0.55% and the upfront premium jumped by $455. A calculator that hardcoded 0.50% would understate this payment by $16 a month.</p>
+        </section>
+
+        <section id="section-7" class="article-section">
+          <h2>The crossover: when refinancing out of FHA pays</h2>
+          <p>The crossover is not a date. It is the month when the monthly savings from a conventional refinance exceed the closing costs divided by the savings, the same break-even test the <a href="https://www.consumerfinance.gov/mortgage/">CFPB mortgage resources page</a> applies to refinances generally.</p>
+          <p>Take the FHA buyer above: $392,755 financed at 7.21%, paying $2,845.55 a month all-in. Assume the home appreciates 3% a year and you refinance into conventional at 80% LTV, so no PMI is charged.</p>
+          <table class="data-table"><thead><tr><th>Year</th><th>Balance</th><th>Home value</th><th>New conventional loan</th><th>New P&amp;I</th><th>Monthly saving</th></tr></thead><tbody><tr><td>3</td><td>$380,384</td><td>$437,091</td><td>$349,673</td><td>$2,375.90</td><td>$469.65</td></tr><tr><td>4</td><td>$375,631</td><td>$450,204</td><td>$360,163</td><td>$2,447.18</td><td>$398.37</td></tr><tr><td>5</td><td>$370,524</td><td>$463,710</td><td>$370,968</td><td>$2,520.60</td><td>$324.95</td></tr><tr><td>7</td><td>$359,140</td><td>$491,950</td><td>$393,560</td><td>$2,674.10</td><td>$171.45</td></tr><tr><td>9</td><td>$345,995</td><td>$521,909</td><td>$417,527</td><td>$2,836.95</td><td>$8.60</td></tr></tbody></table>
+          <p>Read the table from the top. At year 3 you save $469.65 a month, and $6,000 of closing costs is recovered in about 12.8 months. By year 9 the saving has collapsed to $8.60 a month because the new loan keeps growing with the home while your balance shrinks. Refinance timing matters: the earlier you refinance out of FHA, the more the saving is worth, and the later you wait, the more you are paying a bigger loan at a lower rate.</p>
+        </section>
+
+    <section id="faqs" class="article-section">
       <h2>Frequently Asked Questions</h2>
       <div class="faq-list">
-        
         <div class="faq-item">
           <button class="faq-question" onclick="toggleArticleFaq(this)">
-            <span>What credit score do I need for an FHA loan in 2026?</span>
+            <span>Does the 1.75% FHA upfront MIP count as part of my down payment?</span>
             <span class="faq-icon">+</span>
           </button>
           <div class="faq-answer">
-            <p>A minimum of 580 is required for the 3.5% down‑payment option; borrowers with scores 500‑579 can still qualify with a 10% down payment.</p>
+            <p>No. It is added to the loan balance, so you are borrowing it and paying 7.21% interest on it for 30 years. On a $360,000 base loan that is $6,300 financed, adding $42.81 a month to principal and interest alone.</p>
           </div>
         </div>
-        
-
         <div class="faq-item">
           <button class="faq-question" onclick="toggleArticleFaq(this)">
-            <span>Can I cancel FHA mortgage insurance?</span>
+            <span>Should I enter 0.50% or 0.55% annual MIP in my own spreadsheet?</span>
             <span class="faq-icon">+</span>
           </button>
           <div class="faq-answer">
-            <p>Only in one case: if you put 10% or more down (original LTV of 90% or less), the annual MIP drops after 11 years. With less than 10% down, MIP stays for the life of the loan — the only exit is refinancing into a conventional loan once you have at least 20% equity.</p>
+            <p>Check your LTV. Above 95% LTV the rate is 0.55%; at 90% LTV or below it is 0.50%. A 3.5% down payment on a purchase is above 95%, so use 0.55%.</p>
           </div>
         </div>
-        
-
         <div class="faq-item">
           <button class="faq-question" onclick="toggleArticleFaq(this)">
-            <span>When does conventional PMI drop off?</span>
+            <span>Does PMI really cancel at 78% LTV, or is that just what lenders tell me?</span>
             <span class="faq-icon">+</span>
           </button>
           <div class="faq-answer">
-            <p>PMI automatically cancels when the loan reaches 78% LTV, and you can request cancellation at 80% LTV, provided you’re current on payments.</p>
+            <p>It cancels automatically at 78% LTV under the Homeowners Protection Act, and your servicer must remove it when you reach that point provided you are current. You can also request cancellation at 80% LTV. Fannie Mae's guidance is documented on the <a href="https://www.consumerfinance.gov/mortgage/">CFPB mortgage resources page</a>.</p>
           </div>
         </div>
-        
-
         <div class="faq-item">
           <button class="faq-question" onclick="toggleArticleFaq(this)">
-            <span>Are FHA loan limits higher than conventional limits?</span>
+            <span>How much down payment changes the answer most?</span>
             <span class="faq-icon">+</span>
           </button>
           <div class="faq-answer">
-            <p>No — and they are not the same, either. For 2026 the FHA floor for a one-unit home is $541,287 and the ceiling in high-cost areas is $1,249,125 (HUD Mortgagee Letter 2025-23), while the conforming limit is $832,750, rising to $1,249,125 in the same high-cost areas. So the ceilings meet, but the standard FHA limit is lower than the conforming limit.</p>
+            <p>Going from a 20%-down conventional loan to a 3.5%-down FHA loan on a $400,000 home raised the all-in payment by $671.26 a month, from $2,174.29 to $2,845.55. That is $8,055 a year, more than any program choice or rate shopping is likely to recover.</p>
           </div>
         </div>
-        
-
-        <div class="faq-item">
-          <button class="faq-question" onclick="toggleArticleFaq(this)">
-            <span>Which loan is cheaper for a first‑time homebuyer?</span>
-            <span class="faq-icon">+</span>
-          </button>
-          <div class="faq-answer">
-            <p>It depends on your credit, down payment, and how long you plan to stay. Generally, a conventional loan with a 3% down payment and strong credit will be cheaper over time because PMI can be cancelled, whereas FHA offers easier qualification but higher long‑term insurance costs.</p>
-          </div>
-        </div>
-        
       </div>
+    </section>
+
+    <section class="article-section">
+      <h2>Sources</h2>
+      <ul><li>HUD 2026 FHA loan limits: <a href="https://www.hud.gov/news/hud-no-25-145">https://www.hud.gov/news/hud-no-25-145</a></li><li>HUD Mortgagee Letter 2025-23: <a href="https://www.hud.gov/sites/dfiles/hudclips/documents/2025-23hsgml.pdf">https://www.hud.gov/sites/dfiles/hudclips/documents/2025-23hsgml.pdf</a></li><li>FHFA conforming loan limit: <a href="https://www.fhfa.gov/data/conforming-loan-limit">https://www.fhfa.gov/data/conforming-loan-limit</a></li><li>Freddie Mac Primary Mortgage Market Survey: <a href="https://www.freddiemac.com/pmms">https://www.freddiemac.com/pmms</a></li><li>CFPB mortgage resources: <a href="https://www.consumerfinance.gov/mortgage/">https://www.consumerfinance.gov/mortgage/</a></li></ul>
     </section>
 
     <div class="tool-embed-banner" style="margin-top: 48px;">

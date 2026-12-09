@@ -420,6 +420,19 @@
 <div id="shareText" style="display:none;"></div>
 </div>
 </div>
+<!-- calcworker-content-library -->
+<section class="seo-card" style="margin-bottom: 32px;">
+  <h2><span>💡</span> About This Calculator</h2>
+  <p class="cw-deep-text">Feed it your monthly token volumes, the per-million-token rates from your Anthropic console, and the share of prompts you can serve from the cache, and it returns the monthly bill plus the effective cost per request. Cached input tokens are billed at roughly a tenth of the standard input price, so a workload with a long, stable system prompt and repeated documents can cost a fraction of what the raw token count suggests. You would run this before shipping a Claude-powered feature, when renegotiating a prompt, or when a finance lead asks why the last invoice jumped.</p>
+  <div class="cw-step-box">
+    <h3><span>📝</span> Worked Example</h3>
+    <p class="cw-step-intro"><strong>Your app sends 3,000,000 input tokens and 400,000 output tokens to Claude every month. You can cache 2,000,000 of the input tokens. Using $3.00 per million input tokens, $0.30 per million cached input tokens and $15.00 per million output tokens, what does the month cost, and what does caching save you?</strong></p>
+    <ul class="cw-vars-list"><li><span class="cw-var-symbol">Monthly input tokens:</span> <span>3,000,000</span></li><li><span class="cw-var-symbol">Monthly output tokens:</span> <span>400,000</span></li><li><span class="cw-var-symbol">Cached input tokens:</span> <span>2,000,000</span></li><li><span class="cw-var-symbol">Input price per million tokens:</span> <span>$3.00</span></li><li><span class="cw-var-symbol">Cached input price per million tokens:</span> <span>$0.30</span></li><li><span class="cw-var-symbol">Output price per million tokens:</span> <span>$15.00</span></li></ul>
+    <p class="cw-deep-text">Fresh input: 1,000,000 tokens x $3.00 per million = $3.00. Cached input: 2,000,000 x $0.30 per million = $0.60. Output: 400,000 x $15.00 per million = $6.00. Total = $3.00 + $0.60 + $6.00 = $9.60 per month, or $115.20 per year. Without caching the same traffic costs $9.00 input + $6.00 output = $15.00 per month, or $180.00 per year. Caching saves $5.40 per month and $64.80 per year, a 36% reduction on the bill.</p>
+    <p class="cw-deep-text"><strong>Result:</strong> $9.60 per month with caching against $15.00 without it, a $64.80 annual saving, and output tokens remain the dominant cost at $6.00 of the $9.60.</p>
+  </div>
+</section>
+
 <section class="tool-guide-section" style="margin-top:48px;padding:28px;background:var(--bg-surface,#ffffff);border:1px solid var(--border-subtle,#e5e7eb);border-radius:12px;line-height:1.7;color:var(--text-main,#1f2937);">
 <h2 style="color:var(--brand-primary,#2563eb);font-size:1.5rem;margin-bottom:12px;">How Claude API Pricing Works</h2>
 
@@ -434,6 +447,14 @@
 <h3 style="margin-top:28px;color:var(--brand-primary,#2563eb);font-size:1.3rem;">Frequently Asked Questions (FAQs)</h3>
 <div class="faq-item" style="margin-top:12px;">
 <details><summary>How does Claude prompt caching work?</summary><p>Mark stable prompt prefixes (system prompt, few-shot examples, tool schemas) as cacheable; repeat requests hit the cache and bill at ~10% of input price. Cache writes cost extra but pay off within a few hits.</p></details><details><summary>Sonnet vs Haiku — which should I use?</summary><p>Sonnet for general production quality; Haiku for high-volume simple tasks (classification, extraction, moderation) at ~⅓ the price. Benchmark both on your evals before deciding.</p></details><details><summary>When is Opus worth it?</summary><p>For the hardest reasoning — complex agentic coding, deep research, difficult math. Most apps use Opus selectively (fallback tier) with Sonnet as the default.</p></details><details><summary>How much can caching save?</summary><p>With 80%+ cache hit rates on long prompts, input costs drop 70%+. Agentic loops re-sending tool definitions are the biggest winners.</p></details><details><summary>Claude vs GPT-4o on cost?</summary><p>Comparable flagships: Sonnet 4.5 ($3/$15) vs GPT-4o ($2.50/$10) — GPT-4o is slightly cheaper sticker-price, but Claude's deeper cache discount can flip the comparison on cacheable workloads.</p></details>
+<details style="background: var(--bg-subtle); padding: 16px 20px; border-radius: var(--radius-lg); border: 1px solid var(--border); cursor: pointer; margin-bottom: 12px;">
+  <summary style="font-weight: 700; color: var(--text-main); outline: none;">What counts as a cacheable token in the Claude API?</summary>
+  <p style="margin-top: 10px; margin-bottom: 0; color: var(--text-muted); font-size: 0.9rem; line-height: 1.6;">Prompt caching works on an exact-prefix basis, so a system prompt or long document that stays byte-for-byte identical between calls is what gets the discounted rate. In the example, 2,000,000 of 3,000,000 input tokens qualified, which pulled the input charge from $9.00 down to $3.60. Changing a single character near the front of the prompt invalidates everything after it, so you should keep variable content at the end of the prompt rather than the beginning.</p>
+</details>
+<details style="background: var(--bg-subtle); padding: 16px 20px; border-radius: var(--radius-lg); border: 1px solid var(--border); cursor: pointer; margin-bottom: 12px;">
+  <summary style="font-weight: 700; color: var(--text-main); outline: none;">How much does output cost more than input on Claude models?</summary>
+  <p style="margin-top: 10px; margin-bottom: 0; color: var(--text-muted); font-size: 0.9rem; line-height: 1.6;">On the rates used above, output tokens are billed at $15.00 per million against $3.00 for fresh input, a five-to-one premium, and $0.30 for cached input. That ratio is why output token counts dominate a typical generation workload, in this case $6.00 of the $9.60 total, or 62.5%. Trimming the requested response length is usually a bigger lever than trimming the prompt, since a 400-token answer costs the same whether the surrounding context is 10,000 or 1,000,000 tokens.</p>
+</details>
 </div>
 <p style="margin-top:20px;font-size:0.78rem;color:var(--text-muted);">Last updated: November 26, 2026</p>
 </section>

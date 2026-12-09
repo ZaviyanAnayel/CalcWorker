@@ -422,6 +422,19 @@
 <div id="shareText" style="display:none;"></div>
 </div>
 </div>
+<!-- calcworker-content-library -->
+<section class="seo-card" style="margin-bottom: 32px;">
+  <h2><span>💡</span> About This Calculator</h2>
+  <p class="cw-deep-text">It takes your annual salary, your filing status, the extra withholding you entered on Form W-4 and the amount already withheld per paycheck, then compares what you are paying against what the 2026 brackets say you owe. The output tells you whether to leave the form alone, request a smaller amount, or expect a bill in April. You would run it after a raise, a job change, or a big life event that moved your deductions.</p>
+  <div class="cw-step-box">
+    <h3><span>📝</span> Worked Example</h3>
+    <p class="cw-step-intro"><strong>You earn $85,000 a year, file single, and have $700 withheld from each of 26 biweekly paychecks. Is your W-4 set correctly?</strong></p>
+    <ul class="cw-vars-list"><li><span class="cw-var-symbol">Annual salary:</span> <span>$85,000</span></li><li><span class="cw-var-symbol">Paychecks per year:</span> <span>26</span></li><li><span class="cw-var-symbol">Withholding per paycheck:</span> <span>$700</span></li><li><span class="cw-var-symbol">Filing status:</span> <span>Single</span></li><li><span class="cw-var-symbol">2026 standard deduction, single:</span> <span>$16,100</span></li><li><span class="cw-var-symbol">Other per-paycheck withholding:</span> <span>$0</span></li></ul>
+    <p class="cw-deep-text">Annual withholding = 26 x $700 = $18,200. Taxable income = $85,000 - $16,100 = $68,900. Federal tax = $1,240 (10% on $12,400) + $4,560 (12% on $38,000) + $4,070 (22% on $18,500) = $9,870. Expected refund = $18,200 - $9,870 = $8,330. Over-withholding per paycheck = $8,330 / 26 = $320.38, so a withholding setting around $380 per paycheck would land near the right figure.</p>
+    <p class="cw-deep-text"><strong>Result:</strong> An $8,330 overpayment, meaning your W-4 is withholding roughly $320 too much from each biweekly check.</p>
+  </div>
+</section>
+
 <section class="tool-guide-section" style="margin-top:48px;padding:28px;background:var(--bg-surface,#ffffff);border:1px solid var(--border-subtle,#e5e7eb);border-radius:12px;line-height:1.7;color:var(--text-main,#1f2937);">
 <h2 style="color:var(--brand-primary,#2563eb);font-size:1.5rem;margin-bottom:12px;">How W-4 Withholding Works</h2>
 
@@ -439,6 +452,14 @@
 <h3 style="margin-top:28px;color:var(--brand-primary,#2563eb);font-size:1.3rem;">Frequently Asked Questions (FAQs)</h3>
 <div class="faq-item" style="margin-top:12px;">
 <details><summary>How do I know if my W-4 is correct?</summary><p>Compare your per-paycheck federal withholding to the "correct" figure from this calculator. Within a few dollars per paycheck is fine. Off by $50+ per paycheck means a four-figure refund or bill at tax time.</p></details><details><summary>Is a big tax refund good?</summary><p>A refund means you overpaid during the year — an interest-free loan to the IRS. Ideally your refund or balance due is near zero, keeping the money in your paycheck all year.</p></details><details><summary>What triggers an underpayment penalty?</summary><p>Owing more than $1,000 at filing can trigger penalties unless you paid at least 90% of the current-year tax or 100% of last year's tax (110% for higher incomes) through withholding or estimates.</p></details><details><summary>Should I claim 0 or 1 on my W-4?</summary><p>The post-2020 W-4 has no allowances — you enter dollar amounts instead. Use Step 3 for dependents/credits and Step 4 for extra income, deductions, or extra withholding per pay period.</p></details><details><summary>When should I update my W-4?</summary><p>After a raise, job change, marriage/divorce, a new child, or big changes in deductions. The IRS recommends a Paycheck Checkup at least once a year.</p></details>
+<details style="background: var(--bg-subtle); padding: 16px 20px; border-radius: var(--radius-lg); border: 1px solid var(--border); cursor: pointer; margin-bottom: 12px;">
+  <summary style="font-weight: 700; color: var(--text-main); outline: none;">How do I claim deductions like student loan interest or a 401(k) on the W-4?</summary>
+  <p style="margin-top: 10px; margin-bottom: 0; color: var(--text-muted); font-size: 0.9rem; line-height: 1.6;">Step 3 of Form W-4 handles adjustments, but student loan interest and 401(k) deferrals are not entered there because they are already reflected in your W-2 taxable wages. Only the additional deductions the W-4 asks about, such as qualified HSA deductions that reduce wages below the standard deduction, belong in that step. Entering a number you are not sure about slows your refund, so leave it blank and correct your return at filing instead.</p>
+</details>
+<details style="background: var(--bg-subtle); padding: 16px 20px; border-radius: var(--radius-lg); border: 1px solid var(--border); cursor: pointer; margin-bottom: 12px;">
+  <summary style="font-weight: 700; color: var(--text-main); outline: none;">How much is my paycheck actually reduced by payroll taxes?</summary>
+  <p style="margin-top: 10px; margin-bottom: 0; color: var(--text-muted); font-size: 0.9rem; line-height: 1.6;">Social Security at 6.2% and Medicare at 1.45% together take 7.65% of your wages, so $85,000 a year loses about $6,503 to FICA before federal income tax and state withholding. The Social Security portion stops at the $184,500 wage base, while Medicare applies to every dollar, and an additional 0.9% Medicare tax kicks in above $200,000 for single filers and $250,000 for married filing jointly. That 7.65% is the same rate a self-employed person pays, before the extra half.</p>
+</details>
 </div>
 <p style="margin-top:20px;font-size:0.78rem;color:var(--text-muted);">Last updated: November 26, 2026</p>
 </section>

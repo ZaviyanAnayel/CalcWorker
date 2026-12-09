@@ -421,6 +421,19 @@
 <div id="shareText" style="display:none;"></div>
 </div>
 </div>
+<!-- calcworker-content-library -->
+<section class="seo-card" style="margin-bottom: 32px;">
+  <h2><span>💡</span> About This Calculator</h2>
+  <p class="cw-deep-text">It separates the two ways a SaaS business leaks: logo churn, the share of customers who leave, and revenue churn, the share of recurring revenue that disappears. The two diverge whenever big accounts leave or small accounts stay, and the gap tells you which problem you actually have. You would run it during a board meeting on retention, before raising prices, or while deciding whether to invest in customer success versus onboarding.</p>
+  <div class="cw-step-box">
+    <h3><span>📝</span> Worked Example</h3>
+    <p class="cw-step-intro"><strong>You have 500 customers generating $100,000 of MRR. Each month 12 customers cancel but one $4,000 account also leaves. What are your monthly logo churn, revenue churn, and their annualized forms?</strong></p>
+    <ul class="cw-vars-list"><li><span class="cw-var-symbol">Starting customers:</span> <span>500</span></li><li><span class="cw-var-symbol">Starting MRR:</span> <span>$100,000</span></li><li><span class="cw-var-symbol">Customers lost per month:</span> <span>12</span></li><li><span class="cw-var-symbol">Average customer MRR:</span> <span>$200</span></li><li><span class="cw-var-symbol">Large account MRR lost:</span> <span>$4,000</span></li><li><span class="cw-var-symbol">Gross MRR added per month:</span> <span>$6,000</span></li></ul>
+    <p class="cw-deep-text">Logo churn = 12 / 500 = 2.4% per month. Revenue churn = (12 x $200 + $4,000) / $100,000 = ($2,400 + $4,000) / $100,000 = 6.4% per month. Annualized logo churn = 1 - (1 - 0.024)^12 = 25.3%. Annualized revenue churn = 1 - (1 - 0.064)^12 = 54.8%. Net MRR change = $6,000 - $6,400 = -$400, so MRR is shrinking slightly even with $6,000 of new business each month.</p>
+    <p class="cw-deep-text"><strong>Result:</strong> 2.4% monthly logo churn against 6.4% revenue churn, an annualized revenue churn of 54.8%, with MRR shrinking $400 a month.</p>
+  </div>
+</section>
+
 <section class="tool-guide-section" style="margin-top:48px;padding:28px;background:var(--bg-surface,#ffffff);border:1px solid var(--border-subtle,#e5e7eb);border-radius:12px;line-height:1.7;color:var(--text-main,#1f2937);">
 <h2 style="color:var(--brand-primary,#2563eb);font-size:1.5rem;margin-bottom:12px;">How Churn Measurement Works</h2>
 
@@ -436,6 +449,14 @@
 <h3 style="margin-top:28px;color:var(--brand-primary,#2563eb);font-size:1.3rem;">Frequently Asked Questions (FAQs)</h3>
 <div class="faq-item" style="margin-top:12px;">
 <details><summary>What is a good churn rate for SaaS?</summary><p>Monthly: under 2% is excellent, 3–5% typical for SMB, 5–7%+ is a red flag. Annual enterprise churn under 10% is strong. Context matters — price point and contract length drive huge differences.</p></details><details><summary>Logo churn vs revenue churn?</summary><p>Logo churn counts customers; revenue churn counts dollars. If big accounts stay and small ones leave, revenue churn looks better — track both, optimize revenue churn.</p></details><details><summary>What is net revenue churn?</summary><p>Gross churn minus expansion (upsells) from remaining customers. Negative net churn (expansion > churn) is the hallmark of best-in-class SaaS.</p></details><details><summary>How do I reduce churn?</summary><p>Onboarding that drives time-to-value, usage monitoring with save plays, annual plans (structural retention), and exit interviews that feed the roadmap.</p></details><details><summary>Should churn be monthly or annual?</summary><p>Measure monthly for operations, report annual for strategy. Never just multiply monthly × 12 — compounding means 5% monthly ≈ 46% annual, not 60%.</p></details>
+<details style="background: var(--bg-subtle); padding: 16px 20px; border-radius: var(--radius-lg); border: 1px solid var(--border); cursor: pointer; margin-bottom: 12px;">
+  <summary style="font-weight: 700; color: var(--text-main); outline: none;">Why is my revenue churn so much worse than my logo churn?</summary>
+  <p style="margin-top: 10px; margin-bottom: 0; color: var(--text-muted); font-size: 0.9rem; line-height: 1.6;">Revenue churn carries the weight of your larger accounts, so losing one $4,000 customer hurts more than losing 20 accounts at $200. In this example, the 12 small cancellations account for $2,400 of the $6,400 lost, and the single large account accounts for $4,000, or 62.5% of the churn from one logo. That gap is the argument for segmenting by account size and having someone own the top 20 accounts directly, since retaining a handful of them can offset a lot of small-logo churn.</p>
+</details>
+<details style="background: var(--bg-subtle); padding: 16px 20px; border-radius: var(--radius-lg); border: 1px solid var(--border); cursor: pointer; margin-bottom: 12px;">
+  <summary style="font-weight: 700; color: var(--text-main); outline: none;">What churn rate should a SaaS company be aiming for?</summary>
+  <p style="margin-top: 10px; margin-bottom: 0; color: var(--text-muted); font-size: 0.9rem; line-height: 1.6;">For a self-serve product with monthly billing, under 3% monthly churn is generally healthy, which works out to roughly 30% annualized logo churn. Enterprise and annual-contract products often run 1% monthly or better, and anything above 5% monthly makes growth math very hard because you are paying to acquire customers faster than they pay back. The benchmark that matters most is your own trailing twelve months, because improving from 4.5% to 3.8% monthly is worth more than a benchmark comparison.</p>
+</details>
 </div>
 <p style="margin-top:20px;font-size:0.78rem;color:var(--text-muted);">Last updated: November 26, 2026</p>
 </section>

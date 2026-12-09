@@ -418,6 +418,19 @@
 <div id="shareText" style="display:none;"></div>
 </div>
 </div>
+<!-- calcworker-content-library -->
+<section class="seo-card" style="margin-bottom: 32px;">
+  <h2><span>💡</span> About This Calculator</h2>
+  <p class="cw-deep-text">Tokens, not words, are the unit that language models consume and charge for, so a rough character count is the fastest way to estimate what a prompt will cost before you send it. This tool converts text into a token estimate, shows how much of a context window that estimate would fill, and prices both the input and the output at per-model rates. Use it to plan long-document workflows and to catch runaway loops in automated pipelines.</p>
+  <div class="cw-step-box">
+    <h3><span>📝</span> Worked Example</h3>
+    <p class="cw-step-intro"><strong>A 12,000 word document is fed to a model with a 128,000 token context window at $3 per million input tokens and $15 per million output tokens, with an 800 token reply. How many tokens are sent, how much of the context is used, and what does the request cost?</strong></p>
+    <ul class="cw-vars-list"><li><span class="cw-var-symbol">Document length:</span> <span>12,000 words</span></li><li><span class="cw-var-symbol">Characters per word (average):</span> <span>6 characters</span></li><li><span class="cw-var-symbol">Characters per token:</span> <span>4 characters</span></li><li><span class="cw-var-symbol">Model context window:</span> <span>128,000 tokens</span></li><li><span class="cw-var-symbol">Input price:</span> <span>$3.00 per million tokens</span></li><li><span class="cw-var-symbol">Output price:</span> <span>$15.00 per million tokens</span></li><li><span class="cw-var-symbol">Expected reply length:</span> <span>800 tokens</span></li></ul>
+    <p class="cw-deep-text">Characters = 12,000 x 6 = 72,000. Estimated tokens = 72,000 / 4 = 18,000 tokens. Context usage = 18,000 / 128,000 = 14.06%. Input cost = 18,000 x 3 / 1,000,000 = $0.0540. Output cost = 800 x 15 / 1,000,000 = $0.0120. Total per request = $0.0660.</p>
+    <p class="cw-deep-text"><strong>Result:</strong> The document uses about 18,000 tokens, filling 14.06% of the context window, and the full request costs $0.066.</p>
+  </div>
+</section>
+
 <section class="tool-guide-section" style="margin-top:48px;padding:28px;background:var(--bg-surface,#ffffff);border:1px solid var(--border-subtle,#e5e7eb);border-radius:12px;line-height:1.7;color:var(--text-main,#1f2937);">
 <h2 style="color:var(--brand-primary,#2563eb);font-size:1.5rem;margin-bottom:12px;">How Token Estimation Works</h2>
 
@@ -433,6 +446,14 @@
 <h3 style="margin-top:28px;color:var(--brand-primary,#2563eb);font-size:1.3rem;">Frequently Asked Questions (FAQs)</h3>
 <div class="faq-item" style="margin-top:12px;">
 <details><summary>How many tokens are in 1,000 words?</summary><p>About 1,333 tokens for typical English prose (words × 1.33). Code can run 1,500–2,000 tokens per 1,000 words.</p></details><details><summary>What is a context window?</summary><p>The maximum tokens a model can consider in one request — input plus output combined. 128K ≈ 300 pages; 1M ≈ 1,500 pages of text.</p></details><details><summary>Why do tokens matter for cost?</summary><p>APIs bill per token, so token count × price = your bill. Long system prompts and chat histories silently inflate every request's input tokens.</p></details><details><summary>Is this exact?</summary><p>No — it's an estimate within ~10% for English prose. Exact tokenization depends on the model's tokenizer (tiktoken for OpenAI, different ones for Claude/Gemini).</p></details><details><summary>How do I reduce token usage?</summary><p>Trim system prompts, summarize chat history instead of resending it, use prompt caching for repeated prefixes, and pick smaller models for simple subtasks.</p></details>
+<details style="background: var(--bg-subtle); padding: 16px 20px; border-radius: var(--radius-lg); border: 1px solid var(--border); cursor: pointer; margin-bottom: 12px;">
+  <summary style="font-weight: 700; color: var(--text-main); outline: none;">How accurate is the four characters per token estimate?</summary>
+  <p style="margin-top: 10px; margin-bottom: 0; color: var(--text-muted); font-size: 0.9rem; line-height: 1.6;">It is a good planning approximation for English prose, though the real tokenizer varies, and code, tables, and non-English scripts often produce more tokens per character than the rule suggests. JSON and structured output can be considerably heavier, and every modern model publishes its own tokenizer so you can run exact counts on real payloads. For billing estimates the four-character rule works; for architecture decisions, tokenize a representative sample.</p>
+</details>
+<details style="background: var(--bg-subtle); padding: 16px 20px; border-radius: var(--radius-lg); border: 1px solid var(--border); cursor: pointer; margin-bottom: 12px;">
+  <summary style="font-weight: 700; color: var(--text-main); outline: none;">Why do output tokens cost so much more than input tokens?</summary>
+  <p style="margin-top: 10px; margin-bottom: 0; color: var(--text-muted); font-size: 0.9rem; line-height: 1.6;">Because generating a token requires running the model step by step, whereas reading a prompt is a single parallel pass over the input. The compute for a long completion scales with the number of steps, and the provider prices that accordingly, often at five times the input rate. This is why trimming the requested output length is a more effective cost lever than trimming a very long input, and why asking for structured, terse replies pays off.</p>
+</details>
 </div>
 <p style="margin-top:20px;font-size:0.78rem;color:var(--text-muted);">Last updated: November 26, 2026</p>
 </section>

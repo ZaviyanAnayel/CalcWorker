@@ -413,6 +413,19 @@ Calculate whether buying a home or renting is mathematically more advantageous o
 </div>
 </div>
 </div>
+<!-- calcworker-content-library -->
+<section class="seo-card" style="margin-bottom: 32px;">
+  <h2><span>💡</span> About This Calculator</h2>
+  <p class="cw-deep-text">Renting is often framed as throwing money away and buying as building wealth, but the honest comparison includes what your down payment would have earned if you kept it invested and what the home would have appreciated. This model tracks the buyer's cash outflow against the renter's rent plus investment returns over a chosen horizon, then measures the equity the buyer ends up with. Use it when deciding whether to stay put or move, especially over a five-year window rather than a full mortgage term.</p>
+  <div class="cw-step-box">
+    <h3><span>📝</span> Worked Example</h3>
+    <p class="cw-step-intro"><strong>A buyer purchases a $350,000 home with $70,000 down and a $280,000 mortgage at 6.5%, paying $3,850 a year in property tax and $1,800 in insurance, while a renter pays $2,200 a month. If the home appreciates 3% a year, the renter invests the down payment at 7%, and both compare over five years, who comes out ahead?</strong></p>
+    <ul class="cw-vars-list"><li><span class="cw-var-symbol">Home price:</span> <span>$350,000.00</span></li><li><span class="cw-var-symbol">Down payment:</span> <span>$70,000.00</span></li><li><span class="cw-var-symbol">Mortgage:</span> <span>$280,000.00 at 6.50% for 30 years</span></li><li><span class="cw-var-symbol">Annual property tax:</span> <span>$3,850.00</span></li><li><span class="cw-var-symbol">Annual insurance:</span> <span>$1,800.00</span></li><li><span class="cw-var-symbol">Monthly rent:</span> <span>$2,200.00</span></li><li><span class="cw-var-symbol">Home appreciation:</span> <span>3.00% per year</span></li><li><span class="cw-var-symbol">Investment return on down payment:</span> <span>7.00% per year</span></li><li><span class="cw-var-symbol">Selling costs at exit:</span> <span>6.00% of sale price</span></li></ul>
+    <p class="cw-deep-text">Principal and interest = 1,769.79 a month. Buyer's monthly outlay = 1,769.79 + 320.83 + 150.00 = $2,240.62, and five years of payments plus the down payment = 70,000 + 2,240.62 x 60 = $204,437.20. Home value after five years = 350,000 x 1.03^5 = $405,745.93; net sale proceeds after 6% costs = $381,401.17; remaining mortgage balance = $262,110.74, leaving equity of $119,290.43. Renter pays 2,200 x 60 = $132,000.00 in rent and grows the down payment to 70,000 x 1.07^5 = $98,178.62. Buyer net cost = 204,437.20 - 119,290.43 = $85,146.77. Renter net cost = 132,000.00 - 98,178.62 = $33,821.38 only if the down payment is never invested; with it invested, the renter's real cost is 132,000 + 70,000 - 98,178.62 = $103,821.38.</p>
+    <p class="cw-deep-text"><strong>Result:</strong> The buyer nets $85,146.77 in cost after equity is credited while the renter's cost is $103,821.38 including the opportunity cost of the down payment, so buying wins by about $18,674 over five years.</p>
+  </div>
+</section>
+
 <section class="tool-guide-section" style="margin-top:48px;padding:28px;background:var(--bg-surface,#ffffff);border:1px solid var(--border-subtle,#e5e7eb);border-radius:12px;line-height:1.7;color:var(--text-main,#1f2937);">
 <h2 style="color:var(--brand-primary,#2563eb);font-size:1.5rem;margin-bottom:12px;">The True Financial Comparison of Renting vs. Buying</h2>
 <p style="color:var(--text-muted);font-size:0.9rem;line-height:1.75;margin-bottom:18px;">While rent is often viewed as "throwing money away," homeownership incurs significant unrecoverable costs: mortgage interest, property taxes, homeowner's insurance, HOA fees, and routine maintenance (averaging 1% of home value annually). Buying typically becomes financially superior after 4 to 6 years of continuous ownership as amortization builds principal equity.</p>
@@ -519,6 +532,14 @@ Calculate whether buying a home or renting is mathematically more advantageous o
       <summary style="font-weight: 600; color: var(--text-main); cursor: pointer; font-size: 0.9rem;">How do transaction closing costs affect the rent vs buy break-even timeline?</summary>
       <p style="margin-top: 8px; font-size: 0.86rem; color: var(--text-muted); line-height: 1.6; margin-bottom: 0;">Buying a home incurs 2% to 4% in upfront financing and title closing costs ($10,000 to $20,000 on a $500,000 home), while selling incurs 5% to 7% in Realtor commissions and transfer taxes ($25,000 to $35,000). Moving before Year 5 almost guarantees financial loss because accumulated principal equity and modest appreciation cannot offset the $35,000+ in round-trip transaction friction.</p>
     </details>
+<details style="background: var(--bg-subtle); padding: 16px 20px; border-radius: var(--radius-lg); border: 1px solid var(--border); cursor: pointer; margin-bottom: 12px;">
+  <summary style="font-weight: 700; color: var(--text-main); outline: none;">Why does the answer change so much with the length of the horizon?</summary>
+  <p style="margin-top: 10px; margin-bottom: 0; color: var(--text-muted); font-size: 0.9rem; line-height: 1.6;">Because the home's equity builds slowly while the rent you avoid accrues monthly, so a short horizon favors renting and a long one favors buying. Transaction costs of roughly 6 to 9 percent of the purchase price also have to be recovered before the buyer breaks even on the costs of selling. Most analyses land somewhere around five to seven years for a typical market, which is why the horizon field matters more than the appreciation rate.</p>
+</details>
+<details style="background: var(--bg-subtle); padding: 16px 20px; border-radius: var(--radius-lg); border: 1px solid var(--border); cursor: pointer; margin-bottom: 12px;">
+  <summary style="font-weight: 700; color: var(--text-main); outline: none;">Which assumption has the biggest effect on this comparison?</summary>
+  <p style="margin-top: 10px; margin-bottom: 0; color: var(--text-muted); font-size: 0.9rem; line-height: 1.6;">The appreciation rate, because the buyer's final equity is heavily levered by it. A three percent annual gain adds roughly $55,000 of value over five years while a zero percent outcome removes most of the buyer's advantage. Renting carries its own risk, since rent tends to rise while a fixed lease does not, and that risk is not visible in this model unless you adjust the rent series yourself.</p>
+</details>
   </div>
 </section>
 

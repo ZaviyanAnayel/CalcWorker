@@ -400,6 +400,19 @@ Discover how rising consumer prices erode the purchasing power of your savings o
 </div>
 </div>
 </div>
+<!-- calcworker-content-library -->
+<section class="seo-card" style="margin-bottom: 32px;">
+  <h2><span>💡</span> About This Calculator</h2>
+  <p class="cw-deep-text">Using the Bureau of Labor Statistics CPI-U annual average series, this tool shows how much purchasing power a dollar has lost between two years and what a given amount is worth today. It reports both the cumulative percentage change and the dollar value of a past amount in present terms. Use it to adjust a salary, a retirement plan, or a contract clause that mentions today's dollars.</p>
+  <div class="cw-step-box">
+    <h3><span>📝</span> Worked Example</h3>
+    <p class="cw-step-intro"><strong>Using the CPI-U annual average index, what did $100 bought in 2020 cost in 2024, and what is $100 from 2020 worth in 2024 dollars?</strong></p>
+    <ul class="cw-vars-list"><li><span class="cw-var-symbol">Amount:</span> <span>$100.00</span></li><li><span class="cw-var-symbol">Base year:</span> <span>2020 (CPI-U annual average 258.811)</span></li><li><span class="cw-var-symbol">Comparison year:</span> <span>2024 (CPI-U annual average 313.689)</span></li><li><span class="cw-var-symbol">Series:</span> <span>BLS CPI-U, CUUR0000SA0</span></li></ul>
+    <p class="cw-deep-text">Cumulative change = (313.689 / 258.811 - 1) x 100 = 21.20%. Present value of the 2020 dollar = $100 x (258.811 / 313.689) = $100 x 0.82506 = $82.51. Equivalently, $100 spent in 2020 required about $121.20 in 2024 to buy the same goods and services. Over roughly 4 years the annual compound rate works out to about 4.93% per year.</p>
+    <p class="cw-deep-text"><strong>Result:</strong> Prices rose 21.20% from 2020 to 2024, so a 2020 dollar of $100 is worth only about $82.51 in 2024 purchasing power.</p>
+  </div>
+</section>
+
 <section class="tool-guide-section" style="margin-top:48px;padding:28px;background:var(--bg-surface,#ffffff);border:1px solid var(--border-subtle,#e5e7eb);border-radius:12px;line-height:1.7;color:var(--text-main,#1f2937);">
 <h2 style="color:var(--brand-primary,#2563eb);font-size:1.5rem;margin-bottom:12px;">How Inflation Silently Erodes Wealth</h2>
 <p style="color:var(--text-muted);font-size:0.9rem;line-height:1.75;margin-bottom:18px;">Inflation means prices keep rising. Money sitting in a checking account that pays no interest buys less every year. To protect your wealth, your money needs to grow faster than inflation — in assets like stocks, real estate, or Treasury inflation-protected securities (TIPS).</p>
@@ -504,6 +517,14 @@ Discover how rising consumer prices erode the purchasing power of your savings o
       <summary style="font-weight: 600; color: var(--text-main); cursor: pointer; font-size: 0.9rem;">What are Series I Savings Bonds and how do they protect against inflation?</summary>
       <p style="margin-top: 8px; font-size: 0.86rem; color: var(--text-muted); line-height: 1.6; margin-bottom: 0;">Series I Savings Bonds are direct US government-backed savings instruments whose interest rate is adjusted every six months based on the official CPI-U index, guaranteeing that your cash principal keeps exact pace with inflation up to annual federal purchase caps ($10,000 per person).</p>
     </details>
+<details style="background: var(--bg-subtle); padding: 16px 20px; border-radius: var(--radius-lg); border: 1px solid var(--border); cursor: pointer; margin-bottom: 12px;">
+  <summary style="font-weight: 700; color: var(--text-main); outline: none;">Why does the calculator show different results from what I read in the news?</summary>
+  <p style="margin-top: 10px; margin-bottom: 0; color: var(--text-muted); font-size: 0.9rem; line-height: 1.6;">Headline inflation numbers are usually monthly year-over-year changes, while this tool compares annual averages across two years, which smooths out seasonal swings. The Bureau of Labor Statistics also publishes the less volatile CPI-W and the chained CPI. The CPI-U covers urban consumers and is the standard index for conversations about household purchasing power.</p>
+</details>
+<details style="background: var(--bg-subtle); padding: 16px 20px; border-radius: var(--radius-lg); border: 1px solid var(--border); cursor: pointer; margin-bottom: 12px;">
+  <summary style="font-weight: 700; color: var(--text-main); outline: none;">How do I adjust a salary or rent for inflation correctly?</summary>
+  <p style="margin-top: 10px; margin-bottom: 0; color: var(--text-muted); font-size: 0.9rem; line-height: 1.6;">Multiply the old figure by the ratio of the current CPI to the old CPI, exactly as the calculation above does with 313.689 over 258.811. That means a $50,000 salary in 2020 is worth about $50,000 x 1.21204 = $60,602 in 2024 dollars. Use the same method for contract escalators that reference a consumer price index.</p>
+</details>
   </div>
 </section>
 

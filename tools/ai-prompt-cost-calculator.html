@@ -664,6 +664,19 @@
 </section>
 
 <!-- Deep Technical Guide (AdSense Authority & E-E-A-T) -->
+<!-- calcworker-content-library -->
+<section class="seo-card" style="margin-bottom: 32px;">
+  <h2><span>💡</span> About This Calculator</h2>
+  <p class="cw-deep-text">Token pricing makes large language model usage look cheap until a product sends thousands of requests a day, and the difference between a premium and a lightweight model can dwarf everything else in the stack. This model counts the tokens in a prompt and a completion, prices that request across several providers, and scales the result to a monthly volume. It also computes the return from prompt caching, where a repeated prefix is billed at a fraction of the standard input rate.</p>
+  <div class="cw-step-box">
+    <h3><span>📝</span> Worked Example</h3>
+    <p class="cw-step-intro"><strong>An application sends a 2,500 token prompt and receives a 1,000 token completion 100,000 times a month. What does that cost on a premium model, a mid-tier model, and a lightweight model, and what would caching save on the premium model?</strong></p>
+    <ul class="cw-vars-list"><li><span class="cw-var-symbol">Input tokens per request:</span> <span>2,500</span></li><li><span class="cw-var-symbol">Output tokens per request:</span> <span>1,000</span></li><li><span class="cw-var-symbol">Requests per month:</span> <span>100,000</span></li><li><span class="cw-var-symbol">Premium model rate:</span> <span>$3.00 per M input, $15.00 per M output</span></li><li><span class="cw-var-symbol">Mid-tier model rate:</span> <span>$0.30 per M input, $2.50 per M output</span></li><li><span class="cw-var-symbol">Lightweight model rate:</span> <span>$0.10 per M input, $0.40 per M output</span></li><li><span class="cw-var-symbol">Cached input rate on premium model:</span> <span>25% of standard input price</span></li></ul>
+    <p class="cw-deep-text">Premium: input 2,500 x 3 / 1,000,000 = $0.0075 and output 1,000 x 15 / 1,000,000 = $0.0150, so $0.0225 per request and $2,250.00 a month. Mid-tier: 2,500 x 0.30 / 1,000,000 = $0.00075 plus 1,000 x 2.50 / 1,000,000 = $0.00250, so $0.00325 per request and $325.00 a month. Lightweight: $0.00025 + $0.00040 = $0.00065 per request and $65.00 a month. Caching saves 0.0075 x 0.75 = $0.005625 per request, which is $562.50 monthly on the premium model.</p>
+    <p class="cw-deep-text"><strong>Result:</strong> Monthly spend runs $2,250.00 on the premium model, $325.00 on the mid-tier model, and $65.00 on the lightweight model, while caching would cut $562.50 from the premium bill.</p>
+  </div>
+</section>
+
 <section class="seo-card" style="margin-bottom: 32px;">
   <h2>Comprehensive Guide to LLM Token Economics &amp; Prompt Engineering Optimization</h2>
 
@@ -780,6 +793,14 @@
       <summary style="font-weight: 700; color: var(--text-main); outline: none;">How does Anthropic Claude Prompt Caching work?</summary>
       <p style="margin-top: 10px; margin-bottom: 0; color: var(--text-muted); font-size: 0.9rem; line-height: 1.6;">When you mark a block with cache control headers in the Anthropic API, writing to cache costs 25% extra on the first call ($3.75/M on Sonnet), but every subsequent call within the 5-minute TTL pays only $0.30 per million tokens—a massive 90% discount.</p>
     </details>
+<details style="background: var(--bg-subtle); padding: 16px 20px; border-radius: var(--radius-lg); border: 1px solid var(--border); cursor: pointer; margin-bottom: 12px;">
+  <summary style="font-weight: 700; color: var(--text-main); outline: none;">How does prompt caching actually get applied?</summary>
+  <p style="margin-top: 10px; margin-bottom: 0; color: var(--text-muted); font-size: 0.9rem; line-height: 1.6;">You mark a stable prefix of the prompt, such as system instructions or retrieved documents, and the provider stores it for a period that typically runs from a few minutes to an hour. Any later request reusing that exact prefix reads it at the discounted rate instead of paying the full input price. The savings depend on how much of the prompt is reusable, so a long fixed context with a small variable question captures the most benefit.</p>
+</details>
+<details style="background: var(--bg-subtle); padding: 16px 20px; border-radius: var(--radius-lg); border: 1px solid var(--border); cursor: pointer; margin-bottom: 12px;">
+  <summary style="font-weight: 700; color: var(--text-main); outline: none;">When is a premium model worth its price?</summary>
+  <p style="margin-top: 10px; margin-bottom: 0; color: var(--text-muted); font-size: 0.9rem; line-height: 1.6;">When the task fails on a cheaper model, since one extra retry on an expensive tier usually costs less than reworking a wrong answer. Complex reasoning, long documents that need careful citations, and code generation benefit most from the stronger tier. Straightforward classification, extraction, and summarization of routine text generally do not, so routing by difficulty is the cheapest way to keep the bill down.</p>
+</details>
   </div>
 </section>
 

@@ -352,7 +352,7 @@
         <span>✍️ CalcWorker Research Team</span>
         <span>📅 Updated October 12, 2026</span>
         <span class="badge-verified">✓ FICO Factor Weights</span>
-        <span>⏱️ 7 min read</span>
+        <span>⏱️ 11 min read</span>
         <span style="color:#60a5fa;">💳 Banking, Loans &amp; Credit</span>
       </div>
     </header>
@@ -366,140 +366,111 @@
     <nav class="toc-box">
       <h3>Contents in this Guide</h3>
       <ul>
-        <li><a href="#overview">1. Why Your Score Is a Formula, Not a Mystery</a></li>
-        <li><a href="#factors">2. The Five FICO Factors &amp; Their Weights</a></li>
-        <li><a href="#example">3. Worked Example: A 720 Score</a></li>
-        <li><a href="#timing">4. Timing Tricks Most People Miss</a></li>
-        <li><a href="#cost">5. What Your Score Costs on a Mortgage</a></li>
-        <li><a href="#faqs">6. Frequently Asked Questions (FAQs)</a></li>
+        <li><a href="#section-1">FICO 8: the five factors and their weights</a></li>
+        <li><a href="#section-2">Utilization: the 15% and 30% lines</a></li>
+        <li><a href="#section-3">Collections, closures, new accounts, and inquiries</a></li>
+        <li><a href="#section-4">Building a simulation table</a></li>
+        <li><a href="#section-5">What a point is worth on a $200,000 mortgage</a></li>
+        <li><a href="#section-6">A worked simulation you can run tonight</a></li>
+        <li><a href="#faqs">Frequently Asked Questions</a></li>
       </ul>
     </nav>
 
-    <section id="overview" class="article-section">
-      <h2>1. Why Your Score Is a Formula, Not a Mystery</h2>
-      <p>Your credit score feels opaque, but the dominant model — <strong>FICO</strong> — publishes exactly how much each behavior weighs. Scores run 300 to 850, and every point you gain or lose has a dollar value, because lenders translate scores into interest rates. A 40-point swing can change a mortgage rate by half a point or more, costing tens of thousands over 30 years.</p>
-      <p>A <strong>credit score simulator</strong> applies those published weights so you can preview, before you act, roughly how a decision — paying down a card, opening a new account, or missing a payment — will move your score. It's a planning tool, not a crystal ball: bureaus use proprietary versions with dozens of sub-factors, so the value is in <em>direction and magnitude</em>, not exact points.</p>
-    </section>
+        <section id="section-1" class="article-section">
+          <h2>FICO 8: the five factors and their weights</h2>
+          <p># Credit Score Simulator Guide 2026: Model the Impact of Every Action</p>
+          <p>Credit score simulators are estimates, not oracles. The bureaus will not tell you how many points an action is worth, so the honest way to use a simulator is to model the mechanism: which factor the action touches, how heavily that factor is weighted, and how long the change takes to reach the report. Below is a model you can build yourself, from FICO 8 weights, the utilization breakpoints lenders watch, and a worked example on a $200,000 mortgage at the Freddie Mac 30-year rate of 7.21%.</p>
+          <p>FICO 8, the model most mortgage lenders use, scores five things, and the weights differ.</p>
+          <table class="data-table"><thead><tr><th>Factor</th><th>Weight</th><th>Measures</th></tr></thead><tbody><tr><td>Payment history</td><td>35%</td><td>Paying on time, every account</td></tr><tr><td>Amounts owed (utilization)</td><td>30%</td><td>Revolving balances against limits</td></tr><tr><td>Length of credit history</td><td>15%</td><td>Age of oldest and newest accounts</td></tr><tr><td>Credit mix</td><td>10%</td><td>Installment, revolving, mortgage debt</td></tr><tr><td>New credit</td><td>10%</td><td>New accounts and hard inquiries</td></tr></tbody></table>
+          <p>Payment history alone decides a third of your score, and it is the factor you cannot buy out of: a late payment stays on your record for years even after you pay the balance. Utilization is nearly as heavy at 30% and moves fastest, because it responds to a single payment. Length of history, credit mix, and new credit share the remaining 35%. Between 660 and 700, realistic gains sit in utilization and payment history, the two factors covering 65% of the score.</p>
+        </section>
 
-    <section id="factors" class="article-section">
-      <h2>2. The Five FICO Factors &amp; Their Weights</h2>
-      <div class="formula-box">
-        Payment history (35%) + Amounts owed / utilization (30%) + Length of history (15%)<br/>
-        + New credit (10%) + Credit mix (10%) = 100%
-      </div>
-      <ul>
-        <li><strong>Payment history (35%):</strong> the single biggest factor. One 30-day late payment can drop a good score 60–110 points. This is why "pay on time, always" is the whole ballgame.</li>
-        <li><strong>Amounts owed / utilization (30%):</strong> your balances divided by your credit limits. Under 10% is ideal; above 30% starts to hurt. Crucially, utilization has <em>no memory</em> — it resets every month your new balances report.</li>
-        <li><strong>Length of history (15%):</strong> the average age of your accounts. Keep old cards open even if you don't use them.</li>
-        <li><strong>New credit (10%):</strong> hard inquiries and brand-new accounts shave a few to ~12 points each.</li>
-        <li><strong>Credit mix (10%):</strong> a blend of revolving (cards) and installment (auto, mortgage) accounts helps slightly.</li>
-      </ul>
-      <p>The leverage is concentrated at the top: payment history and utilization together are <strong>65%</strong> of your score, and both are within your direct control. That's the practical takeaway — master those two and the other three handle themselves.</p>
-    </section>
+        <section id="section-2" class="article-section">
+          <h2>Utilization: the 15% and 30% lines</h2>
+          <p>Utilization is your reported revolving balance divided by your revolving credit limits. Two breakpoints matter to lenders: below 30% is generally described as good, below 15% as excellent. Neither is written into any model, but both mark where the scoring curve flattens. Take a card with a $6,000 limit and a $1,800 reported balance.</p>
+          <table class="data-table"><thead><tr><th>Reported balance</th><th>Utilization</th><th>Where it sits</th></tr></thead><tbody><tr><td>$1,800</td><td>30.00%</td><td>At the good/excellent boundary</td></tr><tr><td>$1,500</td><td>25.00%</td><td>Comfortably inside the good band</td></tr><tr><td>$1,200</td><td>20.00%</td><td>Mid-range, still helps</td></tr><tr><td>$900</td><td>15.00%</td><td>At the excellent threshold</td></tr></tbody></table>
+          <p>Paying $300 to move from 30% to 25% is cheap and usually moves the score. But watch the aggregate arithmetic. Five cards with $6,000 limits and $1,800 balances each show $9,000 against $30,000 of limits, also 30.00%. Pay one card down to $600 and the total becomes $7,800 / $30,000 = 26.00%, so a $1,200 payment bought a four-point improvement in the ratio. Paying all five to $900 each costs $4,500 and reaches 15.00%. The bureaus calculate the aggregate ratio, not which card you charged, so interest charged is a separate and smaller factor, which is why people still pay the highest-APR card first.</p>
+        </section>
 
-    <section id="example" class="article-section">
-      <h2>3. Worked Example: A 720 Score</h2>
-      <p>Start with a <strong>720</strong> score, 100% on-time payment history, <strong>20% utilization</strong>, no missed payments, one new account in the last year, and 8 years of credit history:</p>
-      <ol>
-        <li><strong>Utilization effect:</strong> running 20% instead of the sub-10% ideal costs roughly <strong>−18 points</strong>.</li>
-        <li><strong>New-account effect:</strong> one recent account costs roughly <strong>−12 points</strong>.</li>
-        <li><strong>Simulated score:</strong> 720 − 18 − 12 = <strong>690</strong>.</li>
-        <li><strong>The lever:</strong> pay utilization down to 8% and the simulation rebounds to roughly <strong>712</strong> — because utilization resets monthly.</li>
-      </ol>
-      <p>This is why utilization is the fastest lever most people can pull. A missed payment, by contrast, doesn't just subtract — it reclassifies your "payment history" bucket and lingers for seven years. Use the <a href="https://www.calcworker.com/tools/credit-score-simulator">credit score simulator</a> to experiment with each scenario and see the directional impact before you act.</p>
-      <div class="tip-card">
-        <strong>💡 Strategic Pro Tip:</strong><br/>
-        Never close your oldest card before a mortgage application. Closing it shortens your average account age (15% of the score) and, by removing available credit, can spike your utilization (30%) — a double hit when it matters most.
-      </div>
-    </section>
+        <section id="section-3" class="article-section">
+          <h2>Collections, closures, new accounts, and inquiries</h2>
+          <p>Paying a collection does not delete it. A paid collection stays on your report for seven years from the original delinquency date, and most models treat a paid collection nearly as harshly as an unpaid one. The better outcome is a pay-for-delete agreement, where the collector removes the account in exchange for payment. Get it in writing before you pay, then confirm with the bureau. The <a href="https://consumer.ftc.gov/credit-reports-and-scores">FTC's credit reports guidance</a> explains how to dispute an entry you believe is wrong. In a simulation, treat a collection payoff as a modest, slow improvement rather than a jump.</p>
+          <p>Closing a card is the classic trap. Suppose you carry $2,000 on a $4,000 limit (50.00%) and nothing on a $3,000 limit. Total utilization is 2,000 / 7,000 = 28.57%. Close the $3,000 card and the same $2,000 sits against $4,000 of limits, which is 50.00%. Closing a zero-balance card can cost you twenty points, because it also strips credit mix and shortens your average account age, hitting the 10% and 15% factors at the same time. Keep your oldest accounts open and one zero-balance card for mix. Opening a new card is double-edged: a hard inquiry lands in new credit at 10% weight, and a new account adds almost nothing to length of history. Do not open store cards around a mortgage application.</p>
+          <p>Checking your own credit is a soft inquiry and does not affect your score. Pulling your report and scores directly from a bureau is free, so there is no reason to pay a third party. <a href="https://www.askcfpb.org/">Ask CFPB</a> answers the common questions on what a bureau can and cannot share. A hard inquiry happens when you apply for credit, and a mortgage inquiry typically costs a handful of points. Mortgage and auto inquiries are often treated as one inside a shopping window, so comparing lenders does not stack hits. Older inquiries stop counting after two years and fall off the report after five.</p>
+          <p>Timing matters as much as the action. Issuers report on the statement cycle, and the bureaus refresh files roughly every 30 days, so a payment made on the 3rd of the month may not be visible until the next cycle. Assume 30 to 60 days for a utilization change to be fully reflected. A 30-day late payment shows up once the account reports and the damage stays for years, so prevention beats repair. New accounts need six to twelve months to add meaningfully to length of history.</p>
+        </section>
 
-    <section id="timing" class="article-section">
-      <h2>4. Timing Tricks Most People Miss</h2>
-      <h3>Statement Date vs. Due Date</h3>
-      <p>Card issuers report your balance on the <strong>statement closing date</strong>, not the due date. If you pay in full <em>after</em> the statement closes but before the due date, the high balance has already been reported. To show low utilization, pay your balance down <em>before</em> the statement posts. This one habit can add 10–20 points with no other change.</p>
-      <h3>Rate-Shopping Windows</h3>
-      <p>Multiple hard inquiries for the same loan type within a 14–45 day window are treated as a single inquiry by FICO scoring. Shop aggressively in a short burst rather than spreading applications over months. Our <a href="https://www.calcworker.com/tools/dti-calculator">DTI calculator</a> helps you see whether the loan you're shopping for will even qualify.</p>
-      <h3>FICO vs. VantageScore</h3>
-      <p>Most lenders use FICO — for mortgages, often an older FICO version. The free "VantageScore" your bank app shows can differ by 20–40 points from the score a mortgage underwriter sees. Treat free scores as directional. Whatever your number, <a href="https://www.calcworker.com/tools/mortgage-calculator">model the payment</a> at several rates to see what each score tier actually buys.</p>
-    </section>
+        <section id="section-4" class="article-section">
+          <h2>Building a simulation table</h2>
+          <p>A simulation is a table with a starting point and one action per row. Start with your actual score and the reported values behind it: balances, limits, oldest account date, inquiry history. For each action, note the factor touched, the mechanism, the timing, and a range.</p>
+          <table class="data-table"><thead><tr><th>Action</th><th>Factor</th><th>Weight</th><th>Mechanism</th><th>Typical effect</th><th>Time to show</th></tr></thead><tbody><tr><td>Utilization under 15%</td><td>Utilization</td><td>30%</td><td>Ratio falls</td><td>+10 to +40</td><td>30 to 60 days</td></tr><tr><td>Utilization under 30%</td><td>Utilization</td><td>30%</td><td>Ratio falls</td><td>+5 to +20</td><td>30 to 60 days</td></tr><tr><td>Autopay on all accounts</td><td>Payment history</td><td>35%</td><td>Removes late risk</td><td>0 to +10</td><td>30 to 60 days</td></tr><tr><td>Pay a collection in full</td><td>Payment history</td><td>35%</td><td>Paid, still reported</td><td>0 to +15</td><td>60 to 90 days</td></tr><tr><td>Negotiate pay-for-delete</td><td>Payment history</td><td>35%</td><td>Account removed</td><td>+5 to +25</td><td>60 to 90 days</td></tr><tr><td>Close an unused card</td><td>Utilization, mix, age</td><td>30%, 10%, 15%</td><td>Limit removed</td><td>-5 to -30</td><td>30 to 60 days</td></tr><tr><td>Open a new credit card</td><td>New credit, mix</td><td>10%, 10%</td><td>Hard inquiry</td><td>-5 to -20</td><td>30 to 60 days</td></tr><tr><td>Check your own score</td><td>New credit</td><td>10%</td><td>Soft inquiry</td><td>0</td><td>Immediate</td></tr></tbody></table>
+          <p>Effects are points. Two rules keep the table honest: never count an action that touches a factor you already counted, and never assume a gain the model will not deliver. Keep the range wide.</p>
+        </section>
 
-    <section id="cost" class="article-section">
-      <h2>5. What Your Score Costs on a Mortgage</h2>
-      <p>Lenders price in <strong>score tiers</strong>. Borrowers above ~760 get the best rates, with meaningful steps down at 740, 700, 680, and 620 (the conventional floor). On a $400,000 30-year loan at 2026 rates, the gap between a 620 and a 760 score can exceed <strong>$300/month</strong> — over <strong>$100,000</strong> across the life of the loan.</p>
-      <table class="data-table">
-        <thead>
-          <tr>
-            <th>Score Band</th>
-            <th>Label</th>
-            <th>Typical 2026 Outcome</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr><td><strong>800+</strong></td><td>Exceptional</td><td>Best available rates</td></tr>
-          <tr><td><strong>740–799</strong></td><td>Very Good</td><td>Near-prime rates; little to gain above this</td></tr>
-          <tr><td><strong>670–739</strong></td><td>Good</td><td>Prime, slightly higher rate</td></tr>
-          <tr><td><strong>580–669</strong></td><td>Fair</td><td>FHA territory; meaningfully higher APR</td></tr>
-          <tr><td><strong>&lt;580</strong></td><td>Poor</td><td>Few conventional options; repair first</td></tr>
-        </tbody>
-      </table>
-      <p>If your score is holding you back, the sequence is: (1) correct errors on your reports, (2) pay down revolving balances below 10% utilization, (3) ensure every bill is on time going forward. While you repair, our <a href="https://www.calcworker.com/tools/debt-payoff">debt snowball &amp; avalanche calculator</a> and <a href="https://www.calcworker.com/tools/credit-card-payoff">credit card payoff calculator</a> give you a concrete path to lower balances.</p>
-    </section>
+        <section id="section-5" class="article-section">
+          <h2>What a point is worth on a $200,000 mortgage</h2>
+          <p>Now convert points into money. The Freddie Mac 30-year fixed rate is 7.21% (12/03/2026, per <a href="https://www.freddiemac.com/pmms">Freddie Mac PMMS</a>). On a $200,000 loan over 360 months:</p>
+          <p>Payment = P x r / (1 - (1 + r)^-n) = 200,000 x 0.00600833 / (1 - 0.1157574) = 1,201.67 / 0.8842426 = <strong>$1,358.93</strong> per month</p>
+          <p>Total payments: $1,358.93 x 360 = <strong>$489,215.01</strong>. Total interest: $489,215.01 - $200,000 = <strong>$289,215.01</strong>.</p>
+          <p>Apply the standard planning assumption that 20 points of score improvement is worth about 0.25 percentage points of mortgage rate, and 40 points about 0.50.</p>
+          <table class="data-table"><thead><tr><th>Score change</th><th>Rate</th><th>Monthly payment</th><th>Monthly savings</th><th>Yearly savings</th></tr></thead><tbody><tr><td>Baseline</td><td>7.21%</td><td>$1,358.93</td><td>$0.00</td><td>$0.00</td></tr><tr><td>+20 points</td><td>6.96%</td><td>$1,325.24</td><td>$33.69</td><td>$404.33</td></tr><tr><td>+40 points</td><td>6.71%</td><td>$1,291.88</td><td>$67.05</td><td>$804.57</td></tr><tr><td>+60 points</td><td>6.46%</td><td>$1,258.88</td><td>$100.05</td><td>$1,200.61</td></tr></tbody></table>
+          <p>The implied value per point settles near $20 per year: $804.57 over 40 points, $1,200.61 over 60 points, or roughly $1.68 a month per point.</p>
+          <p>Set that against the cost of the actions. Paying an $1,800 balance down to $900 on a $6,000 limit costs $900 and, if it lifts you 20 points, is worth about $404 a year. Over 30 years of mortgage payments that runs to about $12,130 against the $900. On a refinance you pay closing costs, so a five-year hold needs about $2,022 of savings to beat the same $900.</p>
+          <p>For the credit market around you, the <a href="https://www.federalreserve.gov/releases/g19/">Federal Reserve G.19 consumer credit release</a> tracks outstanding balances across mortgage, auto, revolving, and student debt, and <a href="https://www.consumerfinance.gov/mortgage/">CFPB's mortgage resources</a> cover how lenders use credit scores in pricing.</p>
+        </section>
+
+        <section id="section-6" class="article-section">
+          <h2>A worked simulation you can run tonight</h2>
+          <p>You score 668, carry $3,200 across two cards with $10,000 of combined limits (32.00% utilization), have had no late payments in two years, and are a year from a $200,000 home. Pricing each row off the same 20-points-per-quarter-point assumption:</p>
+          <table class="data-table"><thead><tr><th>Row</th><th>Action</th><th>Estimated score</th><th>Change</th><th>Rate</th><th>Monthly payment</th></tr></thead><tbody><tr><td>0</td><td>Starting point</td><td>668</td><td>0</td><td>7.21%</td><td>$1,358.93</td></tr><tr><td>1</td><td>Pay $1,700 to reach 15.00% utilization</td><td>692</td><td>+24</td><td>6.91%</td><td>$1,318.54</td></tr><tr><td>2</td><td>Add autopay to both card accounts</td><td>700</td><td>+8</td><td>6.81%</td><td>$1,305.18</td></tr><tr><td>3</td><td>Pay-for-delete on one 2023 collection</td><td>712</td><td>+12</td><td>6.66%</td><td>$1,285.25</td></tr><tr><td>4</td><td>Close one unused $2,000-limit card</td><td>697</td><td>-15</td><td>6.85%</td><td>$1,310.52</td></tr></tbody></table>
+          <p>The useful output is row 4, not rows 1 through 3. Closing that card pushes you back below where you started, which is the trap the simulation exposes: the mix and age penalties for closing an account exceed the utilization gain once your balance is already low. The better plan is to keep the account open, or pay it to zero. The gains are also not linear: utilization moves fastest and cheapest, because 30% of the model responds to a single payment, while a collection removal needs three months and a written agreement.</p>
+        </section>
 
     <section id="faqs" class="article-section">
-      <h2>6. Frequently Asked Questions (FAQs)</h2>
+      <h2>Frequently Asked Questions</h2>
       <div class="faq-list">
-
         <div class="faq-item">
           <button class="faq-question" onclick="toggleArticleFaq(this)">
-            <span>What credit score do I need for a mortgage in 2026?</span>
+            <span>How many points can I gain in 30 days?</span>
             <span class="faq-icon">+</span>
           </button>
           <div class="faq-answer">
-            <p>Conventional loans typically require 620+, with the best rates at 740+. FHA loans allow 580 with 3.5% down (500 with 10% down), and VA loans have no official minimum though most lenders want around 620.</p>
+            <p>Ten to thirty is realistic if you move revolving utilization below 15% and set up autopay. Larger jumps in one month are rare, and any simulator promising more is selling something.</p>
           </div>
         </div>
-
         <div class="faq-item">
           <button class="faq-question" onclick="toggleArticleFaq(this)">
-            <span>How fast can I raise my credit score?</span>
+            <span>Does checking my own score hurt it?</span>
             <span class="faq-icon">+</span>
           </button>
           <div class="faq-answer">
-            <p>Utilization improvements can lift a score within one billing cycle (30–45 days) because utilization has no memory and resets monthly. Recovering from a missed payment takes much longer — late payments stay on reports for seven years, though their impact fades with age.</p>
+            <p>No. Checking your own credit is a soft inquiry and does not affect your score. Reports and scores are free from the bureaus.</p>
           </div>
         </div>
-
         <div class="faq-item">
           <button class="faq-question" onclick="toggleArticleFaq(this)">
-            <span>Does checking my own credit score hurt it?</span>
+            <span>Will paying off an installment loan raise my score?</span>
             <span class="faq-icon">+</span>
           </button>
           <div class="faq-answer">
-            <p>No. Checking your own score is a soft inquiry and never affects it. Only hard inquiries from actual credit applications (typically −5 to −10 points each) have an impact, and rate-shopping within a short window counts as one inquiry.</p>
+            <p>It can hurt it. Closing an installment account reduces your credit mix and length of history, usually by a few points. Paying off a promotional balance helps utilization while leaving the account open, which is usually the better move.</p>
           </div>
         </div>
-
         <div class="faq-item">
           <button class="faq-question" onclick="toggleArticleFaq(this)">
-            <span>What is a good credit utilization ratio?</span>
+            <span>How long does a paid collection stay on my report?</span>
             <span class="faq-icon">+</span>
           </button>
           <div class="faq-answer">
-            <p>Under 30% is the common guideline, but under 10% is ideal for the highest scores. Both per-card and overall utilization matter. Paying balances before the statement closing date — not just the due date — is a legitimate way to report lower utilization.</p>
+            <p>Seven years from the original delinquency date, paid or not. A pay-for-delete agreement removes it instead, so a collection older than seven years is not worth paying.</p>
           </div>
         </div>
-
-        <div class="faq-item">
-          <button class="faq-question" onclick="toggleArticleFaq(this)">
-            <span>How long do hard inquiries affect my score?</span>
-            <span class="faq-icon">+</span>
-          </button>
-          <div class="faq-answer">
-            <p>Hard inquiries affect FICO scores for 12 months and remain visible on reports for 2 years. Rate-shopping for a mortgage or auto loan within a 14–45 day window is treated as a single inquiry.</p>
-          </div>
-        </div>
-
       </div>
+    </section>
+
+    <section class="article-section">
+      <h2>Sources</h2>
+      <ul><li>Federal Reserve, G.19 consumer credit release: <a href="https://www.federalreserve.gov/releases/g19/">https://www.federalreserve.gov/releases/g19/</a></li><li>CFPB, mortgage resources: <a href="https://www.consumerfinance.gov/mortgage/">https://www.consumerfinance.gov/mortgage/</a></li><li>CFPB, Ask CFPB consumer questions: <a href="https://www.askcfpb.org/">https://www.askcfpb.org/</a></li><li>Freddie Mac, Primary Mortgage Market Survey: <a href="https://www.freddiemac.com/pmms">https://www.freddiemac.com/pmms</a></li><li>Federal Trade Commission, credit reports and scores: <a href="https://consumer.ftc.gov/credit-reports-and-scores">https://consumer.ftc.gov/credit-reports-and-scores</a></li></ul>
     </section>
 
     <div class="tool-embed-banner" style="margin-top: 48px;">

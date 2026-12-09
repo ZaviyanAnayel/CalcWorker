@@ -366,7 +366,20 @@
       </div>
 
       <!-- Educational Content Section -->
-      <article class="seo-card" style="background: var(--bg-surface); border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 24px; margin-bottom: 24px;">
+      <!-- calcworker-content-library -->
+<section class="seo-card" style="margin-bottom: 32px;">
+  <h2><span>💡</span> About This Calculator</h2>
+  <p class="cw-deep-text">Convert a daily step count into distance traveled and active calories burned using your height and body weight. Stride length is estimated from your height, and the calorie figure scales with how much you weigh. Use it to track a walking goal, to check whether a step target adds up to a realistic distance, and to log walk-only activity alongside other exercise.</p>
+  <div class="cw-step-box">
+    <h3><span>📝</span> Worked Example</h3>
+    <p class="cw-step-intro"><strong>A person who is 5 feet 9 inches tall and weighs 150 pounds takes 10,000 steps in a day. How far did they walk and how many active calories did they burn?</strong></p>
+    <ul class="cw-vars-list"><li><span class="cw-var-symbol">Steps taken:</span> <span>10,000 steps</span></li><li><span class="cw-var-symbol">Height:</span> <span>5 ft 9 in (69 in)</span></li><li><span class="cw-var-symbol">Body weight:</span> <span>150 lb</span></li><li><span class="cw-var-symbol">Stride length factor:</span> <span>0.415 x height</span></li></ul>
+    <p class="cw-deep-text">Stride length = 69 in x 0.415 = 28.6 in = 2.386 ft. Distance = 10,000 x 2.386 = 23,860 ft. Miles = 23,860 / 5,280 = 4.52 miles. Kilometers = 23,860 x 0.0003048 = 7.27 km. Calories = 10,000 steps x 0.04 kcal x (150 lb / 150 lb) = 400 active kcal.</p>
+    <p class="cw-deep-text"><strong>Result:</strong> 10,000 steps equals about 4.52 miles or 7.27 km, burning roughly 400 active calories for a 150-pound walker.</p>
+  </div>
+</section>
+
+<article class="seo-card" style="background: var(--bg-surface); border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 24px; margin-bottom: 24px;">
         <h2><span>📊</span> Steps to Miles Reference Chart</h2>
         <p style="color: var(--text-muted); line-height: 1.6; margin-bottom: 16px;">Based on an average height of 5'8" (68 inches) and average walking stride length of 30 inches:</p>
         <div style="overflow-x: auto;">
@@ -491,6 +504,14 @@
       <summary style="font-weight: 600; color: var(--text-main); cursor: pointer; font-size: 0.9rem;">Where did the 10,000 steps a day goal originate?</summary>
       <p style="margin-top: 8px; font-size: 0.86rem; color: var(--text-muted); line-height: 1.6; margin-bottom: 0;">The 10,000 steps benchmark originated as a marketing campaign for a Japanese pedometer ('Manpo-kei', meaning 10,000-steps meter) created prior to the 1964 Tokyo Olympics. However, modern clinical research confirms that 7,500 to 8,500 steps daily captures the vast majority of longevity and cardiovascular health benefits.</p>
     </details>
+<details style="background: var(--bg-subtle); padding: 16px 20px; border-radius: var(--radius-lg); border: 1px solid var(--border); cursor: pointer; margin-bottom: 12px;">
+  <summary style="font-weight: 700; color: var(--text-main); outline: none;">How many steps should I aim for each day?</summary>
+  <p style="margin-top: 10px; margin-bottom: 0; color: var(--text-muted); font-size: 0.9rem; line-height: 1.6;">Ten thousand was an early marketing goal rather than a medical requirement, but it works out to roughly 4 to 5 miles for most adults, which fits standard physical activity guidelines. Sedentary-time reductions appear well before that number, so a goal of 7,000 steps is a reasonable starting point. Walking a 4.52 mile distance, as in this example, is a solid daily movement target on its own.</p>
+</details>
+<details style="background: var(--bg-subtle); padding: 16px 20px; border-radius: var(--radius-lg); border: 1px solid var(--border); cursor: pointer; margin-bottom: 12px;">
+  <summary style="font-weight: 700; color: var(--text-main); outline: none;">Does the calorie estimate include the resting burn of those steps?</summary>
+  <p style="margin-top: 10px; margin-bottom: 0; color: var(--text-muted); font-size: 0.9rem; line-height: 1.6;">No, the figure is active or exercise calories above your resting rate, which is what step-tracking apps add to your daily total. The 0.04 kcal per step baseline used here is calibrated for a 150-pound person and scales by body weight. A wearable with a heart-rate sensor will produce a somewhat different number because it measures actual intensity rather than counting steps.</p>
+</details>
   </div>
 </section>
 

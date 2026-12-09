@@ -449,6 +449,19 @@ Calculate exact state, county, and city sales tax across all 50 US states. Pre-l
 </div>
 </div>
 </div>
+<!-- calcworker-content-library -->
+<section class="seo-card" style="margin-bottom: 32px;">
+  <h2><span>💡</span> About This Calculator</h2>
+  <p class="cw-deep-text">The sales tax at checkout depends on more than the state line, because counties, cities, and special districts each add their own percentage on top of the state rate, and the combined figure varies even within one state. This model applies a state rate plus an average local rate to a purchase, identifies which items are taxable, and splits out the tax portion so you can see exactly what the government collects. Use it to compare prices across states and to check whether a delivery or resale situation changes the treatment.</p>
+  <div class="cw-step-box">
+    <h3><span>📝</span> Worked Example</h3>
+    <p class="cw-step-intro"><strong>A buyer in a state with a 6.25% state rate and a 1.50% average local rate purchases a $249.99 laptop, an $89.50 accessory, and pays $9.99 for shipping. What is the sales tax and the final total?</strong></p>
+    <ul class="cw-vars-list"><li><span class="cw-var-symbol">Laptop price:</span> <span>$249.99</span></li><li><span class="cw-var-symbol">Accessory price:</span> <span>$89.50</span></li><li><span class="cw-var-symbol">Shipping charge:</span> <span>$9.99</span></li><li><span class="cw-var-symbol">State sales tax rate:</span> <span>6.25%</span></li><li><span class="cw-var-symbol">Average local combined rate:</span> <span>1.50%</span></li></ul>
+    <p class="cw-deep-text">Combined rate = 6.25% + 1.50% = 7.75%. Taxable base = 249.99 + 89.50 = $339.49, plus $9.99 of shipping that most states treat as taxable = $349.48. Sales tax = 349.48 x 0.0775 = $27.08. Final total = 349.48 + 27.08 = $376.56, so the government takes 27.08 of the 376.56 collected.</p>
+    <p class="cw-deep-text"><strong>Result:</strong> Sales tax comes to $27.08 and the checkout total is $376.56 on a $349.48 taxable purchase.</p>
+  </div>
+</section>
+
 <section class="tool-guide-section" style="margin-top:48px;padding:28px;background:var(--bg-surface,#ffffff);border:1px solid var(--border-subtle,#e5e7eb);border-radius:12px;line-height:1.7;color:var(--text-main,#1f2937);">
 <h2 style="color:var(--brand-primary,#2563eb);font-size:1.5rem;margin-bottom:12px;">How US Sales Tax Works</h2>
 <p style="color:var(--text-muted);font-size:0.9rem;line-height:1.75;margin-bottom:18px;">Unlike value-added tax (VAT) common in Europe, sales tax in the United States is levied strictly at the point of sale. Most US states allow local municipalities (counties, cities, and special transit districts) to add local piggyback sales taxes on top of base state tax rates.</p>
@@ -553,6 +566,14 @@ Calculate exact state, county, and city sales tax across all 50 US states. Pre-l
       <summary style="font-weight: 600; color: var(--text-main); cursor: pointer; font-size: 0.9rem;">What is the difference between Sales Tax and Use Tax?</summary>
       <p style="margin-top: 8px; font-size: 0.86rem; color: var(--text-muted); line-height: 1.6; margin-bottom: 0;">Sales tax is collected directly by registered retail merchants at the point of sale. Use tax is legally owed by the consumer directly to their state department of revenue on purchases made out-of-state or online where no sales tax was collected at checkout (e.g., buying equipment from an untaxed out-of-state vendor).</p>
     </details>
+<details style="background: var(--bg-subtle); padding: 16px 20px; border-radius: var(--radius-lg); border: 1px solid var(--border); cursor: pointer; margin-bottom: 12px;">
+  <summary style="font-weight: 700; color: var(--text-main); outline: none;">Which purchases are taxed at a different rate?</summary>
+  <p style="margin-top: 10px; margin-bottom: 0; color: var(--text-muted); font-size: 0.9rem; line-height: 1.6;">Groceries, prescription drugs, and medical services are exempt or taxed at reduced rates in many states, while prepared food, alcohol, and tobacco usually carry a higher rate than general goods. The rules vary by state and sometimes by city, and certain items such as cars receive special treatment. Checking the exemption list for your state prevents both overpaying and understating the total.</p>
+</details>
+<details style="background: var(--bg-subtle); padding: 16px 20px; border-radius: var(--radius-lg); border: 1px solid var(--border); cursor: pointer; margin-bottom: 12px;">
+  <summary style="font-weight: 700; color: var(--text-main); outline: none;">Do I have to collect sales tax when reselling or reselling online?</summary>
+  <p style="margin-top: 10px; margin-bottom: 0; color: var(--text-muted); font-size: 0.9rem; line-height: 1.6;">Yes, in most states once you sell more than a small threshold, and marketplace rules generally place the collection obligation on the marketplace for third-party sales. Selling at an event without registering for a permit can produce penalties even when you have no storefront. Each state has its own economic nexus thresholds, so a business shipping to several states usually needs registration in each one it exceeds.</p>
+</details>
   </div>
 </section>
 

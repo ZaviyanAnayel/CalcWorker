@@ -416,6 +416,19 @@
 <div id="shareText" style="display:none;"></div>
 </div>
 </div>
+<!-- calcworker-content-library -->
+<section class="seo-card" style="margin-bottom: 32px;">
+  <h2><span>💡</span> About This Calculator</h2>
+  <p class="cw-deep-text">It takes your net earnings from self-employment, applies the 15.3% combined Social Security and Medicare rate to the 92.35% adjusted base, and splits the result into the Social Security portion that stops at the $184,500 wage base and the Medicare portion that does not. It also shows the half of the tax you can deduct on Schedule C. You would use it to forecast a quarterly bill or to check whether a side income pushes you past the Social Security cap.</p>
+  <div class="cw-step-box">
+    <h3><span>📝</span> Worked Example</h3>
+    <p class="cw-step-intro"><strong>You earned $90,000 of net profit from freelance work in 2026 with no other income. What is your self-employment tax, and how much of it reduces your taxable income?</strong></p>
+    <ul class="cw-vars-list"><li><span class="cw-var-symbol">Net earnings from self-employment:</span> <span>$90,000</span></li><li><span class="cw-var-symbol">Social Security rate:</span> <span>6.2%</span></li><li><span class="cw-var-symbol">Medicare rate:</span> <span>1.45%</span></li><li><span class="cw-var-symbol">SE tax base factor:</span> <span>92.35%</span></li><li><span class="cw-var-symbol">Social Security wage base:</span> <span>$184,500</span></li></ul>
+    <p class="cw-deep-text">SE tax base = $90,000 x 0.9235 = $83,115. Social Security portion = $83,115 x 0.124 = $10,306. Medicare portion = $83,115 x 0.029 = $2,410. Total self-employment tax = $10,306 + $2,410 = $12,717, which is 15.3% of $83,115. The deductible half is $6,358, so adjusted gross income = $90,000 - $6,358 = $83,642 before the standard deduction. Total SE tax as a share of profit = $12,717 / $90,000 = 14.13%.</p>
+    <p class="cw-deep-text"><strong>Result:</strong> $12,717 of self-employment tax, effectively 14.13% of the $90,000 profit, with $6,358 deductible against your income tax.</p>
+  </div>
+</section>
+
 <section class="tool-guide-section" style="margin-top:48px;padding:28px;background:var(--bg-surface,#ffffff);border:1px solid var(--border-subtle,#e5e7eb);border-radius:12px;line-height:1.7;color:var(--text-main,#1f2937);">
 <h2 style="color:var(--brand-primary,#2563eb);font-size:1.5rem;margin-bottom:12px;">How Self-Employment Tax Works</h2>
 
@@ -431,6 +444,14 @@
 <h3 style="margin-top:28px;color:var(--brand-primary,#2563eb);font-size:1.3rem;">Frequently Asked Questions (FAQs)</h3>
 <div class="faq-item" style="margin-top:12px;">
 <details><summary>Who has to pay self-employment tax?</summary><p>Anyone with $400+ in net self-employment earnings: freelancers, gig workers, sole proprietors, partners, and most LLC owners. It is separate from income tax — you owe both.</p></details><details><summary>What is the Social Security wage base for 2026?</summary><p>Earnings above the annual wage base ($176,100 used in this calculator) are exempt from the 12.4% Social Security portion. The 2.9% Medicare portion has no cap.</p></details><details><summary>Can I deduct self-employment tax?</summary><p>Half of your SE tax is deductible from gross income (above-the-line), lowering income tax. The SE tax itself is not reduced by the deduction.</p></details><details><summary>Do I pay SE tax on S-corp distributions?</summary><p>No — that is the core S-corp advantage. Only the W-2 salary portion faces payroll tax; distributions are exempt from SE/payroll tax (but still subject to income tax).</p></details><details><summary>How do I pay SE tax during the year?</summary><p>Through quarterly estimated payments (Form 1040-ES) or by increasing W-2 withholding at a day job. The annual total is reconciled on Schedule SE with your return.</p></details>
+<details style="background: var(--bg-subtle); padding: 16px 20px; border-radius: var(--radius-lg); border: 1px solid var(--border); cursor: pointer; margin-bottom: 12px;">
+  <summary style="font-weight: 700; color: var(--text-main); outline: none;">Why does self-employment tax cost more than the 7.65% an employee pays?</summary>
+  <p style="margin-top: 10px; margin-bottom: 0; color: var(--text-muted); font-size: 0.9rem; line-height: 1.6;">An employee and the employer each pay 6.2% Social Security and 1.45% Medicare, so the employer's half shows up as payroll tax on the W-2. A self-employed person owes both halves, which is why the rate is 12.4% plus 2.9%, or 15.3% of the 92.35% base, and that lands $12,717 on $90,000 of profit. Half of the tax, $6,358, is deductible, and at a 22% marginal rate the $6,358 deduction cuts your income tax bill by $1,399, so the net cost is $11,318, or 12.6% of profit.</p>
+</details>
+<details style="background: var(--bg-subtle); padding: 16px 20px; border-radius: var(--radius-lg); border: 1px solid var(--border); cursor: pointer; margin-bottom: 12px;">
+  <summary style="font-weight: 700; color: var(--text-main); outline: none;">What happens when I have both a job and a side business?</summary>
+  <p style="margin-top: 10px; margin-bottom: 0; color: var(--text-muted); font-size: 0.9rem; line-height: 1.6;">Your wages count first against the $184,500 Social Security wage base, and the side business income picks up whatever room is left. If you earn $150,000 at your job and $60,000 freelance, only $34,500 of the freelance income is exposed to Social Security tax while all $60,000 is subject to Medicare at 1.45%. That ordering also matters for your W-2 withholding, since the employer already took 6.2% up to the cap on the salary portion.</p>
+</details>
 </div>
 <p style="margin-top:20px;font-size:0.78rem;color:var(--text-muted);">Last updated: November 26, 2026</p>
 </section>

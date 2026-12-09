@@ -761,6 +761,19 @@
 <!-- Contextual Internal Linking Section (ABOVE FAQ & FOOTER) -->
 <div class="cw-sources-box" style="margin: 28px 0; padding: 16px 18px; border-radius: var(--radius-md); background: var(--bg-subtle); border-left: 3px solid var(--brand-primary);"><p style="margin: 0 0 8px 0; font-weight: 700; color: var(--text-main);">Sources &amp; further reading</p><ul style="margin: 0; padding-left: 20px; font-size: 0.88rem; line-height: 1.7; color: var(--text-muted);"><li><a href="https://www.sba.gov/business-guide" target="_blank" rel="noopener">SBA Business Guide</a> — The US Small Business Administration's guide to starting and running a business.</li><li><a href="https://www.irs.gov/businesses/small-businesses-self-employed" target="_blank" rel="noopener">IRS — Small Business & Self-Employed</a> — IRS guidance for small businesses and self-employed workers.</li><li><a href="https://www.fdic.gov/resources/consumers/" target="_blank" rel="noopener">FDIC Consumer Resources</a> — Consumer information on bank accounts and deposit insurance from the FDIC.</li></ul><p style="margin: 8px 0 0 0; font-size: 0.8rem; color: var(--text-muted);">Figures on this page are planning estimates. Check the official source above for the current rules and rates.</p></div>
 <p style="margin-top:20px;font-size:0.78rem;color:var(--text-muted);">Last updated: November 26, 2026</p>
+<!-- calcworker-content-library -->
+<section class="seo-card" style="margin-bottom: 32px;">
+  <h2><span>💡</span> About This Calculator</h2>
+  <p class="cw-deep-text">A product can show a healthy margin on a spreadsheet and still lose money once Amazon's layers of fees are subtracted, because the referral fee, the fulfillment fee, and monthly storage all land on the same unit. This model prices Fulfillment by Amazon against Merchant Fulfilled on identical assumptions, then converts the per-unit difference into monthly profit at a given sales volume. Use it before you commit inventory, and again before you reprice a product during peak season.</p>
+  <div class="cw-step-box">
+    <h3><span>📝</span> Worked Example</h3>
+    <p class="cw-step-intro"><strong>A seller lists a $39.99 product with $16.00 of landed cost. FBA charges a 15% referral fee, a $4.25 fulfillment fee, $0.87 of monthly storage per unit, and $0.35 of inbound placement. FBM uses $5.60 shipping and $0.75 packaging. Which method wins at 300 units a month?</strong></p>
+    <ul class="cw-vars-list"><li><span class="cw-var-symbol">Selling price:</span> <span>$39.99</span></li><li><span class="cw-var-symbol">Landed cost per unit:</span> <span>$16.00</span></li><li><span class="cw-var-symbol">Amazon referral fee:</span> <span>15%</span></li><li><span class="cw-var-symbol">FBA fulfillment fee:</span> <span>$4.25</span></li><li><span class="cw-var-symbol">FBA monthly storage per unit:</span> <span>$0.87</span></li><li><span class="cw-var-symbol">FBA inbound placement fee:</span> <span>$0.35</span></li><li><span class="cw-var-symbol">FBM shipping and packaging:</span> <span>$5.60 + $0.75</span></li><li><span class="cw-var-symbol">Monthly unit sales:</span> <span>300 units</span></li></ul>
+    <p class="cw-deep-text">Referral fee = 39.99 x 0.15 = $6.00. FBA net per unit = 39.99 - 6.00 - 4.25 - 0.87 - 0.35 - 16.00 = $12.52, a margin of 31.3%. FBM net per unit = 39.99 - 6.00 - 5.60 - 0.75 - 16.00 = $11.64, a margin of 29.1%. Difference = 12.52 - 11.64 = $0.88 per unit, or 0.88 x 300 = $264.00 more profit per month under FBA.</p>
+    <p class="cw-deep-text"><strong>Result:</strong> FBA nets $12.52 per unit against $11.64 for FBM, so FBA produces $3,756.45 of monthly profit instead of $3,492.00, a $264.00 advantage at 300 units.</p>
+  </div>
+</section>
+
 <section class="related-tools-section" style="margin-top: 40px; margin-bottom: 30px;">
 <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 16px; flex-wrap: wrap; gap: 8px;">
 <h3 style="font-size: 1.15rem; font-weight: 800; color: var(--text-main); display: flex; align-items: center; gap: 8px; margin: 0;">
@@ -861,6 +874,14 @@
 <details>
 <summary>Does Amazon charge referral fees on shipping and gift wrap?</summary>
 <p>Yes. Amazon referral fees are calculated on the total amount paid by the buyer, which includes the item price, shipping fees (if FBM), and any gift-wrap fees. However, sales tax collected from the buyer is excluded from referral fee calculations in marketplace facilitator states.</p>
+</details>
+<details style="background: var(--bg-subtle); padding: 16px 20px; border-radius: var(--radius-lg); border: 1px solid var(--border); cursor: pointer; margin-bottom: 12px;">
+  <summary style="font-weight: 700; color: var(--text-main); outline: none;">Which fee category catches most sellers by surprise?</summary>
+  <p style="margin-top: 10px; margin-bottom: 0; color: var(--text-muted); font-size: 0.9rem; line-height: 1.6;">Storage and aged inventory surcharges, because they accrue quietly on every unit sitting in a warehouse month after month. The 0.87 dollars per unit in this example assumes a single month of dwell time; a product that sells in three months more than triples that line and the per-unit margin collapses. The inbound placement fee is the second surprise, since it depends on the distance from your warehouse to the fulfillment center and can exceed a dollar per unit.</p>
+</details>
+<details style="background: var(--bg-subtle); padding: 16px 20px; border-radius: var(--radius-lg); border: 1px solid var(--border); cursor: pointer; margin-bottom: 12px;">
+  <summary style="font-weight: 700; color: var(--text-main); outline: none;">Does FBA still make sense for a low-margin product?</summary>
+  <p style="margin-top: 10px; margin-bottom: 0; color: var(--text-muted); font-size: 0.9rem; line-height: 1.6;">Only if the price is high relative to the size and weight, because FBA fees are largely driven by dimensional data rather than cost. A bulky item with a $19.99 price and $12.00 cost cannot absorb a $4.25 fulfillment fee plus storage and still clear 10 percent. Those products often work better under FBM with a third-party fulfillment partner, where you control the packing and the shipping cost.</p>
 </details>
 </div>
 </section>

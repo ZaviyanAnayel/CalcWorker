@@ -328,7 +328,7 @@
     <header class="article-header">
       <h1>401(k) & IRA RMD Mastery: Tables, Formulas & Penalty‑Free Tips</h1>
       <div class="meta-bar">
-        <span>⏱️ 8 min read</span>
+        <span>⏱️ 10 min read</span>
         <span>📅 Updated 2026</span>
         <span class="badge-verified">✓ Expert Verified</span>
         <span>By CalcWorker Financial Team</span>
@@ -344,155 +344,137 @@
     <div class="toc-box">
       <h3>Table of Contents</h3>
       <ul>
-        <li><a href="#section-1">Foundations: RMD Basics & Core Math</a></li>
-<li><a href="#section-2">Key Pillars: Age Thresholds, Tables & Distribution Factors</a></li>
-<li><a href="#section-3">2026 Worked Example: Calculating a 401(k) RMD</a></li>
-<li><a href="#section-4">Optimization Playbook: Strategies to Minimize Taxes & Avoid Penalties</a></li>
+        <li><a href="#section-1">The 2026 basics</a></li>
+        <li><a href="#section-2">The Uniform Lifetime Table</a></li>
+        <li><a href="#section-3">Worked example: computing an actual RMD</a></li>
+        <li><a href="#section-4">The excise tax and the correction window</a></li>
+        <li><a href="#section-5">Beneficiary rules after SECURE 2.0</a></li>
+        <li><a href="#section-6">Employer plan aggregation</a></li>
+        <li><a href="#section-7">Strategies for managing the amount</a></li>
+        <li><a href="#faqs">Frequently Asked Questions</a></li>
       </ul>
     </div>
 
-    
         <section id="section-1" class="article-section">
-          <h2>Foundations: RMD Basics & Core Math</h2>
-          <p>The Required Minimum Distribution (RMD) is the smallest amount the IRS mandates you withdraw from a tax‑deferred retirement account each year once you hit the statutory beginning‑of‑distribution age. Failing to take the full RMD triggers a steep 25% excise tax on the shortfall (reduced to 10% for 2023‑2025 under the SECURE Act 2.0, but reinstated to 25% for 2026 onward).</p>
-<p>Two pieces drive the calculation:</p>
-<ul>
-  <li><strong>Account Balance</strong>: The fair market value of the account as of December 31 of the prior year.</li>
-  <li><strong>Distribution Factor</strong>: A divisor taken from the IRS Uniform Lifetime Table (or the Joint Life & Last Survivor Table for married couples).</li>
-</ul>
-<div class='formula-box'>RMD = Account Balance ÷ Distribution Factor</div>
-<p>The Uniform Lifetime Table is updated annually to reflect life‑expectancy trends. For 2026, the table starts at a factor of 27.4 for age 73 and climbs to 34.2 by age 95.</p>
-<p>Understanding the math is the first step to avoiding the 25% penalty and to planning tax‑efficient withdrawals.</p>
+          <h2>The 2026 basics</h2>
+          <p># 401(k) RMD Rules and Deadlines in 2026</p>
+          <p>Required minimum distributions are the part of retirement planning that turns from a projection into an obligation. For 2026 the rules are: you start at age 73, the Uniform Lifetime Table sets the divisor, and the IRS collects a 25% excise tax on anything you fail to take out on time. SECURE 2.0 changed all three of those in the last few years, and the changes run against the direction many pre-2023 retirees planned around. This guide walks through the current rules, works two real RMD dollar amounts, and covers the strategies that still work once the distribution is mandatory.</p>
+          <p>The rules are published in <a href="https://www.irs.gov/publications/p590b">IRS Publication 590-B</a> and summarized in the <a href="https://www.irs.gov/retirement-plans/retirement-plan-and-ira-required-minimum-distributions-faqs">IRS RMD FAQ</a>.</p>
+          <ul><li><strong>RMD age is 73</strong> under SECURE 2.0, up from 70.5 in the older law and 75 in the transitional version.</li><li><strong>Your first RMD year is the year you turn 73</strong>, and the distribution must be taken by December 31 of that year.</li><li><strong>A 25% excise tax</strong> applies to the amount you should have taken but did not. Correct the shortfall within two calendar years and the penalty drops to 10%.</li><li><strong>The Uniform Lifetime Table</strong> is the default divisor set. It assumes a single annuitant with a spouse who is also dead or is not a designated beneficiary, which is why the factors near age 95 are small and the RMD amounts are large.</li><li><strong>Roth IRAs have no RMD while you are alive.</strong> The rule returns after your death, under the SECURE 2.0 ten-year rule.</li></ul>
         </section>
-        
 
         <section id="section-2" class="article-section">
-          <h2>Key Pillars: Age Thresholds, Tables & Distribution Factors</h2>
-          <p>The SECURE 2.0 Act, enacted in late 2022, shifted the RMD starting age twice:</p>
-<ul>
-  <li>January 1 2023 – January 1 2024: Age 73</li>
-  <li>January 1 2024 – December 31 2026: Age 73 (maintained)</li>
-  <li>January 1 2027 onward: Age 75</li>
-</ul>
-<p>Below is a snapshot of the 2026 Uniform Lifetime Table alongside the upcoming SECURE 2.0 age rule.</p>
-<table class='data-table'>
-  <thead>
-    <tr>
-      <th>Age</th>
-      <th>2026 Distribution Factor</th>
-      <th>SECURE 2.0 Starting Age</th>
-      <th>Notes</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr><td>73</td><td>27.4</td><td>73 (2023‑2026)</td><td>First year most retirees face RMD</td></tr>
-    <tr><td>74</td><td>28.6</td><td>73</td><td>Factor rises ~4% per year</td></tr>
-    <tr><td>75</td><td>29.9</td><td>73</td><td>Last year before 2027 rule change</td></tr>
-    <tr><td>76</td><td>31.3</td><td>75 (effective 2027)</td><td>Higher factor reduces RMD amount</td></tr>
-    <tr><td>80</td><td>36.5</td><td>75</td><td>Typical factor for late‑career retirees</td></tr>
-    <tr><td>90</td><td>44.7</td><td>75</td><td>Longevity risk consideration</td></tr>
-  </tbody>
-</table>
-<p>When you’re married and your spouse is the sole beneficiary, you may elect the Joint Life & Last Survivor Table, which yields a larger divisor and therefore a smaller RMD.</p>
+          <h2>The Uniform Lifetime Table</h2>
+          <p>The factor is a divisor: your year-end account balance divided by the factor gives your RMD. The table below is Appendix B, Table III from Publication 590-B.</p>
+          <p>| Age | Factor | Age | Factor |</p>
+          <p>| --- | --- | --- | |</p>
+          <p>| 72 | 27.4 | 86 | 15.2 |</p>
+          <p>| 73 | 26.5 | 87 | 14.4 |</p>
+          <p>| 74 | 25.5 | 88 | 13.7 |</p>
+          <p>| 75 | 24.6 | 89 | 12.9 |</p>
+          <p>| 76 | 23.7 | 90 | 12.2 |</p>
+          <p>| 77 | 22.9 | 91 | 11.5 |</p>
+          <p>| 78 | 22.0 | 92 | 10.8 |</p>
+          <p>| 79 | 21.1 | 93 | 10.1 |</p>
+          <p>| 80 | 20.2 | 94 | 9.5 |</p>
+          <p>| 81 | 19.4 | 95 | 8.9 |</p>
+          <p>| 82 | 18.5 | 96 | 8.4 |</p>
+          <p>| 83 | 17.7 | 97 | 7.8 |</p>
+          <p>| 84 | 16.8 | 98 | 7.3 |</p>
+          <p>| 85 | 16.0 | 99 | 6.8 |</p>
+          <p>| 100 | 6.4 | | |</p>
+          <p>The factor falls roughly 4% to 6% a year in the 70s and 80s, then accelerates past 95, when the table is essentially pricing in a very short life expectancy. A balance of $1,000,000 produces an RMD of $37,735.85 at age 73 and $112,359.55 at age 95. That difference is why the planning conversation shifts toward charitable and spousal strategies as you approach the end of the table.</p>
         </section>
-        
 
         <section id="section-3" class="article-section">
-          <h2>2026 Worked Example: Calculating a 401(k) RMD</h2>
-          <p><strong>Scenario</strong>: Jane Doe, age 73 on July 1 2026, holds a 401(k) with a December 31 2025 balance of <strong>$250,000</strong>. She is single, so the Uniform Lifetime Table applies.</p>
-<ol>
-  <li>Identify the correct distribution factor for age 73 in 2026: <strong>27.4</strong> (from the table above).</li>
-  <li>Apply the RMD formula:<br>
-    <div class='formula-box'>RMD = $250,000 ÷ 27.4 = $9,124.82</div>
-  </li>
-  <li>Determine the tax impact. Assuming a marginal federal rate of 24% and a state rate of 5%:
-    <ul>
-      <li>Federal tax: $9,124.82 × 0.24 = $2,189.96</li>
-      <li>State tax: $9,124.82 × 0.05 = $456.24</li>
-      <li>Total tax withheld: $2,646.20</li>
-    </ul>
-  </li>
-  <li>Net cash received: $9,124.82 – $2,646.20 = <strong>$6,478.62</strong>.</li>
-  <li>Penalty check: Jane withdraws the full $9,124.82 before the October 15 2026 deadline, so no 25% excise tax applies.</li>
-</ol>
-<p>For a quick, on‑the‑fly calculation, use our <a href='/tools/401k-rmd-calculator'>401(k) & IRA RMD Calculator</a>. Input the year‑end balance, age, and filing status to receive the exact RMD, tax estimate, and a calendar reminder for the filing deadline.</p>
+          <h2>Worked example: computing an actual RMD</h2>
+          <p><strong>Example one.</strong> You are 73 on December 31, 2026, and the plan holds $850,000 at fair market value.</p>
+          <ul><li>Balance: $850,000</li><li>Factor at 73: 26.5</li><li>RMD: $850,000 ÷ 26.5 = <strong>$32,075.47</strong></li></ul>
+          <p>That is the minimum. If your balance is $850,000 and you withdraw only the required amount, the balance falls to $817,924.53 before any market return, and next year's RMD is computed on that lower figure.</p>
+          <p><strong>Example two.</strong> You are 80 at the end of 2026 with a $600,000 balance.</p>
+          <ul><li>Balance: $600,000</li><li>Factor at 80: 20.2</li><li>RMD: $600,000 ÷ 20.2 = <strong>$29,702.97</strong></li></ul>
+          <p><strong>Example three — spousal income.</strong> You are 75, the account is $700,000, and your spouse is 70 and alive. The Uniform Lifetime Table factor at 75 is 24.6, so the RMD is $700,000 ÷ 24.6 = $28,455.28.</p>
+          <p>If both of you are retired and your spouse is materially younger, Table I from Publication 590-B gives a smaller, more accurate divisor, and your plan may be required to use it. Under SECURE 2.0 the required spousal-annuitant table applies regardless of the spouse's age once the RMD begins — but the Uniform Lifetime Table still applies when the spouse is not a designated beneficiary or is already deceased. Because this changed, ask your plan administrator in writing which table they will actually use; do not assume.</p>
         </section>
-        
 
         <section id="section-4" class="article-section">
-          <h2>Optimization Playbook: Strategies to Minimize Taxes & Avoid Penalties</h2>
-          <p>Even though the RMD formula is fixed, you control *when* and *how* you take the distribution. Below are proven tactics to keep more of your money working for you.</p>
-<ol>
-  <li><strong>Qualified Charitable Distribution (QCD)</strong>: If you’re 70½ or older, you can direct up to $100,000 of your RMD straight to a qualified charity. The amount counts toward your RMD but is excluded from taxable income.</li>
-  <li><strong>Roth Conversion Before RMD</strong>: Convert a portion of the pre‑tax balance to a Roth IRA in the year *before* you turn 73. Conversions are taxable, but they reduce the future RMD base and grow tax‑free.</li>
-  <li><strong>Strategic Lump‑Sum vs. Staggered Withdrawals</strong>: A lump‑sum can push you into a higher tax bracket. Modeling multiple smaller withdrawals across the year often yields a lower average marginal rate.</li>
-  <li><strong>Utilize the Joint Life Table</strong>: If your spouse is the sole beneficiary, file Form 5329 to elect the Joint Life & Last Survivor Table, which can cut the RMD by up to 30%.</li>
-  <li><strong>Delay Required Distributions for Inherited Accounts</strong>: Non‑spouse beneficiaries can stretch distributions over their life expectancy, reducing annual taxable income.</li>
-  <li><strong>Coordinate with Other Income Sources</strong>: Time RMDs to years when you have lower earned income (e.g., after retirement, before Social Security kicks in) to keep your marginal tax rate down.</li>
-</ol>
-<p>Implementing even one of these strategies can shave thousands off your tax bill and safeguard you from the dreaded 25% penalty.</p>
+          <h2>The excise tax and the correction window</h2>
+          <p>Fail to take an RMD and the IRS applies a 25% excise tax to the shortfall. The tax is on the amount not distributed, and it is not a substitute for the distribution: you still have to take the RMD.</p>
+          <p>The single most useful rule is the reduction. If you correct within two calendar years of the year the RMD was due, the penalty is 10% rather than 25%. On a $32,075.47 shortfall from example one, 25% is $8,018.87 and 10% is $3,207.55 — a $4,811.32 difference for a form and a payment. The mechanics are not instant: if the plan is involved, the plan administrator generally has 60 to 90 days to process a corrective distribution.</p>
         </section>
-        
 
-    <section class="article-section">
+        <section id="section-5" class="article-section">
+          <h2>Beneficiary rules after SECURE 2.0</h2>
+          <p>The rules changed for the worst-affected spouse, in a good direction.</p>
+          <p><strong>Spouse as beneficiary.</strong> SECURE 2.0 removed the ability to use the stretch. A spouse who is not the sole designated beneficiary now receives the account over a maximum of 10 years from the end of the year of the owner's death, rather than over the spouse's own life. The transfer is a taxable distribution to the spouse, and the spouse then has their own SECURE 2.0 RMD schedule — with an important exception: the 10-year payment window means the spouse is not required to begin taking RMDs immediately.</p>
+          <p><strong>Non-spouse beneficiaries.</strong> The 10-year rule applies here too. A named non-spouse beneficiary or estate generally has until the end of the 10th calendar year after the year of death to take the entire account, with annual required distributions beginning the year after the owner's death. The 10-year rule is the default; a life expectancy or annuity option is only available if the beneficiary qualifies as an eligible designated beneficiary.</p>
+          <p><strong>End-of-life extension.</strong> A participant who is in the form of an annuity or has an annuity option, and who reaches age 74 or later, may have the annual payment period extended over 10 years. This is the provision the 2026 Act and the 10-year rules build on, and it is why annuitizing a portion of a large balance before age 74 can change the payout schedule.</p>
+          <p><strong>Roth IRAs.</strong> No RMD while you are alive, and after death the ten-year rule applies with no annual required distributions during the ten-year period. This is the cleanest ten-year distribution mechanism available to a non-spouse beneficiary.</p>
+        </section>
+
+        <section id="section-6" class="article-section">
+          <h2>Employer plan aggregation</h2>
+          <p>This trips up people with more than one job, and it is a hard rule, not a preference.</p>
+          <p><strong>Your own accounts.</strong> If you work for one employer, that employer's 401(k) is a separate plan and the RMD is computed on that plan alone. Nothing else you own changes the number.</p>
+          <p><strong>Multiple plans of the same employer.</strong> If you have 401(k) and 403(b) plans at the same employer, they are generally aggregated for RMD purposes. You take the total required minimum across both plans, and each plan must be sent its share.</p>
+          <p><strong>Multiple unrelated employers.</strong> Separate plans are not aggregated. Each employer computes its own RMD on its own plan. If you have three jobs, you have three separate RMDs.</p>
+          <p><strong>403(b) plans.</strong> Government and nonprofit 403(b) plans have their own RMD rules, and plans that are not subject to the vesting rules of 401(k) plans often have different distribution timing. Ask the plan administrator which rule applies.</p>
+        </section>
+
+        <section id="section-7" class="article-section">
+          <h2>Strategies for managing the amount</h2>
+          <p>Once the RMD is unavoidable, you are choosing what to do with the remaining balance.</p>
+          <p><strong>Roth conversion first, RMD second.</strong> If you have traditional IRA money and a low-income year ahead, converting a portion before the RMD distribution reduces the tax on the RMD, because the RMD is taxable and the conversion is not. The conversion itself is not deductible. This works best in the years between your last paycheck and your RMD start.</p>
+          <p><strong>Delay to avoid the cliff.</strong> If you are still working at 73, you can generally delay the RMD until you retire. Working longer also delays the date your Social Security benefit begins, which can matter for people whose RMD pushes their taxable income over a threshold.</p>
+          <p><strong>Donor-advised fund and charitable remainder trusts.</strong> A charitable remainder trust can hold the IRA, pay you an income stream, and pass the remainder to charity at your death, keeping the RMD out of your taxable income. The trust must be set up and funded with a qualified charitable organization, and the rules are technical enough that the setup and annual filings should go to a tax professional. Donor-advised funds are simpler but do not solve the RMD problem, because the DAF is not an IRA.</p>
+          <p><strong>Manage the account, not just the check.</strong> A common mistake is paying the RMD entirely in cash. Because the distribution itself is taxable, paying tax on a taxable distribution in cash is worse than taking the distribution in kind from a tax-deferred account and paying tax from other savings. The mechanics of an in-kind distribution are straightforward; your plan administrator can walk through them.</p>
+        </section>
+
+    <section id="faqs" class="article-section">
       <h2>Frequently Asked Questions</h2>
       <div class="faq-list">
-        
         <div class="faq-item">
           <button class="faq-question" onclick="toggleArticleFaq(this)">
-            <span>What happens if I miss my RMD deadline?</span>
+            <span>What happens if I die before my RMD age?</span>
             <span class="faq-icon">+</span>
           </button>
           <div class="faq-answer">
-            <p>If you miss the deadline, the IRS imposes a 25% excise tax on the amount not withdrawn, reduced to 10% for 2023‑2025 but reverting to 25% in 2026.</p>
+            <p>Your beneficiary or estate takes the account under the ten-year rule or, if eligible, over your own life. If you have no designated beneficiary, the plan pays to your estate and distribution rules are less favorable.</p>
           </div>
         </div>
-        
-
         <div class="faq-item">
           <button class="faq-question" onclick="toggleArticleFaq(this)">
-            <span>Can I take my RMD earlier than the October 15 deadline?</span>
+            <span>Can I delay my RMD while I am still working?</span>
             <span class="faq-icon">+</span>
           </button>
           <div class="faq-answer">
-            <p>Yes. You may withdraw any time after the year you turn 73 up to October 15 of the following year. Early withdrawals are taxed in the year taken.</p>
+            <p>Yes, if you are still employed by the plan sponsor at the end of the year. Roth 401(k) balances are still subject to the RMD while you are employed; Roth IRA balances are not.</p>
           </div>
         </div>
-        
-
         <div class="faq-item">
           <button class="faq-question" onclick="toggleArticleFaq(this)">
-            <span>Do Roth 401(k)s require RMDs?</span>
+            <span>Do I need a separate RMD from each 401(k) I have?</span>
             <span class="faq-icon">+</span>
           </button>
           <div class="faq-answer">
-            <p>Traditional Roth 401(k)s are subject to RMDs, but you can roll them into a Roth IRA, which is exempt from RMDs for the original owner.</p>
+            <p>Yes, if the plans are with unrelated employers. If they are with the same employer, they are usually aggregated and you take one total distribution, allocated across the plans.</p>
           </div>
         </div>
-        
-
         <div class="faq-item">
           <button class="faq-question" onclick="toggleArticleFaq(this)">
-            <span>How does the SECURE 2.0 Act affect my RMD age?</span>
+            <span>Is there a penalty for taking more than the RMD?</span>
             <span class="faq-icon">+</span>
           </button>
           <div class="faq-answer">
-            <p>SECURE 2.0 raised the starting age from 72 to 73 for 2023‑2026 and will raise it again to 75 beginning January 1 2027.</p>
+            <p>No. The RMD is a minimum, not a maximum. Withdrawals beyond it are ordinary income in the distribution year.</p>
           </div>
         </div>
-        
-
-        <div class="faq-item">
-          <button class="faq-question" onclick="toggleArticleFaq(this)">
-            <span>Is the Uniform Lifetime Table the only divisor I can use?</span>
-            <span class="faq-icon">+</span>
-          </button>
-          <div class="faq-answer">
-            <p>No. Married couples with a surviving spouse as the sole beneficiary can elect the Joint Life & Last Survivor Table, which yields a larger divisor and smaller RMD.</p>
-          </div>
-        </div>
-        
       </div>
+    </section>
+
+    <section class="article-section">
+      <h2>Sources</h2>
+      <ul><li>IRS: Publication 590-B, distributions from IRAs and other retirement plans: <a href="https://www.irs.gov/publications/p590b">https://www.irs.gov/publications/p590b</a></li><li>IRS: Retirement plan and IRA required minimum distributions FAQs: <a href="https://www.irs.gov/retirement-plans/retirement-plan-and-ira-required-minimum-distributions-faqs">https://www.irs.gov/retirement-plans/retirement-plan-and-ira-required-minimum-distributions-faqs</a></li><li>IRS: Retirement topics, required minimum distributions: <a href="https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-required-minimum-distributions">https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-required-minimum-distributions</a></li><li>IRS: SECURE 2.0 and the 2026 inflation adjustments, Rev. Proc. 2025-32: <a href="https://www.irs.gov/pub/irs-drop/rp-25-32.pdf">https://www.irs.gov/pub/irs-drop/rp-25-32.pdf</a></li><li>Congress.gov: SECURE 2.0 summary: <a href="https://www.congress.gov/bill/117th-congress/house-bill/2954">https://www.congress.gov/bill/117th-congress/house-bill/2954</a></li></ul>
     </section>
 
     <div class="tool-embed-banner" style="margin-top: 48px;">

@@ -1972,6 +1972,19 @@ textarea {
 <!-- Contextual Internal Linking Section (ABOVE FAQ & FOOTER) -->
 <div class="cw-sources-box" style="margin: 28px 0; padding: 16px 18px; border-radius: var(--radius-md); background: var(--bg-subtle); border-left: 3px solid var(--brand-primary);"><p style="margin: 0 0 8px 0; font-weight: 700; color: var(--text-main);">Sources &amp; further reading</p><ul style="margin: 0; padding-left: 20px; font-size: 0.88rem; line-height: 1.7; color: var(--text-muted);"><li><a href="https://www.consumerfinance.gov/consumer-tools/" target="_blank" rel="noopener">Consumer Financial Protection Bureau</a> — Consumer guides on loans, credit, and banking from the US Consumer Financial Protection Bureau.</li><li><a href="https://www.federalreserve.gov/releases/h15/" target="_blank" rel="noopener">Federal Reserve H.15</a> — Current US interest rates published weekly by the Federal Reserve.</li><li><a href="https://www.fdic.gov/resources/consumers/" target="_blank" rel="noopener">FDIC Consumer Resources</a> — Consumer information on bank accounts and deposit insurance from the FDIC.</li></ul><p style="margin: 8px 0 0 0; font-size: 0.8rem; color: var(--text-muted);">Figures on this page are planning estimates. Check the official source above for the current rules and rates.</p></div>
 <p style="margin-top:20px;font-size:0.78rem;color:var(--text-muted);">Last updated: November 26, 2026</p>
+<!-- calcworker-content-library -->
+<section class="seo-card" style="margin-bottom: 32px;">
+  <h2><span>💡</span> About This Calculator</h2>
+  <p class="cw-deep-text">Six separate calculators packed into one workspace, so the numbers you need rarely require a browser tab hunt. Standard mode handles everyday arithmetic and compound interest, Pro Scientific adds logs, trig, and unit-aware expressions, the 2D Grapher plots a function against a variable, Smart Tape keeps a running history of results, the Unit Converter spans nine domains, and Programmer mode handles bit operations and number bases. Use it for a quick currency sanity check in the morning and a hex conversion in the afternoon without changing tools.</p>
+  <div class="cw-step-box">
+    <h3><span>📝</span> Worked Example</h3>
+    <p class="cw-step-intro"><strong>A developer needs three answers for a side project: the future value of $25,000 growing at 7% for 10 years in Standard mode, the metric weight of 150 pounds in the Unit Converter, and the decimal value of the hexadecimal byte 0x1A3F in Programmer mode. What does each mode return?</strong></p>
+    <ul class="cw-vars-list"><li><span class="cw-var-symbol">Standard mode inputs:</span> <span>25,000 x (1.07)^10</span></li><li><span class="cw-var-symbol">Unit Converter inputs:</span> <span>150 lb to kg</span></li><li><span class="cw-var-symbol">Programmer mode input:</span> <span>0x1A3F to decimal</span></li><li><span class="cw-var-symbol">Annual rate:</span> <span>7.00%</span></li><li><span class="cw-var-symbol">Compounding periods:</span> <span>10 years</span></li></ul>
+    <p class="cw-deep-text">Standard mode: 25,000 x (1 + 0.07)^10 = 25,000 x 1.9671514 = $49,178.78, which is $24,178.78 of interest above the starting balance. Unit Converter: 150 x 0.453592 = 68.039 kg, rounded to 68.04 kg. Programmer mode: 0x1A3F = 1 x 4096 + 10 x 256 + 3 x 16 + 15 = 4096 + 2560 + 48 + 15 = 6719.</p>
+    <p class="cw-deep-text"><strong>Result:</strong> Standard mode returns $49,178.78, the converter returns 68.04 kg for 150 pounds, and Programmer mode converts 0x1A3F to the decimal value 6719.</p>
+  </div>
+</section>
+
 <section class="related-tools-section" style="margin-top: 40px; margin-bottom: 30px;">
 <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 16px; flex-wrap: wrap; gap: 8px;">
 <h3 style="font-size: 1.15rem; font-weight: 800; color: var(--text-main); display: flex; align-items: center; gap: 8px; margin: 0;">
@@ -2076,6 +2089,14 @@ textarea {
 <details style="border-bottom: 1px solid rgba(255,255,255,0.07); padding: 14px 0;">
 <summary style="font-size: 0.9rem; font-weight: 600; cursor: pointer; color: inherit;">How does the 2D Grapher plot functions?</summary>
 <p style="margin-top: 10px; font-size: 0.84rem; color: #94a3b8; line-height: 1.7;">The grapher evaluates continuous mathematical functions across a bounded Cartesian grid with step intervals rendered directly to an HTML5 canvas element.</p>
+</details>
+<details style="background: var(--bg-subtle); padding: 16px 20px; border-radius: var(--radius-lg); border: 1px solid var(--border); cursor: pointer; margin-bottom: 12px;">
+  <summary style="font-weight: 700; color: var(--text-main); outline: none;">How do I switch between the different modes without losing my history?</summary>
+  <p style="margin-top: 10px; margin-bottom: 0; color: var(--text-muted); font-size: 0.9rem; line-height: 1.6;">Smart Tape sits above the mode switcher and records every entry from every mode in a single running list, so switching from Standard to Programmer does not clear what you already calculated. You can scroll back and re-use a value from an earlier mode by tapping it into the current expression. The tape is per-session, so clearing the workspace empties it, which is why saving a tape to a file before a major recalculation is a sensible habit.</p>
+</details>
+<details style="background: var(--bg-subtle); padding: 16px 20px; border-radius: var(--radius-lg); border: 1px solid var(--border); cursor: pointer; margin-bottom: 12px;">
+  <summary style="font-weight: 700; color: var(--text-main); outline: none;">What does the 2D Grapher actually add over a standard scientific calculator?</summary>
+  <p style="margin-top: 10px; margin-bottom: 0; color: var(--text-muted); font-size: 0.9rem; line-height: 1.6;">It turns a formula into a picture. You define a function such as y = 2000x - 4000, choose the range for x, and the mode draws the line with axis labels so you can read the break-even point straight off the graph. That visual answer is usually faster than solving algebra by hand, and for a business plan it communicates the shape of the relationship to anyone else reading the screen.</p>
 </details>
 </div>
 </section>

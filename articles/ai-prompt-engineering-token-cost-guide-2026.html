@@ -344,186 +344,117 @@
     <div class="toc-box">
       <h3>Table of Contents</h3>
       <ul>
-        <li><a href="#section-1">Foundations: Token Economics & Core Math</a></li>
-<li><a href="#section-2">Cost Pillars & Detailed Breakdown</a></li>
-<li><a href="#section-3">Real‑World 2026 Billing Example</a></li>
-<li><a href="#section-4">Actionable Prompt & Cost Optimization Strategies</a></li>
-      <li><a href="#section-4">Routing: the cheapest way to cut the bill</a></li>
-        <li><a href="#section-5">The hidden cost: conversation history re-sent on every turn</a></li>
-        <li><a href="#section-6">Common mistakes that inflate the bill</a></li>
-        <li><a href="#author-note">A note from the author</a></li>
-</ul>
+        <li><a href="#section-1">How token pricing actually works</a></li>
+        <li><a href="#section-2">The rate card to work from</a></li>
+        <li><a href="#section-3">Context windows, caching and batching</a></li>
+        <li><a href="#section-4">Prompt engineering that removes tokens</a></li>
+        <li><a href="#section-5">Worked example: the cost of one task</a></li>
+        <li><a href="#section-6">Cost-control strategies that compound</a></li>
+        <li><a href="#faqs">Frequently Asked Questions</a></li>
+      </ul>
     </div>
 
-    
         <section id="section-1" class="article-section">
-          <h2>Foundations: Token Economics & Core Math</h2>
-          <p>In 2026 the majority of LLM providers charge by the number of tokens that flow through the API. A <strong>token</strong> is roughly 4 characters of English text, so pricing can be broken down into three measurable components:</p>
-<ul>
-  <li><strong>Input tokens</strong> – the prompt you send to the model.</li>
-  <li><strong>Output tokens</strong> – the generated completion.</li>
-  <li><strong>Cache hits</strong> – tokens retrieved from a context‑caching layer instead of re‑processing.</li>
-</ul>
-<p>The universal cost equation that every provider adheres to (with minor variations in rate tiers) is:</p>
-<div class='formula-box'>Cost = (I × r_i) + (O × r_o) + (C × r_c)</div>
-<p>where:</p>
-<ul>
-  <li>I = total input tokens per billing period</li>
-  <li>O = total output tokens per billing period</li>
-  <li>C = total cached tokens (i.e., cache hits) per billing period</li>
-  <li>r_i, r_o, r_c = per‑token rates (USD per 1,000 tokens) for input, output, and cache respectively</li>
-</ul>
-<p>Because rates are quoted per 1k tokens, the equation is often written as:</p>
-<div class='formula-box'>Cost = (I/1,000)·r_i + (O/1,000)·r_o + (C/1,000)·r_c</div>
-<p>This simple linear model lets you predict a monthly bill with just a few usage metrics.</p>
+          <h2>How token pricing actually works</h2>
+          <p># AI Token Cost Calculator Guide 2026: Price Every Prompt</p>
+          <p>An AI token cost calculator answers one question: what did that prompt actually cost? The price per token is published, but the bill is not. Input and output tokens are billed at different rates, cached tokens at a fraction of the standard input rate, batch requests at half, and a request crossing a model's context threshold can be billed at a different rate entirely. A prompt that looks cheap can carry four separate line items.</p>
+          <p>This guide takes the calculator apart: which rate applies to which token, how to price a task end to end, and the prompt-engineering changes that cut the number. Rates come from the <a href="https://www.anthropic.com/pricing#api">Anthropic pricing page</a> and the <a href="https://openai.com/api/pricing/">OpenAI API pricing page</a>, both of which publish prices per million tokens (MTok). Check them before you sign a contract, because providers change lineups and rates often.</p>
+          <p>Tokens are not words. A token is roughly three-quarters of an English word, and code, JSON and non-English text tokenize worse, often closer to one token per two characters. A 400-word prompt runs 550 to 700 tokens. A calculator that multiplies a word count by 1.3 is estimating.</p>
+          <p>Three separate things get billed:</p>
+          <ol><li><strong>Input tokens.</strong> Everything you send: the system prompt, the conversation history, the user message, tool definitions, retrieved documents, and any tool results.</li><li><strong>Output tokens.</strong> Everything the model generates back to you, including reasoning tokens on models that expose them.</li><li><strong>Cached input tokens.</strong> Input the provider has already processed for you and is holding for reuse.</li></ol>
+          <p>The rate table on the <a href="https://www.anthropic.com/pricing#api">Anthropic pricing page</a> shows four model tiers: $8 input and $40 output per MTok at the top, $4 and $20 one step down, $2 and $10 at the middle, and $0.10 and $0.50 for the fastest low-cost tier on prompts up to 100K tokens. Cache reads on those tiers run $0.20, $0.20, $0.10 and $0.01 per MTok. The provider pages also carry a separate rate for prompts above their context threshold, so a single call can straddle two prices.</p>
+          <p>The ratio that matters most: output is priced several times higher than input on the same model. A tool returning 500 tokens of prose for a 3,000-token request costs more in generation than in reading. That is where output length caps pay off.</p>
         </section>
-        
 
         <section id="section-2" class="article-section">
-          <h2>Cost Pillars & Detailed Breakdown</h2>
-          <p>Below is a price sheet for the main LLM APIs as of <strong>December 6, 2026</strong>, per 1 million tokens — the unit every provider actually bills in. The old table on this page quoted prices per 1,000 tokens that were roughly six times too low, and for models that no longer exist; do not use it for any decision. Two things to watch: output tokens cost four to eight times more than input tokens, and models retire fast — GPT-5 and Claude Sonnet 4.5 were both retired in late 2026, replaced by their successors. Check the provider's pricing page before you budget, because a price you copied in January may not exist in December.</p>
-<table class='data-table'>
-  <thead>
-    <tr>
-      <th>Model (Dec 2026)</th>
-      <th>Input / 1M tokens</th>
-      <th>Output / 1M tokens</th>
-      <th>Notes</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr><td>GPT-5</td><td>$1.25</td><td>$10.00</td><td>Retiring Dec 11, 2026 → GPT-6.1 Sol ($2 / $10)</td></tr>
-    <tr><td>GPT-5 mini</td><td>$0.25</td><td>$2.00</td><td>Best value for routine tasks</td></tr>
-    <tr><td>GPT-5 nano</td><td>$0.05</td><td>$0.40</td><td>Cheapest frontier-class option</td></tr>
-    <tr><td>Claude Sonnet 4.5</td><td>$3.00</td><td>$15.00</td><td>Retired Nov 30, 2026 → Claude Sonnet 5.5 ($2 / $10)</td></tr>
-    <tr><td>Claude Opus 4.5</td><td>$5.00</td><td>$25.00</td><td>Top quality, top price → Opus 5.5 ($4 / $20)</td></tr>
-    <tr><td>Gemini 3 Pro</td><td>$2.00</td><td>$12.00</td><td>Google's flagship</td></tr>
-    <tr><td>Gemini 2.5 Pro</td><td>$1.25</td><td>$10.00</td><td>Rerouted Dec 1 to Gemini 3.8 Flash ($0.75 / $3.75; $1.50 / $7.50 from Jan 1)</td></tr>
-    <tr><td>Gemini 2.5 Flash</td><td>$0.30</td><td>$2.50</td><td>Best for high-volume simple calls</td></tr>
-  </tbody>
-</table>
-<p>The pattern to internalize: input is cheap, output is expensive, and the gap between the cheapest and most expensive model in the table is a factor of 100 on input and 62 on output. Choosing the model is the single biggest cost decision you will make — bigger than any prompt-trimming trick.</p>
+          <h2>The rate card to work from</h2>
+          <table class="data-table"><thead><tr><th>Anthropic tier</th><th>Input / MTok</th><th>Output / MTok</th><th>Cache write / MTok</th><th>Cache read / MTok</th><th>Batch</th></tr></thead><tbody><tr><td>Top tier</td><td>$8.00</td><td>$40.00</td><td>$10.00</td><td>$0.20</td><td>50% off</td></tr><tr><td>Upper-mid tier</td><td>$4.00</td><td>$20.00</td><td>$5.00</td><td>$0.20</td><td>50% off</td></tr><tr><td>Mid tier</td><td>$2.00</td><td>$10.00</td><td>$2.50</td><td>$0.10</td><td>50% off</td></tr><tr><td>Low-cost tier (≤100K prompt)</td><td>$0.10</td><td>$0.50</td><td>$0.125</td><td>$0.01</td><td>50% off</td></tr><tr><td>OpenAI gpt-5-mini</td><td>$0.25</td><td>$2.00</td><td>not listed</td><td>$0.025</td><td>$0.125 / $1.00</td></tr><tr><td>OpenAI gpt-5.4-nano</td><td>$0.20</td><td>$1.25</td><td>not listed</td><td>$0.02</td><td>$0.10 / $0.625</td></tr></tbody></table>
+          <p>Treat that table as a snapshot, not a contract. The provider pages are the authority, and both split pricing by short and long context, by standard, batch and flex tiers, and by private-inference endpoints that carry uplifts.</p>
+          <p>Two rules hold across providers. Batch runs about 50% below standard rates for input and output, in exchange for asynchronous delivery. And cached input is a small fraction of standard input, because the provider is not recomputing the same prefix.</p>
         </section>
-        
 
         <section id="section-3" class="article-section">
-          <h2>Real‑World 2026 Billing Example</h2>
-          <p>Imagine a SaaS platform that offers AI‑generated marketing copy. In a typical month it processes 80,000 requests, each averaging 1,500 input tokens and 400 output tokens — that is <strong>120 million input tokens and 32 million output tokens</strong> a month. Here is what that actually costs on the December 2026 price sheet above:</p>
-<table class='data-table'>
-  <thead><tr><th>Model</th><th>Input (120M × rate)</th><th>Output (32M × rate)</th><th>Monthly total</th><th>Per 1,000 requests</th></tr></thead>
-  <tbody>
-    <tr><td>GPT-5</td><td>$150.00</td><td>$320.00</td><td><strong>$470.00</strong></td><td>$5.88</td></tr>
-    <tr><td>Claude Sonnet 4.5</td><td>$360.00</td><td>$480.00</td><td><strong>$840.00</strong></td><td>$10.50</td></tr>
-    <tr><td>Gemini 3 Pro</td><td>$240.00</td><td>$384.00</td><td><strong>$624.00</strong></td><td>$7.80</td></tr>
-  </tbody>
-</table>
-<p>Three observations. First, the bill is in the hundreds of dollars, not the single digits the old version of this guide claimed — a platform doing 80,000 requests a month is a real customer, and the old $8.77 figure was off by a factor of about fifty. Second, output dominates: on GPT-5, output is 68% of the bill even though it is only 21% of the tokens. Anything that shortens the response — a tighter max_tokens, a "reply in one paragraph" instruction — saves more than anything that shortens the prompt. Third, the model choice is worth $370 a month between the cheapest and most expensive option in this table, for the same workload.</p>
-<p>Use the <a href='/tools/ai-prompt-cost-calculator'>AI Prompt &amp; Cost Calculator</a> to plug in your own numbers and instantly see the impact of prompt length, caching, and latency.</p>
+          <h2>Context windows, caching and batching</h2>
+          <p><strong>Context windows</strong> are a pricing feature. A model with a large window invites you to paste more, and more pasted text is more input tokens. Providers price inputs above their context threshold at a higher rate, so a prompt near that boundary costs more on some days than others for reasons unrelated to your code.</p>
+          <p><strong>Prompt caching</strong> works by matching a stable prefix. The provider hashes your system prompt and instructions, stores them, and serves later requests from the store. The cached portion is billed at the cache read rate, but you pay the higher cache write rate the first time. On Anthropic's current tiers a 5-minute cache write costs 1.25 times the standard input rate and a 1-hour write costs 2 times, while reads run at 0.1 times the input rate on most models. OpenAI charges 1.25 times the input rate for a 30-minute write on GPT-5.6 and later models, and 2.5 times for a 12-hour write. The economics work when the prefix is reused many times and the write cost is amortized across dozens or thousands of calls.</p>
+          <pre><code>per-call cost = (cache writes × write rate) + (cache reads × read rate)
+                        + (uncached input × input rate) + (output tokens × output rate)</code></pre>
+          <p>There is a minimum prefix length before anything caches at all, and it varies by provider and platform. Anthropic's thresholds run from 512 tokens on the Claude API up to 4,096 tokens on some older models, and OpenAI requires 1,024 visible input tokens on GPT-5.6 and later. A prefix below the minimum is billed at full input rate with no error message, a common silent leak. The <a href="https://platform.anthropic.com/docs/en/build-with-claude/prompt-caching">Anthropic prompt caching documentation</a> lays out the mechanics and the <a href="https://platform.openai.com/docs/guides/prompt-caching">OpenAI prompt caching guide</a> covers the breakpoint controls.</p>
+          <p><strong>Batching</strong> is the blunt instrument. You submit a job file of requests, the provider processes them asynchronously, and every token is billed at roughly half the standard rate. It suits overnight evaluation runs, backfills, classification sweeps and anything where a 24-hour turnaround is acceptable. It does not suit a chat product. Both providers document it at <a href="https://platform.anthropic.com/docs/en/build-with-claude/batch-processing">Anthropic batch processing</a> and <a href="https://platform.openai.com/docs/guides/batch">OpenAI Batch API</a>.</p>
         </section>
-        
 
         <section id="section-4" class="article-section">
-          <h2>Actionable Prompt & Cost Optimization Strategies</h2>
-          <p>Below are proven tactics that let you shrink the three cost drivers without sacrificing model performance.</p>
-<ol>
-  <li><strong>Trim the prompt.</strong> Remove redundant system messages and replace verbose natural‑language instructions with concise token‑efficient directives (e.g., "Summarize in 2 sentences" vs. a paragraph).</li>
-  <li><strong>Leverage token‑level caching.</strong> Store frequently requested context (product specs, brand voice) in a Redis‑backed cache and reuse it via the provider’s <code>system_prompt_id</code> feature. Aim for a 10‑15 % cache‑hit rate.</li>
-  <li><strong>Set max_output tokens.</strong> Explicitly cap the model’s completion length. A 20 % reduction in max tokens typically cuts output cost linearly.</li>
-  <li><strong>Batch similar requests.</strong> Combine multiple user queries into a single API call when they share the same system prompt. This reduces per‑request overhead and improves latency.</li>
-  <li><strong>Choose the right model tier.</strong> For low‑risk tasks (e.g., classification) switch to a cheaper “base” model; reserve the premium model for high‑creativity generation.</li>
-  <li><strong>Monitor latency spikes.</strong> High latency often triggers automatic retries, inflating token counts. Implement exponential back‑off and alerting to keep retry‑related tokens < 1 % of total.</li>
-</ol>
-<p>Implementing even three of these strategies can shave 30‑50 % off your monthly AI spend.</p>
+          <h2>Prompt engineering that removes tokens</h2>
+          <p>Each of these cuts billable tokens without changing what the user gets.</p>
+          <ul><li><strong>Reuse one system prompt.</strong> Move every stable instruction, tone rule and output format into one fixed prefix so caching applies to all of it. Never interleave variable content ahead of the stable block; anything before the cache boundary can invalidate the whole cached prefix.</li><li><strong>Trim few-shot examples.</strong> Three well-chosen examples beat ten. Every example is input tokens on every call, forever.</li><li><strong>Cap output length.</strong> Set an explicit maximum output token limit and tell the model to be terse. Output is the most expensive token class you buy.</li><li><strong>Retrieve instead of stuffing.</strong> Pull the three most relevant chunks from your corpus rather than pasting twelve. Retrieval cuts input tokens on every call and usually improves the answer.</li><li><strong>Drop dead context.</strong> Conversation history, tool schemas and injected policy text compete for the same budget. Prune what the model does not need for the next reply.</li><li><strong>Summarize, then ask.</strong> Run a cheap summarization pass on long documents, then send the summary to the expensive model.</li></ul>
         </section>
-        
 
-    
-    <section id="section-4" class="article-section">
-      <h2>Routing: the cheapest way to cut the bill</h2>
-      <p>You do not have to run every request on the same model. Most real workloads are a mix: a few hard requests that need the flagship, and a long tail of easy ones that do not. Route the easy ones down and the bill collapses. The same 80,000 requests from the example above, if they were simple classification tasks averaging 200 input and 50 output tokens, would cost <strong>$2.40 a month</strong> on GPT-5 nano (16 million input tokens at $0.05 per million, 4 million output at $0.40). That is the same number of requests for less than one two-hundredth of the flagship price.</p>
-      <p>A practical routing rule: start everything on the cheapest model that can do the job, and escalate only when the output fails a quality check. Keep the escalation rate visible — if more than 10–15% of requests need the flagship, your router is misjudging difficulty, and you should fix the router rather than accept the bill. And cache what you can: a system prompt that never changes should be cached, not re-sent and re-billed on every request.</p>
-    </section>
-
-    <section id="section-5" class="article-section">
-      <h2>The hidden cost: conversation history re-sent on every turn</h2>
-      <p>The most expensive line item in many AI bills is one nobody budgets for. Every time you send a new message in a long conversation, the provider re-processes the entire conversation history — because the API is stateless. A 100,000-token conversation history re-sent on every request costs <strong>$0.125 per request on GPT-5 input pricing</strong>, before a single word of new input or output. At 80,000 requests a month that is $10,000 of history alone.</p>
-      <p>The fixes are unglamorous and they work: summarize the conversation periodically and drop the raw history; cap the history window at a fixed number of turns; store retrieved documents once and reference them by ID instead of pasting them every time. If your application keeps long conversations, measure the average history size per request — it is usually the largest number in your cost breakdown, and the easiest to cut in half.</p>
-    </section>
-
-    <section id="section-6" class="article-section">
-      <h2>Common mistakes that inflate the bill</h2>
-      <ul>
-        <li><strong>Mixing up per-1k and per-1M pricing.</strong> Providers bill per million tokens; a table quoted per thousand looks 1,000 times cheaper at a glance. Always check the unit before you compare two models.</li>
-        <li><strong>Forgetting output costs 4–8× input.</strong> A prompt that produces a 2,000-token essay costs far more than a prompt that produces a 200-token summary, even with identical input.</li>
-        <li><strong>Not counting retries.</strong> Every retry re-sends the full prompt and generates a full output. In high-latency environments retries can add 1–3% to the total token count; set a sensible timeout and a retry cap.</li>
-        <li><strong>Letting history grow without a cap.</strong> See Section 5 — an uncapped history is the single most common cause of a bill that "suddenly" doubles.</li>
-        <li><strong>Budgeting from a stale price table.</strong> Models retire and prices change every few months. The prices in this guide are dated December 6, 2026 for a reason — check the provider's own pricing page before you commit to a number.</li>
-        <li><strong>No max_tokens cap.</strong> Without one, a runaway model can generate thousands of tokens per request. A cap is free insurance against a bad day.</li>
-      </ul>
-    </section>
-<section class="article-section">
-          <h2>A note from the author</h2>
-          <p>Figures in this guide were checked on December 6, 2026 against the official sources linked in the text — IRS revenue procedures and forms, HUD mortgagee letters, Federal Reserve releases, and the providers' own published price pages. Rates, limits, and thresholds change every year, so verify the current number on the official source before you act on it. CalcWorker's calculators run entirely in your browser: the numbers you type never leave your device, and nothing on this page is financial advice. — Muhammad Waseem, founder of Zaviyan LLC and creator of CalcWorker.</p>
+        <section id="section-5" class="article-section">
+          <h2>Worked example: the cost of one task</h2>
+          <p>Suppose you run a customer-support classifier. Each call sends a 4,000-token system prompt, a 300-token user message, 6,000 tokens of retrieved policy documents, and receives a 400-token label with reasoning. You make 10,000 calls a month.</p>
+          <p><strong>Baseline, no caching, mid tier at $2 input and $10 output per MTok</strong></p>
+          <ul><li>Input: 4,000 + 300 + 6,000 = 10,300 tokens → 10,300 ÷ 1,000,000 × $2.00 = $0.0206</li><li>Output: 400 ÷ 1,000,000 × $10.00 = $0.0040</li><li>Per call: $0.0246</li><li>Month: 10,000 × $0.0246 = <strong>$246.00</strong></li></ul>
+          <p><strong>With the system prompt cached</strong></p>
+          <ul><li>Cache read: 4,000 ÷ 1,000,000 × $0.10 = $0.0004</li><li>Uncached input: 300 + 6,000 = 6,300 → 6,300 ÷ 1,000,000 × $2.00 = $0.0126</li><li>Output: $0.0040</li><li>Per call: $0.0170</li><li>Month: <strong>$170.00</strong></li></ul>
+          <p>Caching alone cut $76.00 a month, about 31%. The one-time write costs 4,000 ÷ 1,000,000 × $2.50 = $0.01, noise against a 10,000-call month. At 20 calls a month the same write buys only $0.34 of reads, so caching barely pays.</p>
+          <p><strong>With retrieval trimmed, a tighter system prompt and an output cap</strong></p>
+          <ul><li>Cache read: 2,500 ÷ 1,000,000 × $0.10 = $0.00025</li><li>Input: 300 + 1,500 = 1,800 → 1,800 ÷ 1,000,000 × $2.00 = $0.0036</li><li>Output: 250 ÷ 1,000,000 × $10.00 = $0.0025</li><li>Per call: $0.00635</li><li>Month: <strong>$63.50</strong></li></ul>
+          <p>That is a 74% cut against the $246.00 baseline. Moving the same workload to batch processing at half rate takes it to about <strong>$31.75</strong> a month.</p>
+          <p>A second model tells the same story from the cheap end. 50,000 classifications a month on OpenAI gpt-5-mini, 1,500 input and 200 output tokens each:</p>
+          <ul><li>Input: 1,500 ÷ 1,000,000 × $0.25 = $0.000375</li><li>Output: 200 ÷ 1,000,000 × $2.00 = $0.000400</li><li>Per call: $0.000775</li><li>Month: 50,000 × $0.000775 = <strong>$38.75</strong>, or about <strong>$19.38</strong> on batch</li></ul>
         </section>
-<section class="article-section">
+
+        <section id="section-6" class="article-section">
+          <h2>Cost-control strategies that compound</h2>
+          <p>Set a spend cap before you optimize anything, then log tokens per call by input class, output class and cache status. A per-call average hides the one prompt template that is ten times the size of the rest. Track cost per successful task rather than cost per call; a cheap prompt that forces a retry costs more than an expensive prompt that works the first time.</p>
+          <p>Route work by difficulty. Send routine classification to a low-cost model and escalate only the hard cases. Batch anything that does not need an answer in under a minute. Cache every stable prefix you can, and watch the write rate, because a prefix that changes on every request turns caching into a surcharge. Record which model handles which task, so a silent model upgrade shows up as a line item you can explain.</p>
+        </section>
+
+    <section id="faqs" class="article-section">
       <h2>Frequently Asked Questions</h2>
       <div class="faq-list">
-        
         <div class="faq-item">
           <button class="faq-question" onclick="toggleArticleFaq(this)">
-            <span>How are input and output tokens measured?</span>
+            <span>How many tokens is a 500-word prompt really?</span>
             <span class="faq-icon">+</span>
           </button>
           <div class="faq-answer">
-            <p>Tokens are counted by the provider’s tokenizer; roughly 4 characters or 0.75 words equals one token. Both prompt and completion tokens are billed separately.</p>
+            <p>Typically 650 to 850 tokens, and closer to 900 if the text contains code, JSON or numbers. Measure with the provider's tokenizer rather than a word-count estimate, since a 20% error across a large monthly volume is a real number on the invoice.</p>
           </div>
         </div>
-        
-
         <div class="faq-item">
           <button class="faq-question" onclick="toggleArticleFaq(this)">
-            <span>Can I negotiate lower rates?</span>
+            <span>Does prompt caching actually save money, or does it just add a line item?</span>
             <span class="faq-icon">+</span>
           </button>
           <div class="faq-answer">
-            <p>Volume discounts exist, but they are negotiated enterprise contracts, not a published tier that appears automatically after 10 million tokens. If you are spending consistently at scale, contact the provider's sales team with your projected monthly volume; for most builders, the bigger saving is routing easy requests to a cheaper model (see Section 4), not negotiating the flagship price down.</p>
+            <p>It saves money when a stable prefix is reused enough times to amortize the write rate. In the example above, caching 4,000 tokens read at $0.10 per MTok instead of $2.00 per MTok cut per-call cost from $0.0246 to $0.0170. If your prefix changes on every call, you pay the write rate and gain nothing.</p>
           </div>
         </div>
-        
-
         <div class="faq-item">
           <button class="faq-question" onclick="toggleArticleFaq(this)">
-            <span>Does caching reduce latency as well as cost?</span>
+            <span>Is batch always half the standard rate?</span>
             <span class="faq-icon">+</span>
           </button>
           <div class="faq-answer">
-            <p>Caching eliminates the need to re‑process identical context, cutting round‑trip latency by 30‑70 % and also applying the lower cache‑hit rate price.</p>
+            <p>It is close to half on both providers' published tables, and the discount applies to input and output. The tradeoff is delivery: requests complete asynchronously, often within 24 hours, so batch suits overnight jobs, not user-facing features.</p>
           </div>
         </div>
-        
-
         <div class="faq-item">
           <button class="faq-question" onclick="toggleArticleFaq(this)">
-            <span>What’s the impact of retries on my bill?</span>
+            <span>Should I pick the cheapest model or the one with the best quality?</span>
             <span class="faq-icon">+</span>
           </button>
           <div class="faq-answer">
-            <p>Each retry re‑sends the full prompt, adding both input and output tokens. In high‑latency environments retries can add 1‑3 % to the total token count.</p>
+            <p>Neither, in the abstract. Price the task on your own data. If a cheap model needs a second call and a correction pass to hit the same accuracy, the expensive model that gets it right first time is cheaper per correct answer.</p>
           </div>
         </div>
-        
-
-        <div class="faq-item">
-          <button class="faq-question" onclick="toggleArticleFaq(this)">
-            <span>Is the AI Prompt & Cost Calculator free to use?</span>
-            <span class="faq-icon">+</span>
-          </button>
-          <div class="faq-answer">
-            <p>The calculator on CalcWorker.com is free, open‑source, and updates its pricing tables quarterly to reflect 2026 market rates.</p>
-          </div>
-        </div>
-        
       </div>
+    </section>
+
+    <section class="article-section">
+      <h2>Sources</h2>
+      <ul><li>OpenAI API pricing: <a href="https://openai.com/api/pricing/">https://openai.com/api/pricing/</a></li><li>Anthropic API pricing: <a href="https://www.anthropic.com/pricing#api">https://www.anthropic.com/pricing#api</a></li><li>Anthropic prompt caching documentation: <a href="https://platform.anthropic.com/docs/en/build-with-claude/prompt-caching">https://platform.anthropic.com/docs/en/build-with-claude/prompt-caching</a></li><li>Anthropic batch processing documentation: <a href="https://platform.anthropic.com/docs/en/build-with-claude/batch-processing">https://platform.anthropic.com/docs/en/build-with-claude/batch-processing</a></li><li>OpenAI prompt caching guide: <a href="https://platform.openai.com/docs/guides/prompt-caching">https://platform.openai.com/docs/guides/prompt-caching</a></li><li>OpenAI Batch API guide: <a href="https://platform.openai.com/docs/guides/batch">https://platform.openai.com/docs/guides/batch</a></li></ul>
     </section>
 
     <div class="tool-embed-banner" style="margin-top: 48px;">

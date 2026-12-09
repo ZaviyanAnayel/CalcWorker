@@ -423,6 +423,19 @@
 <div id="shareText" style="display:none;"></div>
 </div>
 </div>
+<!-- calcworker-content-library -->
+<section class="seo-card" style="margin-bottom: 32px;">
+  <h2><span>💡</span> About This Calculator</h2>
+  <p class="cw-deep-text">A cap rate strips financing and appreciation out of a property's return and leaves the raw yield produced by its income, which is the cleanest way to compare two investments quoted at different prices. This tool works from annual rental income down through vacancy, operating expenses, and any additional income to arrive at net operating income, then divides by the purchase price. Use it when screening deals, and when testing whether a stated cap rate in a listing is realistic.</p>
+  <div class="cw-step-box">
+    <h3><span>📝</span> Worked Example</h3>
+    <p class="cw-step-intro"><strong>A property purchased for $420,000 generates $3,200 a month in rent with 5% vacancy, and carries property tax of $5,400, insurance of $2,400, HOA dues of $900, utilities of $1,200, repairs of $1,900, and property management at 5% of rent. What is the NOI and the going-in cap rate, and what would the property be worth at a 6% cap rate?</strong></p>
+    <ul class="cw-vars-list"><li><span class="cw-var-symbol">Purchase price:</span> <span>$420,000.00</span></li><li><span class="cw-var-symbol">Monthly rent:</span> <span>$3,200.00</span></li><li><span class="cw-var-symbol">Vacancy rate:</span> <span>5.00%</span></li><li><span class="cw-var-symbol">Property tax:</span> <span>$5,400.00</span></li><li><span class="cw-var-symbol">Insurance:</span> <span>$2,400.00</span></li><li><span class="cw-var-symbol">HOA dues:</span> <span>$900.00</span></li><li><span class="cw-var-symbol">Utilities:</span> <span>$1,200.00</span></li><li><span class="cw-var-symbol">Repairs and maintenance:</span> <span>$1,900.00</span></li><li><span class="cw-var-symbol">Property management:</span> <span>5.00% of rent</span></li><li><span class="cw-var-symbol">Target cap rate for valuation:</span> <span>6.00%</span></li></ul>
+    <p class="cw-deep-text">Gross rental income = 3,200 x 12 = $38,400.00. Vacancy = 38,400 x 0.05 = $1,920.00. Effective gross income = 38,400 - 1,920 = $36,480.00. Operating expenses = 5,400 + 2,400 + 900 + 1,200 + 1,900 + (38,400 x 0.05) = $13,720.00. NOI = 36,480 - 13,720 = $22,760.00. Cap rate = 22,760 / 420,000 = 5.42%. Value at a 6% cap rate = 22,760 / 0.06 = $379,333.33, which is $40,666.67 below the $420,000 asking price.</p>
+    <p class="cw-deep-text"><strong>Result:</strong> The property produces $22,760.00 of NOI for a 5.42% cap rate, and at a 6% required return it is worth $379,333.33, about $40,667 less than the purchase price.</p>
+  </div>
+</section>
+
 <section class="tool-guide-section" style="margin-top:48px;padding:28px;background:var(--bg-surface,#ffffff);border:1px solid var(--border-subtle,#e5e7eb);border-radius:12px;line-height:1.7;color:var(--text-main,#1f2937);">
 <h2 style="color:var(--brand-primary,#2563eb);font-size:1.5rem;margin-bottom:12px;">How Cap Rate Works</h2>
 
@@ -438,6 +451,14 @@
 <h3 style="margin-top:28px;color:var(--brand-primary,#2563eb);font-size:1.3rem;">Frequently Asked Questions (FAQs)</h3>
 <div class="faq-item" style="margin-top:12px;">
 <details><summary>What is a good cap rate?</summary><p>4–5% is typical in expensive coastal markets, 6–8% in cash-flow markets, 8%+ in higher-risk or rural areas. Higher cap rate = higher yield but usually higher risk or lower appreciation.</p></details><details><summary>Is cap rate the same as ROI?</summary><p>No. Cap rate ignores financing; cash-on-cash ROI includes your mortgage and down payment. A 6% cap rate property can produce a 10%+ cash-on-cash return with leverage — or go negative with too much leverage.</p></details><details><summary>Why is mortgage payment excluded from NOI?</summary><p>Because financing is a buyer choice, not a property characteristic. Two buyers paying different down payments get the same NOI but different cash flow — cap rate isolates the asset itself.</p></details><details><summary>Can I use cap rate to value a property?</summary><p>Yes, inversely: Value = NOI ÷ market cap rate. If similar properties trade at a 7% cap and yours produces $21,000 NOI, it is worth about $300,000. This is the income approach to valuation.</p></details><details><summary>Does cap rate include appreciation?</summary><p>No — cap rate measures current income yield only. Total return adds appreciation, principal paydown, and tax benefits on top.</p></details>
+<details style="background: var(--bg-subtle); padding: 16px 20px; border-radius: var(--radius-lg); border: 1px solid var(--border); cursor: pointer; margin-bottom: 12px;">
+  <summary style="font-weight: 700; color: var(--text-main); outline: none;">Why do sellers quote a cap rate that ignores the mortgage?</summary>
+  <p style="margin-top: 10px; margin-bottom: 0; color: var(--text-muted); font-size: 0.9rem; line-height: 1.6;">Because the cap rate describes the asset, not the financing, which lets buyers compare properties financed with different loan amounts and terms. Sellers often quote a going-in cap rate that ignores reserves, replacements, and capital expenditures, and a stabilized rate that includes them, so the two numbers on one listing can differ significantly. Ask which expenses are included before you compare a quoted cap rate against one produced by a calculator.</p>
+</details>
+<details style="background: var(--bg-subtle); padding: 16px 20px; border-radius: var(--radius-lg); border: 1px solid var(--border); cursor: pointer; margin-bottom: 12px;">
+  <summary style="font-weight: 700; color: var(--text-main); outline: none;">Should property taxes and insurance be in the cap rate or handled separately?</summary>
+  <p style="margin-top: 10px; margin-bottom: 0; color: var(--text-muted); font-size: 0.9rem; line-height: 1.6;">Standard practice puts them in operating expenses, which is what this tool does, because they are recurring property costs that reduce the income the asset produces. Reserve for capital expenditures is more contested, since excluding it flatters older properties that need roof and HVAC work. The cleanest approach is to compute a simple cap rate first and then check what percentage of income remains as cash flow after reserves and debt service.</p>
+</details>
 </div>
 <p style="margin-top:20px;font-size:0.78rem;color:var(--text-muted);">Last updated: November 26, 2026</p>
 </section>

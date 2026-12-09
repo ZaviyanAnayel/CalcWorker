@@ -488,6 +488,19 @@ Calculate your estimated One Rep Max (1RM) for bench press, barbell squats, and 
 </div>
 </div>
 <!-- FAQ Accordion -->
+<!-- calcworker-content-library -->
+<section class="seo-card" style="margin-bottom: 32px;">
+  <h2><span>💡</span> About This Calculator</h2>
+  <p class="cw-deep-text">Estimates your one-rep max from a heavy set you actually completed, using both the Epley and Brzycki formulas and their average. It takes a set weight, a repetition count, and an optional RPE so you can calibrate against near-failure work. Use it for training targets, for testing a new max without a true single attempt, and for spotting percentages.</p>
+  <div class="cw-step-box">
+    <h3><span>📝</span> Worked Example</h3>
+    <p class="cw-step-intro"><strong>A lifter benches 225 pounds for 5 repetitions and estimates the set was close to failure. What is the estimated one-rep max by each formula?</strong></p>
+    <ul class="cw-vars-list"><li><span class="cw-var-symbol">Set weight:</span> <span>225 lb</span></li><li><span class="cw-var-symbol">Repetitions completed:</span> <span>5 reps</span></li><li><span class="cw-var-symbol">RPE:</span> <span>9 (near failure)</span></li><li><span class="cw-var-symbol">Formulas used:</span> <span>Epley and Brzycki</span></li></ul>
+    <p class="cw-deep-text">Epley: 225 x (1 + 5 / 30) = 225 x 1.166667 = 262.5 lb. Brzycki: 225 x 36 / (36 + 5) = 225 x 36 / 41 = 8,100 / 41 = 197.6 lb. Average of the two = (262.5 + 197.6) / 2 = 230.05 lb. Because the set was near failure at RPE 9, the higher Epley figure of 262.5 lb is the better guide, and it is consistent with a true max of 260 to 265 lb.</p>
+    <p class="cw-deep-text"><strong>Result:</strong> An estimated one-rep max of about 262.5 lb by Epley and 197.6 lb by Brzycki, averaging 230.1 lb.</p>
+  </div>
+</section>
+
 <section class="seo-card" style="margin-top: 40px;">
 <h2>Frequently Asked Questions About Bench Press &amp; 1RM</h2>
 <div style="display: flex; flex-direction: column; gap: 12px; margin-top: 16px;">
@@ -498,6 +511,14 @@ Calculate your estimated One Rep Max (1RM) for bench press, barbell squats, and 
 <details style="background: var(--bg-subtle); padding: 14px 18px; border-radius: 10px; border: 1px solid var(--border); cursor: pointer;">
 <summary style="font-weight: 700; color: var(--text-main);">What is the difference between Brzycki and Epley formulas?</summary>
 <p style="margin-top: 8px; color: var(--text-muted); font-size: 0.88rem; line-height: 1.6;">The Brzycki formula is conservative and works well under 10 reps. The Epley formula: Weight × (1 + Reps/30) slightly favors higher reps. CalcWorker's composite mode averages both for maximum real-world barbell accuracy.</p>
+</details>
+<details style="background: var(--bg-subtle); padding: 16px 20px; border-radius: var(--radius-lg); border: 1px solid var(--border); cursor: pointer; margin-bottom: 12px;">
+  <summary style="font-weight: 700; color: var(--text-main); outline: none;">Why do the two formulas give such different answers?</summary>
+  <p style="margin-top: 10px; margin-bottom: 0; color: var(--text-muted); font-size: 0.9rem; line-height: 1.6;">Epley assumes the set ends near failure and rewards higher rep counts more aggressively, while Brzycki assumes the set was taken to absolute failure and applies a stricter multiplier. At 5 reps the gap is roughly 65 pounds, which is wider than most people expect. Use the Epley result for sub-maximal training sets and the Brzycki result when you genuinely hit failure, then take the average as a conservative middle estimate.</p>
+</details>
+<details style="background: var(--bg-subtle); padding: 16px 20px; border-radius: var(--radius-lg); border: 1px solid var(--border); cursor: pointer; margin-bottom: 12px;">
+  <summary style="font-weight: 700; color: var(--text-main); outline: none;">How should I set training percentages from my estimated max?</summary>
+  <p style="margin-top: 10px; margin-bottom: 0; color: var(--text-muted); font-size: 0.9rem; line-height: 1.6;">Work at about 60% of your max for warm-up and volume sets, 75% to 80% for heavy work, and 85% to 90% for top sets. On an estimated 262.5 lb max, that means a 5x5 working set of 160 to 170 lb and a top set near 220 lb. Recheck the estimate every four to six weeks because a stalled plateau usually means the one-rep max has changed.</p>
 </details>
 </div>
 </section>
