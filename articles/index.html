@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Computational &amp; Financial Guides Hub | CalcWorker</title>
+  <meta name="description" content="In-depth, expert-reviewed computational guides covering mortgages, taxes, retirement math, and credit modeling with real formulas and interactive calculators."/>
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+  <link rel="canonical" href="https://www.calcworker.com/articles/"/>
+  <link rel="icon" type="image/png" href="/assets/favicon.png"/>
+  <meta name="theme-color" content="#1d4ed8"/>
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="CalcWorker Computational &amp; Financial Guides Hub"/>
+  <meta property="og:description" content="Curated mathematical and financial guides with worked examples and real-time calculation tools."/>
+  <meta property="og:type" content="website"/>
+  <meta property="og:url" content="https://www.calcworker.com/articles/"/>
+
+  <!-- Google AdSense -->
+  <style>
+    :root {
+      --bg: #090d16;
+      --card-bg: #0f172a;
+      --card-border: rgba(59, 130, 246, 0.22);
+      --text: #e2e8f0;
+      --text-muted: #94a3b8;
+      --accent: #3b82f6;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.6;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+    a { color: #60a5fa; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    
+    .site-nav {
+      background: rgba(15, 23, 42, 0.85);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--card-border);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      padding: 14px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .site-nav .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 800;
+      font-size: 1.15rem;
+      color: #f8fafc;
+    }
+    .nav-links { display: flex; gap: 20px; font-size: 0.9rem; }
+    .nav-links a { color: var(--text-muted); font-weight: 500; }
+    .nav-links a:hover { color: #ffffff; }
+
+    .hub-container {
+      max-width: 1180px;
+      margin: 40px auto;
+      padding: 0 20px;
+      flex: 1;
+      width: 100%;
+    }
+
+    .hub-hero {
+      text-align: center;
+      margin-bottom: 48px;
+    }
+    .hub-badge {
+      display: inline-block;
+      font-size: 0.8rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: rgba(59, 130, 246, 0.15);
+      color: #60a5fa;
+      border: 1px solid rgba(59, 130, 246, 0.3);
+      margin-bottom: 16px;
+    }
+    .hub-hero h1 {
+      font-size: clamp(2rem, 4vw, 2.75rem);
+      font-weight: 800;
+      letter-spacing: -0.5px;
+      margin-bottom: 14px;
+      color: #f8fafc;
+    }
+    .hub-hero p {
+      color: var(--text-muted);
+      font-size: 1.05rem;
+      max-width: 680px;
+      margin: 0 auto;
+    }
+
+    .guides-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+      gap: 24px;
+    }
+    .guide-card {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 14px;
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+    .guide-card:hover {
+      transform: translateY(-3px);
+      border-color: rgba(59, 130, 246, 0.5);
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+    }
+    .guide-category {
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: #38bdf8;
+      margin-bottom: 8px;
+    }
+    .guide-title {
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: #f1f5f9;
+      margin-bottom: 10px;
+      line-height: 1.4;
+    }
+    .guide-desc {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      line-height: 1.55;
+      margin-bottom: 18px;
+      flex: 1;
+    }
+    .guide-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 0.82rem;
+      color: #64748b;
+      border-top: 1px solid rgba(255, 255, 255, 0.06);
+      padding-top: 14px;
+    }
+    .guide-read-link {
+      color: #60a5fa;
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    footer {
+      background: #060a12;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+      padding: 36px 20px;
+      margin-top: 60px;
+      color: var(--text-muted);
+      font-size: 0.85rem;
+    }
+    .footer-content {
+      max-width: 1180px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+    .footer-links { display: flex; gap: 18px; }
+  </style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.calcworker.com/"}, {"@type": "ListItem", "position": 2, "name": "Articles", "item": "https://www.calcworker.com/articles"}, {"@type": "ListItem", "position": 3, "name": "Financial & Algorithmic Guides", "item": "https://www.calcworker.com/articles/index"}]}</script>
+</head>
+<body>
+
+  <nav class="site-nav">
+    <a href="/" class="brand">
+      <span>🧮</span> CalcWorker
+    </a>
+    <div class="nav-links">
+      <a href="/">All 140 Calculators</a>
+      <a href="/articles" style="color:#60a5fa; font-weight:700;">Guides</a>
+      <a href="/about">About</a>
+      <a href="/contact">Contact</a>
+    </div>
+  </nav>
+
+  <main class="hub-container">
+    <div class="hub-hero">
+      <div class="hub-badge">Authoritative Computational Research</div>
+      <h1>Financial &amp; Algorithmic Guides</h1>
+      <p>In-depth mathematical breakdowns, tax rules, and calculation methodologies directly powering CalcWorker's suite of 140 zero-telemetry calculators.</p>
+    </div>
+
+    <div class="guides-grid">
+      <div class="guide-card">
+          <div class="guide-category">Tax</div>
+          <h2 class="guide-title"><a href="/articles/1099-freelance-quarterly-tax-guide-2026">1099 Freelance Quarterly Taxes: Calculate, Pay & Optimize (2026)</a></h2>
+          <p></p>
+          <div class="guide-footer">
+            <span>8 min read • Verified</span>
+            <a class="guide-read-link" href="/articles/1099-freelance-quarterly-tax-guide-2026">Read Guide →</a>
+          </div>
+        </div>
+        <div class="guide-card">
+          <div class="guide-category">Finance</div>
+          <h2 class="guide-title"><a href="/articles/401k-rmd-rules-and-deadlines-2026">401(k) & IRA RMD Mastery: Tables, Formulas & Penalty‑Free Tips</a></h2>
+          <p></p>
+          <div class="guide-footer">
+            <span>8 min read • Verified</span>
+            <a class="guide-read-link" href="/articles/401k-rmd-rules-and-deadlines-2026">Read Guide →</a>
+          </div>
+        </div>
+        <div class="guide-card">
+          <div class="guide-category">AI</div>
+          <h2 class="guide-title"><a href="/articles/ai-prompt-engineering-token-cost-guide-2026">AI Token Pricing & LLM Prompt Optimization: Cost‑Effective Guide</a></h2>
+          <p></p>
+          <div class="guide-footer">
+            <span>8 min read • Verified</span>
+            <a class="guide-read-link" href="/articles/ai-prompt-engineering-token-cost-guide-2026">Read Guide →</a>
+          </div>
+        </div>
+        <div class="guide-card">
+          <div class="guide-category">Finance</div>
+          <h2 class="guide-title"><a href="/articles/crypto-profit-and-capital-gains-tax-guide-2026">Crypto Profits & Capital Gains Tax Guide 2026</a></h2>
+          <p></p>
+          <div class="guide-footer">
+            <span>8 min read • Verified</span>
+            <a class="guide-read-link" href="/articles/crypto-profit-and-capital-gains-tax-guide-2026">Read Guide →</a>
+          </div>
+        </div>
+        <div class="guide-card">
+          <div class="guide-category">Real Estate</div>
+          <h2 class="guide-title"><a href="/articles/fha-vs-conventional-mortgage-comparison-2026">FHA vs Conventional Home Loans: Credit, Down Payment & PMI Guide</a></h2>
+          <p></p>
+          <div class="guide-footer">
+            <span>8 min read • Verified</span>
+            <a class="guide-read-link" href="/articles/fha-vs-conventional-mortgage-comparison-2026">Read Guide →</a>
+          </div>
+        </div>
+        <div class="guide-card">
+        <div class="guide-category">Real Estate &amp; Mortgages</div>
+        <h2 class="guide-title"><a href="/articles/mortgage-calculator-guide-2026">Mortgage Payment Formula: Complete PITI, PMI &amp; Amortization Guide</a></h2>
+        <p class="guide-desc">Detailed mathematical breakdown of fixed-rate mortgage payments, monthly principal vs interest allocations, property tax escrow, and early payoff strategies.</p>
+        <div class="guide-footer">
+          <span>12 min read • Verified</span>
+          <a class="guide-read-link" href="/articles/mortgage-calculator-guide-2026">Read Guide →</a>
+        </div>
+      </div>
+
+      <div class="guide-card">
+        <div class="guide-category">Mortgage Financing</div>
+        <h2 class="guide-title"><a href="/articles/mortgage-refinance-break-even-calculator-guide-2026">Mortgage Refinance Break-Even Analysis &amp; Closing Cost Calculator Guide</a></h2>
+        <p class="guide-desc">How to accurately calculate your net break-even month when refinancing, factoring closing costs, discount points, and interest rate differentials.</p>
+        <div class="guide-footer">
+          <span>14 min read • Verified</span>
+          <a class="guide-read-link" href="/articles/mortgage-refinance-break-even-calculator-guide-2026">Read Guide →</a>
+        </div>
+      </div>
+
+      <div class="guide-card">
+        <div class="guide-category">Home Affordability</div>
+        <h2 class="guide-title"><a href="/articles/house-affordability-calculator-guide-2026">How Much House Can You Afford? The 28/36 Debt-to-Income Rule Explained</a></h2>
+        <p class="guide-desc">The industry standard front-end and back-end debt-to-income (DTI) formulas used by Fannie Mae, Freddie Mac, and FHA lenders to determine borrowing capacity.</p>
+        <div class="guide-footer">
+          <span>11 min read • Verified</span>
+          <a class="guide-read-link" href="/articles/house-affordability-calculator-guide-2026">Read Guide →</a>
+        </div>
+      </div>
+
+      <div class="guide-card">
+        <div class="guide-category">Auto Finance</div>
+        <h2 class="guide-title"><a href="/articles/auto-loan-payment-and-interest-calculation-guide">Auto Loan Payments, Dealer Fees &amp; Total Interest Calculation Guide</a></h2>
+        <p class="guide-desc">Understand compound auto financing math, dealer documentation fees, sales taxes, and negative equity roll-overs before visiting the dealership.</p>
+        <div class="guide-footer">
+          <span>10 min read • Verified</span>
+          <a class="guide-read-link" href="/articles/auto-loan-payment-and-interest-calculation-guide">Read Guide →</a>
+        </div>
+      </div>
+
+      <div class="guide-card">
+        <div class="guide-category">Retirement &amp; Wealth</div>
+        <h2 class="guide-title"><a href="/articles/fire-calculator-guide-2026">FIRE Movement Calculator Guide: Safe Withdrawal Rates &amp; Lean vs Fat FIRE</a></h2>
+        <p class="guide-desc">Deep dive into Trinity Study 4% rules, dynamic safe withdrawal rates (SWR), inflation adjustment, and sequence of returns risk for early retirees.</p>
+        <div class="guide-footer">
+          <span>12 min read • Verified</span>
+          <a class="guide-read-link" href="/articles/fire-calculator-guide-2026">Read Guide →</a>
+        </div>
+      </div>
+
+      <div class="guide-card">
+        <div class="guide-category">Small Business &amp; Tax</div>
+        <h2 class="guide-title"><a href="/articles/freelance-tax-calculator-guide-2026">Freelancer &amp; 1099 Self-Employment Tax Guide: Schedule C &amp; Deductions</a></h2>
+        <p class="guide-desc">Step-by-step breakdown of the 15.3% FICA self-employment tax, the employer-equivalent deduction, and quarterly estimated payment thresholds.</p>
+        <div class="guide-footer">
+          <span>13 min read • Verified</span>
+          <a class="guide-read-link" href="/articles/freelance-tax-calculator-guide-2026">Read Guide →</a>
+        </div>
+      </div>
+
+      <div class="guide-card">
+        <div class="guide-category">Tax Compliance</div>
+        <h2 class="guide-title"><a href="/articles/quarterly-tax-calculator-guide-2026">Quarterly Estimated Taxes: IRS Safe Harbor Rules &amp; Underpayment Penalties</a></h2>
+        <p class="guide-desc">Detailed guide on Form 1040-ES, 100%/110% safe harbor provisions, annualized income methods, and avoiding IRS Section 6654 penalties.</p>
+        <div class="guide-footer">
+          <span>12 min read • Verified</span>
+          <a class="guide-read-link" href="/articles/quarterly-tax-calculator-guide-2026">Read Guide →</a>
+        </div>
+      </div>
+
+      <div class="guide-card">
+          <div class="guide-category">Finance</div>
+          <h2 class="guide-title"><a href="/articles/residential-solar-panel-payback-and-roi-guide">Residential Solar Payback Period & ROI: 2026 Guide</a></h2>
+          <p></p>
+          <div class="guide-footer">
+            <span>8 min read • Verified</span>
+            <a class="guide-read-link" href="/articles/residential-solar-panel-payback-and-roi-guide">Read Guide →</a>
+          </div>
+        </div>
+        <div class="guide-card">
+        <div class="guide-category">Payroll &amp; Withholding</div>
+        <h2 class="guide-title"><a href="/articles/w4-withholding-calculator-guide-2026">IRS Form W-4 Withholding Calculator Guide: Step-by-Step Paycheck Optimization</a></h2>
+        <p class="guide-desc">How to correctly complete the post-2020 IRS Form W-4, adjust for multiple jobs, spouse income, and avoid massive year-end tax surprises.</p>
+        <div class="guide-footer">
+          <span>11 min read • Verified</span>
+          <a class="guide-read-link" href="/articles/w4-withholding-calculator-guide-2026">Read Guide →</a>
+        </div>
+      </div>
+
+      <div class="guide-card">
+        <div class="guide-category">Personal Credit</div>
+        <h2 class="guide-title"><a href="/articles/credit-score-simulator-guide-2026">Credit Score Simulator: The 5 FICO Pillars &amp; How Actions Move Your Score</a></h2>
+        <p class="guide-desc">Mathematical modeling of payment history, credit utilization ratio, credit age, new inquiries, and credit mix under modern FICO 8/9 scoring models.</p>
+        <div class="guide-footer">
+          <span>11 min read • Verified</span>
+          <a class="guide-read-link" href="/articles/credit-score-simulator-guide-2026">Read Guide →</a>
+        </div>
+      </div>
+
+      <div class="guide-card">
+        <div class="guide-category">Corporate Finance</div>
+        <h2 class="guide-title"><a href="/articles/break-even-guide-2026">Business Break-Even Analysis: Fixed Costs, Contribution Margin &amp; Units</a></h2>
+        <p class="guide-desc">Formulas and practical managerial accounting methods for determining the exact sales volume needed to cover operational overhead.</p>
+        <div class="guide-footer">
+          <span>10 min read • Verified</span>
+          <a class="guide-read-link" href="/articles/break-even-guide-2026">Read Guide →</a>
+        </div>
+      </div>
+
+      <div class="guide-card">
+        <div class="guide-category">Career &amp; Compensation</div>
+        <h2 class="guide-title"><a href="/articles/job-offer-comparison-calculator-guide-2026">Job Offer Comparison Guide: Evaluating Base, Equity (RSUs/Options) &amp; Total Comp</a></h2>
+        <p class="guide-desc">How to model total compensation packages across different cost-of-living areas, 401(k) matching tiers, health premiums, and equity vesting cliffs.</p>
+        <div class="guide-footer">
+          <span>11 min read • Verified</span>
+          <a class="guide-read-link" href="/articles/job-offer-comparison-calculator-guide-2026">Read Guide →</a>
+        </div>
+      </div>
+
+      <div class="guide-card">
+        <div class="guide-category">Fixed Income &amp; Banking</div>
+        <h2 class="guide-title"><a href="/articles/cd-ladder-calculator-guide-2026">CD Ladder Strategy: Optimizing Liquidity &amp; Yield in Any Interest Rate Climate</a></h2>
+        <p class="guide-desc">Constructing rolling Certificate of Deposit (CD) ladders to capture peak long-term yields while retaining quarterly liquidity and FDIC coverage.</p>
+        <div class="guide-footer">
+          <span>10 min read • Verified</span>
+          <a class="guide-read-link" href="/articles/cd-ladder-calculator-guide-2026">Read Guide →</a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="footer-content">
+      <div>© 2026 CalcWorker. A high-precision computational property of Zaviyan LLC (United States).</div>
+      <div class="footer-links">
+        <a href="/about">About</a>
+        <a href="/contact">Contact</a>
+        <a href="/privacy">Privacy Policy</a>
+        <a href="/terms">Terms</a>
+        <a href="/disclaimer">Disclaimer</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
